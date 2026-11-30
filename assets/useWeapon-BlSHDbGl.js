@@ -1,0 +1,1 @@
+import{o as e}from"./rolldown-runtime-C0FnF6B9.js";import{Fr as t}from"./useTranslation-CMstqeRe.js";import{t as n}from"./useDataManagerBase-CT277642.js";import{t as r}from"./useDatabase-CydbRAeO.js";var i=(0,e(t()).createContext)({});function a(e=``){let t=r();return n(t.weapons,e)}export{i as n,a as t};

@@ -1,0 +1,1 @@
+import{lt as e}from"./SheetUtil-DRYz3N66.js";function t(t,n){return e(t,`icon`,n)||``}export{t};

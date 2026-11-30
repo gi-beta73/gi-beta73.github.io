@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-C0FnF6B9.js";import{n as t}from"./DatabaseContext-CdIjmTFi.js";import{et as n,hr as r}from"./useTranslation-CMstqeRe.js";var i=e((e=>{var i=n();Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var a=i(t()),o=r();e.default=(0,a.default)((0,o.jsx)(`path`,{d:`M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z`}),`Add`)}));export{i as t};
