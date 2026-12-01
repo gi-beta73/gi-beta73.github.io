@@ -1,1 +1,0 @@
-function e({condition:e,wrapper:t,falseWrapper:n,children:r}){return e?t(r):n?n(r):r}export{e as t};

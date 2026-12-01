@@ -1,1 +1,0 @@
-import{o as e}from"./rolldown-runtime-C0FnF6B9.js";import{t}from"./DatabaseContext-CdIjmTFi.js";import{Fr as n}from"./useTranslation-CMstqeRe.js";var r=e(n());function i(){let{database:e}=(0,r.useContext)(t);return e}export{i as t};
