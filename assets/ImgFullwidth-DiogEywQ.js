@@ -1,1 +1,0 @@
-import{B as e,z as t}from"./useTranslation-DmJbnZ8A.js";t();var n=e(`img`)({width:`100%`,height:`auto`});export{n as t};

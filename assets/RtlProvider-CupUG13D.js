@@ -1,1 +1,0 @@
-import{o as e}from"./rolldown-runtime-C0FnF6B9.js";import{Cr as t,Er as n,Fr as r,Tr as i,hr as a,wr as o}from"./useTranslation-DmJbnZ8A.js";n(),o();var s=e(r()),c=e(a()),l=[`value`],u=s.createContext();function d(e){let{value:n}=e,r=t(e,l);return(0,c.jsx)(u.Provider,i({value:n??!0},r))}var f=()=>s.useContext(u)??!1;export{f as n,d as t};
