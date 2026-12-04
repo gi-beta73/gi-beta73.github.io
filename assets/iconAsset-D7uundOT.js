@@ -1,1 +1,0 @@
-import{y as e}from"./SheetUtil-D-8W05KE.js";function t(t,n){return e(t,`icon`,n)||``}export{t};
