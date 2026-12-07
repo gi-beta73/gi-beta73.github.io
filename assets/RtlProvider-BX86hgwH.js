@@ -1,0 +1,1 @@
+import{o as e}from"./rolldown-runtime-C0FnF6B9.js";import{u as t}from"./useTranslation-BN8wiJsN.js";import{_r as n,gr as r,hr as i,sr as a,vr as o}from"./CardThemed-xZNMmx1d.js";o(),r();var s=e(t()),c=e(a()),l=[`value`],u=s.createContext();function d(e){let{value:t}=e,r=i(e,l);return(0,c.jsx)(u.Provider,n({value:t??!0},r))}var f=()=>s.useContext(u)??!1;export{f as n,d as t};
