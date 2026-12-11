@@ -1,0 +1,1 @@
+import{J as e}from"./app-core-DcW9iyIV.js";import{t}from"./useDataManagerBase-D9SbgZ97.js";function n(n){let r=e();return t(r.teams,n)}export{n as t};

@@ -1,0 +1,1 @@
+import{B as e,In as t}from"./app-core-DcW9iyIV.js";import{J as n}from"./vendor-CSuUKt6k.js";function r({characterKey:r,gender:i=`F`}){let a=t(r,i);return n(e,{ns:`charNames_gen`,key18:a})}function i({characterKey:t,gender:r=`F`}){let i=t;return t.startsWith(`Traveler`)&&(i=`Traveler${r}`),n(e,{ns:`char_${i}_gen`,key18:`constellationName`})}export{r as n,i as t};
