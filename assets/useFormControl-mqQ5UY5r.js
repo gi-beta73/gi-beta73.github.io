@@ -1,0 +1,1 @@
+import{o as e}from"./rolldown-runtime-C0FnF6B9.js";import{Ii as t}from"./vendor-CSuUKt6k.js";function n({props:e,states:t,muiFormControl:n}){return t.reduce((t,r)=>(t[r]=e[r],n&&e[r]===void 0&&(t[r]=n[r]),t),{})}var r=e(t()),i=r.createContext(void 0);function a(){return r.useContext(i)}export{i as n,n as r,a as t};

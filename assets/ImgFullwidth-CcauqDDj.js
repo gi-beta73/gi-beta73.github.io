@@ -1,0 +1,1 @@
+import{hn as e,mn as t}from"./vendor-CSuUKt6k.js";t();var n=e(`img`)({width:`100%`,height:`auto`});export{n as t};

@@ -1,0 +1,1 @@
+import{J as e,hn as t,mn as n}from"./vendor-CSuUKt6k.js";n();var r=t(`textarea`)({width:`100%`,fontFamily:`monospace`,resize:`vertical`,minHeight:`5em`});function i({value:t}){return e(r,{readOnly:!0,value:t,onClick:e=>{let t=e.target;t.selectionStart=0,t.selectionEnd=t.value.length}})}export{i as t};
