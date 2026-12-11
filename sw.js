@@ -9,7 +9,7 @@
 // are open, and takes over when one asks for it (the update notice's Reload, which then reloads
 // that page) or once they are all closed. It never reloads a page; one still on the previous build
 // keeps loading that build's files from the previous cache.
-const CACHE = 'go-cache-mxioa4co'
+const CACHE = 'go-cache-mxj5m6cv'
 const PREFIX = 'go-cache-'
 const HASHED = /-[A-Za-z0-9_-]{8}\.[a-z0-9]+$/i
 const DAY_MS = 24 * 60 * 60 * 1000
