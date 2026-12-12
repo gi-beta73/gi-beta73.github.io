@@ -1,0 +1,1 @@
+import{h as e}from"./StaminaIcon-B2MDYTPn.js";function t(t,n){return e(t,`icon`,n)||``}export{t};
