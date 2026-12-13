@@ -1,1 +1,0 @@
-import{b as e}from"./SheetUtil-BU8vBl3O.js";function t(t,n){return e(t,`icon`,n)||``}export{t};

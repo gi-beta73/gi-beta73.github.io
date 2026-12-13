@@ -1,1 +1,0 @@
-import{h as e}from"./StaminaIcon-CcUTfF7T.js";function t(t,n){return e(t,`icon`,n)||``}export{t};

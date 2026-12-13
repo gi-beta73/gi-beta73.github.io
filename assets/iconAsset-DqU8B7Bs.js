@@ -1,1 +1,0 @@
-import{b as e}from"./SheetUtil-rvhOvKg2.js";function t(t,n){return e(t,`icon`,n)||``}export{t};
