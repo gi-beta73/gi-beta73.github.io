@@ -1,0 +1,1 @@
+import{h as e}from"./StaminaIcon-D51PDtBo.js";function t(t,n){return e(t,`icon`,n)||``}export{t};
