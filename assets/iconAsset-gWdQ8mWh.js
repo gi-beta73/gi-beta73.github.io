@@ -1,0 +1,1 @@
+import{h as e}from"./StaminaIcon-D8-nv9Xm.js";function t(t,n){return e(t,`icon`,n)||``}export{t};
