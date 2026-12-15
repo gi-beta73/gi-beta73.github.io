@@ -1,1 +1,0 @@
-import{h as e}from"./StaminaIcon-CfHlPEsX.js";function t(t,n){return e(t,`icon`,n)||``}export{t};
