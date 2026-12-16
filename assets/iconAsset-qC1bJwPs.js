@@ -1,0 +1,1 @@
+import{h as e}from"./StaminaIcon-D0GmhG9D.js";function t(t,n){return e(t,`icon`,n)||``}export{t};
