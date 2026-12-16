@@ -1,0 +1,1 @@
+import{J as e}from"./app-core-VL_Ap6B9.js";import{t}from"./useDataManagerBase-ubiujLm3.js";function n(n){let r=e();return t(r.teams,n)}export{n as t};
