@@ -1,1 +1,0 @@
-import{J as e}from"./app-core-DyJZ0RIU.js";import{t}from"./useDataManagerBase-ubiujLm3.js";function n(n){let r=e();return t(r.teams,n)}export{n as t};
