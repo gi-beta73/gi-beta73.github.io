@@ -1,1 +1,0 @@
-import{h as e}from"./StaminaIcon-C3ifbN4b.js";function t(t,n){return e(t,`icon`,n)||``}export{t};
