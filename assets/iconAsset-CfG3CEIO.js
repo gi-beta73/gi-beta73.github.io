@@ -1,1 +1,0 @@
-import{h as e}from"./StaminaIcon-CTmm_bJm.js";function t(t,n){return e(t,`icon`,n)||``}export{t};
