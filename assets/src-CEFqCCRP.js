@@ -1,0 +1,52 @@
+import{o as e}from"./rolldown-runtime-eil0g4P7.js";import{Fn as t,H as n,Ir as r,U as i,Vn as ee,ar as a,vn as o}from"./app-core-B-NQQMEQ.js";import{Ci as s,Ft as c,I as l,Ir as u,J as d,K as f,N as p,Ot as m,P as h,Pt as g,Tt as _,V as v,W as y,k as b,mn as x,pn as S,q as C,tt as w,ut as T}from"./vendor-nnMZuSEU.js";import{n as E,t as D}from"./Tabs-CumzxxEw.js";import{t as O}from"./ContentCopy-DwvG49J1.js";import{t as k}from"./PageHeader-rQpf3PfR.js";import{t as A}from"./allStats-CYapTeWY.js";import{n as j}from"./statPercent-ClksaNhn.js";var M=e(y()),N=e(O());S();var P=e(s()),F=x(`div`)(({theme:e})=>({position:`relative`,padding:`12px 48px 12px 0`,borderRadius:8,backgroundColor:e.palette.contentDark.main,fontFamily:`ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`,fontSize:13,lineHeight:1.6,overflowWrap:`anywhere`,whiteSpace:`pre-wrap`,"& code":{display:`block`,font:`inherit`,counterReset:`line`},"& .line":{display:`block`,position:`relative`,counterIncrement:`line`,"&::before":{content:`counter(line)`,position:`absolute`,left:0,width:36,textAlign:`right`,textIndent:0,color:e.palette.text.disabled}},"& .comment":{color:e.palette.text.secondary}})),I=24;function L({text:e}){let[t,n]=(0,P.useState)(!1);return(0,P.useEffect)(()=>{if(!t)return;let e=setTimeout(()=>n(!1),2e3);return()=>clearTimeout(e)},[t]),d(F,{children:[C(`code`,{children:e.split(/\r\n|\r|\n/).map((e,t)=>{let n=Math.max(0,e.search(/\S/)),r=e.search(/(^|\s)\/\//);return C(`span`,{className:`line`,style:{paddingLeft:`calc(76px + ${n}ch)`,textIndent:`calc(-${I}px - ${n}ch)`},children:r<0?e||` `:d(f,{children:[e.slice(0,r),C(`span`,{className:`comment`,children:e.slice(r)})]})},t)})}),C(c,{size:`small`,"aria-label":t?`Copied`:`Copy`,sx:{position:`absolute`,top:6,right:6},onClick:()=>navigator.clipboard.writeText(e).then(()=>n(!0)),children:C(t?M.default:N.default,{fontSize:`small`})})]})}function R({title:e,children:t}){return d(m,{component:`section`,sx:{display:`grid`,gap:1.5,minWidth:0,fontSize:14,lineHeight:1.6,"& p":{m:0,maxWidth:`80ch`}},children:[C(g,{component:`h2`,sx:{fontSize:17,fontWeight:650},children:e}),t]})}var z=`https://stellaroptimizer.com/#/teams/import?data=z.<base64url(deflateRaw(JSON))>`;function B(){return d(R,{title:`Team links`,children:[C(`p`,{children:`A team link opens a team from another site in Stellar Optimizer: its members, their builds and its rotation. The player imports it as a new team, then runs it on those builds or switches to their own. No server or API is needed: the team rides in the link.`}),C(L,{text:z}),C(`p`,{children:`The format (fields, rules, rotation syntax and code to make the link) is on its own page.`}),C(`div`,{children:C(_,{variant:`outlined`,color:`inherit`,href:`/import-spec/`,target:`_blank`,rel:`noopener`,children:`Team link format`})})]})}var V=[{path:``,label:`Overview`,pane:C(q,{})},{path:`KeyNaming`,label:`Key names`,pane:C(J,{})},{path:`StatKey`,label:C(`code`,{children:`StatKey`}),pane:C(Z,{})},{path:`ArtifactSetKey`,label:C(`code`,{children:`ArtifactSetKey`}),pane:C(Q,{})},{path:`CharacterKey`,label:C(`code`,{children:`CharacterKey`}),pane:C($,{})},{path:`WeaponKey`,label:C(`code`,{children:`WeaponKey`}),pane:C(te,{})},{path:`MaterialKey`,label:C(`code`,{children:`MaterialKey`}),pane:C(ne,{})},{path:`TeamLink`,label:`Team links`,pane:C(B,{})},{path:`VersionHistory`,label:`Version history`,pane:C(re,{})}];function H(){let e=l(`/doc/:currentTab`)?.params.currentTab??``,t=u(e=>e.breakpoints.up(`md`));return d(m,{sx:{display:`flex`,flexDirection:`column`,gap:1.5,mb:1},children:[C(k,{title:`Documentation`,count:`GOOD version 3`}),d(m,{sx:{display:`grid`,gap:1.5,gridTemplateColumns:{xs:`minmax(0, 1fr)`,md:`200px minmax(0, 1fr)`},alignItems:`start`},children:[C(D,{component:`nav`,orientation:t?`vertical`:`horizontal`,variant:`scrollable`,scrollButtons:!1,value:V.some(({path:t})=>t===e)?e:!1,"aria-label":`Documentation`,sx:{minHeight:0,position:{md:`sticky`},top:{md:`calc(var(--site-header, 57px) + 12px)`},maxHeight:{md:`calc(100vh - var(--site-header, 57px) - 24px)`},borderBottom:{xs:1,md:0},borderRight:{md:1},borderColor:{xs:`divider`,md:`divider`},"& .MuiTab-root":{minHeight:{xs:44,md:38},minWidth:0,maxWidth:`none`,px:1.5,alignItems:{md:`flex-start`},fontSize:14,color:`text.secondary`,transition:`color .12s`,"&:hover, &.Mui-selected":{color:`text.primary`}}},children:V.map(({path:e,label:t})=>C(E,{value:e,label:t,component:b,to:e},e))}),C(r,{sx:{p:{xs:1.5,sm:2.5},display:`grid`,gap:3,minWidth:0},children:C(P.Suspense,{fallback:C(w,{variant:`rounded`,height:600}),children:C(h,{children:V.map(({path:e,pane:t})=>C(p,{path:e,element:t},e))})})})]})]})}var U=`interface IGOOD {
+  format: "GOOD" // A way for people to recognize this format.
+  version: number // GOOD API version.
+  source: string // The app that generates this data.
+  characters?: ICharacter[]
+  artifacts?: IArtifact[]
+  weapons?: IWeapon[]
+  materials?: { // Added in version 2
+    [key:MaterialKey]: number
+  }
+}`,W=`interface IArtifact {
+  setKey: SetKey //e.g. "GladiatorsFinale"
+  slotKey: SlotKey //e.g. "plume"
+  level: number //0-20 inclusive
+  rarity: number //1-5 inclusive
+  mainStatKey: StatKey
+  location: CharacterKey|"" //where "" means not equipped.
+  lock: boolean //Whether the artifact is locked in game.
+  substats: ISubstat[]
+  // Below are new to GOOD 3
+  totalRolls?: number // 3-9 for valid 5* artifacts; includes starting rolls
+  astralMark?: boolean // Favorite star in-game
+  elixirCrafted?: boolean // Flag for if the artifact was created using Sanctifying Elixir. This guarantees the main stat + 2 additional rolls on the first 2 substats
+  unactivatedSubstats?: ISubstat[] // Unactivated substat(s). Once a substat is activated, it should be moved to \`substats\` instead
+}
+
+interface ISubstat {
+  key: StatKey //e.g. "critDMG_"
+  value: number //e.g. 19.4
+  // Below is new to GOOD 3
+  initialValue?: number // Initial roll of the artifact, if it is known. This includes the first roll of this stat, even if it was not revealed initially e.g. from \`unactivatedSubstats\`
+}
+
+type SlotKey = "flower" | "plume" | "sands" | "goblet" | "circlet"`,G=`interface IWeapon {
+  key: WeaponKey //"CrescentPike"
+  level: number //1-90 inclusive
+  ascension: number //0-6 inclusive. need to disambiguate 80/90 or 80/80
+  refinement: number //1-5 inclusive
+  location: CharacterKey | "" //where "" means not equipped.
+  lock: boolean //Whether the weapon is locked in game.
+}`,K=`interface ICharacter {
+  key: CharacterKey //e.g. "Rosaria"
+  level: number //1-100 inclusive
+  constellation: number //0-6 inclusive
+  ascension: number //0-6 inclusive. need to disambiguate 80/90 or 80/80
+  talent: { //does not include boost from constellations. 1-15 inclusive
+    auto: number
+    skill: number
+    burst: number
+  }
+}`;function q(){return d(f,{children:[d(R,{title:`Genshin Open Object Description (GOOD)`,children:[d(`p`,{children:[C(`strong`,{children:`GOOD`}),` is a data format description to map Genshin Data into a parsable JSON. This is intended to be a standardized format to allow Genshin developers/programmers to transfer data without needing manual conversion.`]}),C(`p`,{children:`Stellar Optimizer's database export conforms to this format. For compatibility with other GOOD tools, exports keep the source name shown in the examples below.`}),C(L,{text:U})]}),C(R,{title:`Artifacts`,children:C(L,{text:W})}),C(R,{title:`Weapons`,children:C(L,{text:G})}),C(R,{title:`Characters`,children:C(L,{text:K})})]})}function J(){return d(R,{title:`Key names`,children:[d(`p`,{children:[`The keys in the GOOD format, like Artifact sets, weapon keys, character keys, are all in `,C(`strong`,{children:`PascalCase`}),`. This makes the name easy to derive from the in-game text, assuming no renames occur. If a rename is needed, then the standard will have to increment versions. (Last change was in 1.2 when the Prototype weapons were renamed)`]}),C(`p`,{children:`To derive the PascalKey from a specific name, remove all symbols from the name, and Capitalize each word:`}),[[`Gladiator's Finale`,`GladiatorsFinale`],[`Spirit Locket of Boreas`,`SpiritLocketOfBoreas`],[`"The Catch"`,`TheCatch`]].map(([e,t])=>d(`p`,{children:[e,` → `,C(`code`,{children:t})]},t))]})}function Y({type:e,keys:t,children:n}){return d(R,{title:C(`code`,{children:e}),children:[n,C(L,{text:`type ${e}\n  = ${t.map(([e,t])=>`"${e}" // ${t}`).join(`
+  | `)}`})]})}var X=e=>[...new Set(e)].sort();function Z(){let{t:e}=v(`statKey_gen`);return C(Y,{type:`StatKey`,keys:[`hp`,`hp_`,`atk`,`atk_`,`def`,`def_`,`eleMas`,`enerRech_`,`heal_`,`critRate_`,`critDMG_`,`physical_dmg_`,`anemo_dmg_`,`geo_dmg_`,`electro_dmg_`,`hydro_dmg_`,`pyro_dmg_`,`cryo_dmg_`,`dendro_dmg_`].map(t=>[t,`${e(t)}${j(t)}`])})}function Q(){let{t:e}=v(`artifactNames_gen`);return C(Y,{type:`ArtifactSetKey`,keys:X(a).map(t=>[t,e(t)])})}function $(){let{t:e}=v(`charNames_gen`),r=i(),{gender:a}=n();return C(Y,{type:`CharacterKey`,keys:X(t).map(t=>[t,e(ee(r.chars.LocationToCharacterKey(t),a))])})}function te(){let{t:e}=v(`weaponNames_gen`);return C(Y,{type:`WeaponKey`,keys:X(o).map(t=>[t,e(t)])})}function ne(){let{t:e}=v(`material_gen`);return C(Y,{type:`MaterialKey`,keys:X(Object.keys(A.material)).map(t=>[t,e(`${t}.name`)]),children:d(`p`,{children:[`The item names are taken from the english translation, and then converted into`,` `,C(T,{component:b,to:`/doc/KeyNaming`,color:`inherit`,children:C(`code`,{children:`PascalCase`})}),`.`]})})}function re(){return d(f,{children:[d(R,{title:`Version 3`,children:[d(`p`,{children:[`Adds new fields to `,C(`code`,{children:`IArtifact`}),` to represent new in-game properties, store initial rolls for reroll information, and help differentiate between 3 and 4-line starts for 5* artifacts. All other fields remain the same. V3 is backwards compatible with V2.`]}),d(`p`,{children:[`New fields for `,C(`code`,{children:`IArtifact`}),`:`,` `,C(`code`,{children:`totalRolls, astralMark, elixirCrafted, unactivatedSubstats`})]}),d(`p`,{children:[`New field for `,C(`code`,{children:`ISubstat`}),`: `,C(`code`,{children:`initialValue`})]})]}),C(R,{title:`Version 2`,children:d(`p`,{children:[`Adds `,C(`code`,{children:`materials`}),` field to `,C(`code`,{children:`IGOOD`}),`. All other fields remain the same. V2 is backwards compatible with V1.`]})}),C(R,{title:`Version 1`,children:d(`p`,{children:[`Created general `,C(`code`,{children:`IGOOD`}),` format with character, weapon, artifact fields.`]})})]})}export{H as default};
