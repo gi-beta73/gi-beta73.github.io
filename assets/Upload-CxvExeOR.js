@@ -1,1 +1,0 @@
-import{t as e}from"./rolldown-runtime-C0FnF6B9.js";import{H as t,Sn as n,ai as r}from"./vendor-exb688RX.js";var i=e((e=>{var i=n();Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var a=i(t()),o=r();e.default=(0,a.default)((0,o.jsx)(`path`,{d:`M5 20h14v-2H5v2zm0-10h4v6h6v-6h4l-7-7-7 7z`}),`Upload`)}));export{i as t};

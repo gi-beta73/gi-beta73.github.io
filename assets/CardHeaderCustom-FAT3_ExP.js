@@ -1,1 +1,0 @@
-import{G as e,Tt as t,W as n,jt as r}from"./vendor-exb688RX.js";function i({avatar:i,title:a,action:o,compact:s=!1}){return e(t,{display:`flex`,gap:1,p:s?1.5:2,alignItems:`center`,children:[i,n(r,{variant:s?`subtitle2`:`subtitle1`,sx:{flexGrow:1},children:a}),o&&n(r,{variant:`caption`,children:o})]})}export{i as t};

@@ -1,1 +1,0 @@
-import{o as e}from"./rolldown-runtime-C0FnF6B9.js";import{ai as t,en as n,tn as r}from"./vendor-exb688RX.js";r();var i=e(t()),a=n((0,i.jsx)(`path`,{d:`M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z`}),`Download`);export{a as t};
