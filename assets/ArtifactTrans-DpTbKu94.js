@@ -1,0 +1,1 @@
+import{N as e}from"./app-core-CgYXeeNM.js";import{W as t}from"./vendor-exb688RX.js";function n({setKey:n,slotKey:r}){return t(e,{ns:`artifact_${n}_gen`,key18:`pieces.${r}.name`})}function r({setKey:n}){return t(e,{ns:`artifactNames_gen`,key18:n})}function i({slotKey:n}){return t(e,{ns:`artifact`,key18:`slotName.${n}`})}export{n,i as r,r as t};
