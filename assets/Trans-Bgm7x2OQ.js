@@ -1,1 +1,0 @@
-import{In as e,N as t}from"./app-core-DhbGRL_I.js";import{W as n}from"./vendor-exb688RX.js";import{r}from"./src-DBhUpSrO.js";function i(e,t){return r(e,`icon`,t)||``}function a({characterKey:r,gender:i=`F`}){let a=e(r,i);return n(t,{ns:`charNames_gen`,key18:a})}export{i as n,a as t};

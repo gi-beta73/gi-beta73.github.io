@@ -1,1 +1,0 @@
-import{t as e}from"./statName-C-7E3jr7.js";var t=[`hp_`,`def_`,`atk_`];function n(e){return t.includes(e)?`%`:``}var r=t=>`${e(t)}${n(t)}`;export{n,r as t};
