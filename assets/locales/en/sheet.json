@@ -229,7 +229,7 @@
       "lunarbloom": "After a party member triggers a <lunarbloom>Lunar-Bloom</lunarbloom> Reaction",
       "overload": "After a party member triggers an <overloaded>Overloaded</overloaded> Reaction",
       "vaporize": "After a party member triggers an <vaporize>Vaporize</vaporize> Reaction",
-      "melt": "After a party member triggers a <vaporize>Melt</vaporize> Reaction",
+      "melt": "After a party member triggers a <melt>Melt</melt> Reaction",
       "stellarswirl": "After a party member triggers a  <stellarswirl>Stellar Swirl</stellarswirl> Reaction"
     },
     "nightsoul": {
