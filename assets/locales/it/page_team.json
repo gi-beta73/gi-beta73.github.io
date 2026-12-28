@@ -1121,7 +1121,8 @@
     "rotationTime": {
       "label": "Tempo di rotazione",
       "info": "Quanto dura una rotazione, per il DPS. Salvato per questa squadra.",
-      "playedInfo": "Quanto dura una rotazione così come è giocata, per il DPS."
+      "playedInfo": "Quanto dura una rotazione così come è giocata, per il DPS.",
+      "paceInfo": "La prima rotazione dura {{first}} s, le successive {{loop}} s. Il DPS le conta tutte."
     },
     "sens": {
       "title": "Cosa aumenta i danni della squadra",
@@ -1209,6 +1210,7 @@
       "share": "dei danni",
       "memberDps": "{{value}} DPS",
       "rotation": "Rotazione",
+      "firstRotation": "Prima rotazione",
       "seconds": "{{value}} s",
       "rotationDamage": "Danni per rotazione",
       "menuHint": "Un'immagine di questo risultato"
@@ -1988,6 +1990,7 @@
         "investTitle": "Investimento in costellazioni",
         "notes": "Note",
         "seconds": "Rotazione di {{seconds}}s",
+        "firstSeconds": "Prima rotazione {{seconds}}s",
         "standardTalents": "{{standard}} · Talenti {{talents}}",
         "teamDmg": "Danni della squadra",
         "tipBody": "Una scheda della squadra e grafici di armi, set di manufatti e costellazioni, come immagini per Discord, Reddit o X.",
@@ -3441,7 +3444,8 @@
         "xiaoJump": "Xiao: scrivi il salto prima di ogni picchiata. Durante Castigo di ogni male, J è il suo salto alto; HP da lì è una picchiata alta, LP una bassa. Con l'Assistenza adeptica di Xianyun, scrivi lo stesso: si giocano il salto e la picchiata assistiti.",
         "xiaoRotation": "Xiao: entrambe le cariche dell'abilità, poi Q, poi 12 salti con picchiata: 12 entrano nei 15 s di Castigo di ogni male, 13 a malapena. [collision] aggiunge il colpo durante la caduta ([collision=0.5]: su metà)."
       },
-      "syntaxTitle": "Come si scrive"
+      "syntaxTitle": "Come si scrive",
+      "firstLength": "la prima {{seconds}} s"
     },
     "sheet": {
       "colWeapon": "Arma",
