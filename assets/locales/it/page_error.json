@@ -40,5 +40,9 @@
     "sent": "Inviata. Grazie, è di grande aiuto.",
     "title": "Invia allo sviluppatore",
     "what": "Invia l'errore, i dettagli di questa pagina, i tuoi ultimi clic e una copia dei tuoi dati salvati, che solo lo sviluppatore del sito può leggere."
+  },
+  "start": {
+    "failed": "L’app non si è caricata. Controlla la connessione e riprova.",
+    "slow": "Il caricamento richiede più tempo del solito. Se non succede nulla, controlla la connessione e riprova."
   }
 }
