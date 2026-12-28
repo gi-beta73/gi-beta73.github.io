@@ -63,7 +63,10 @@
     "titleNew": "Aggiungi un manufatto",
     "updatedToast": "Manufatto aggiornato",
     "wornBy": "Indossato da",
-    "screenshotAlt": "Screenshot da cui leggere i valori del manufatto"
+    "screenshotAlt": "Screenshot da cui leggere i valori del manufatto",
+    "unreadable_one": "Impossibile leggere {{names}}. Vanno bene le immagini PNG e JPG.",
+    "unreadable_many": "Impossibile leggere {{count}} immagini ({{names}}). Vanno bene le immagini PNG e JPG.",
+    "unreadable_other": "Impossibile leggere {{count}} immagini ({{names}}). Vanno bene le immagini PNG e JPG."
   },
   "slot": "Slot",
   "setEffectNum": "{{setNum}} pezzi",

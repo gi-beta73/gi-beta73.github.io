@@ -63,7 +63,10 @@
     "titleNew": "Añadir un artefacto",
     "updatedToast": "Artefacto actualizado",
     "wornBy": "Lo lleva",
-    "screenshotAlt": "Captura de la que leer los valores del artefacto"
+    "screenshotAlt": "Captura de la que leer los valores del artefacto",
+    "unreadable_one": "No se pudo leer {{names}}. Funcionan las imágenes PNG y JPG.",
+    "unreadable_many": "No se pudieron leer {{count}} imágenes ({{names}}). Funcionan las imágenes PNG y JPG.",
+    "unreadable_other": "No se pudieron leer {{count}} imágenes ({{names}}). Funcionan las imágenes PNG y JPG."
   },
   "slot": "Ranura",
   "setEffectNum": "{{setNum}} piezas",

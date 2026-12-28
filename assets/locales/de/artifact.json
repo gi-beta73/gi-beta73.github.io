@@ -61,7 +61,9 @@
     "titleNew": "Artefakt hinzufügen",
     "updatedToast": "Artefakt aktualisiert",
     "wornBy": "Getragen von",
-    "screenshotAlt": "Screenshot, aus dem die Artefaktwerte gelesen werden"
+    "screenshotAlt": "Screenshot, aus dem die Artefaktwerte gelesen werden",
+    "unreadable_one": "{{names}} konnte nicht gelesen werden. PNG- und JPG-Bilder funktionieren.",
+    "unreadable_other": "{{count}} Bilder konnten nicht gelesen werden ({{names}}). PNG- und JPG-Bilder funktionieren."
   },
   "slot": "Platz",
   "setEffectNum": "{{setNum}}er-Set",

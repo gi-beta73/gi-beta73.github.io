@@ -45,7 +45,12 @@
     },
     "edited": "Modifiée {{when}}",
     "name": "Nom de la base de données",
-    "swapTip": "Utiliser cette base de données : celle utilisée actuellement est conservée."
+    "swapTip": "Utiliser cette base de données : celle utilisée actuellement est conservée.",
+    "failed": {
+      "copy": "La base de données n’a pas pu être copiée. Essayez « Télécharger ».",
+      "download": "La base de données n’a pas pu être téléchargée. Essayez « Presse-papiers ».",
+      "save": "Impossible d’enregistrer. Votre navigateur n’a peut-être plus de place pour ce site."
+    }
   },
   "uploadCard": {
     "title": "Importer une base de données",

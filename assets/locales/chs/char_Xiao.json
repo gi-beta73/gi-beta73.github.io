@@ -14,7 +14,8 @@
     "featheredStacks": "奋羽层数上限",
     "grandAccordEnergy": "恢复的元素能量（每场战斗一次）",
     "c1Energy": "消耗奋羽时恢复的元素能量",
-    "c2Cond": "在场上受到的攻击次数",
-    "c6FeatheredDmg": "奋羽额外伤害（每消耗一层）"
+    "c2Cond": "在场上损失生命值的次数",
+    "c6FeatheredDmg": "奋羽额外伤害（每消耗一层）",
+    "c1Feathered": "获得<strong>奋羽</strong>后"
   }
 }

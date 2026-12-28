@@ -59,7 +59,8 @@
     "titleNew": "เพิ่มอาร์ติแฟกต์",
     "updatedToast": "อัปเดตอาร์ติแฟกต์แล้ว",
     "wornBy": "สวมใส่โดย",
-    "screenshotAlt": "ภาพหน้าจอที่ใช้อ่านค่าอาร์ติแฟกต์"
+    "screenshotAlt": "ภาพหน้าจอที่ใช้อ่านค่าอาร์ติแฟกต์",
+    "unreadable_other": "อ่านภาพ {{count}} ภาพไม่ได้ ({{names}}) ใช้ภาพ PNG และ JPG ได้"
   },
   "slot": "ช่อง",
   "setEffectNum": "เซ็ต {{setNum}} ชิ้น",

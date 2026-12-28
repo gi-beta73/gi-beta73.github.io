@@ -9,5 +9,6 @@
   "c1Cond": "Manifestações de Miragem nos últimos 6s (um acúmulo por paisagem)",
   "c4Cond": "Inimigo perto de uma Miragem que se manifestou",
   "c6CritCond": "Recebeu Purificação nos últimos 3s",
-  "c6Hits": "Instâncias de Dano de Ataque Normal"
+  "c6Hits": "Instâncias de Dano de Ataque Normal",
+  "cleansingAtk": "ATQ usado para a Purificação"
 }

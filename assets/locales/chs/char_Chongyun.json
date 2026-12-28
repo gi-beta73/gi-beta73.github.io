@@ -7,7 +7,6 @@
   "blades": "召唤的灵刃数量",
   "enlightened": {
     "bladeDmg": "灵刃协同攻击伤害",
-    "fieldActive": "<strong>重华叠霜</strong>领域持续期间",
     "c6AfterCast": "施放<strong>灵刃·重华叠霜</strong>或<strong>灵刃·云开星落</strong>后"
   }
 }

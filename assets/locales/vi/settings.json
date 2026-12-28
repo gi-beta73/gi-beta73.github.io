@@ -43,7 +43,12 @@
     },
     "edited": "Đã sửa {{when}}",
     "name": "Tên cơ sở dữ liệu",
-    "swapTip": "Dùng cơ sở dữ liệu này: cái đang dùng hiện tại vẫn được giữ."
+    "swapTip": "Dùng cơ sở dữ liệu này: cái đang dùng hiện tại vẫn được giữ.",
+    "failed": {
+      "copy": "Không thể sao chép cơ sở dữ liệu. Hãy thử Tải xuống.",
+      "download": "Không thể tải cơ sở dữ liệu xuống. Hãy thử Bộ nhớ tạm.",
+      "save": "Không thể lưu. Có thể trình duyệt không còn dung lượng cho trang này."
+    }
   },
   "uploadCard": {
     "title": "Tải cơ sở dữ liệu lên",

@@ -13,7 +13,7 @@
     "lithicUnity": "El personaje en uso tiene <strong>unidad lítica</strong> (cerca de una cresta de piedra)",
     "c1TwoSteles": "Un personaje con <strong>unidad lítica</strong> está afectado por 2 crestas de piedra",
     "empyreanMult": "Daño de resonancia empírea (del original)",
-    "c2JadeShield": "Personajes protegidos por el <strong>escudo de jade</strong> (la condición de escudo de la Habilidad)",
-    "c6SpearDmg": "Daño de la lanza pétrea de esplendor celestial"
+    "c6SpearDmg": "Daño de la lanza pétrea de esplendor celestial",
+    "lithicUnityFor": "Para Zhongli, también fuera del campo, y el personaje en uso"
   }
 }

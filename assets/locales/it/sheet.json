@@ -316,10 +316,11 @@
       "both": "{{val}} conta sia come <strong>Yang</strong> sia come <strong>Yin</strong>"
     },
     "talentEnhance": "I talenti sono potenziati",
-    "accord": "<strong>Patto</strong>: la squadra ha un personaggio Yang e uno Yin",
+    "accord": "<strong>Patto</strong>: la squadra ha almeno due personaggi Illuminati, tra cui uno Yang e uno Yin",
     "noAccord": {
       "yang": "Ancora nessun <strong>Patto</strong>: alla squadra serve anche un personaggio Illuminato <strong>Yin</strong>, con la sua missione <strong>Annali dell'Illuminazione</strong> attivata",
-      "yin": "Ancora nessun <strong>Patto</strong>: alla squadra serve anche un personaggio Illuminato <strong>Yang</strong>, con la sua missione <strong>Annali dell'Illuminazione</strong> attivata"
+      "yin": "Ancora nessun <strong>Patto</strong>: alla squadra serve anche un personaggio Illuminato <strong>Yang</strong>, con la sua missione <strong>Annali dell'Illuminazione</strong> attivata",
+      "both": "Ancora nessun <strong>Patto</strong>: alla squadra serve anche un altro personaggio Illuminato, con la sua missione <strong>Annali dell'Illuminazione</strong> attivata"
     },
     "grandAccordCond": "Grande Patto",
     "grandAccordParty": "Un personaggio Yang e uno Yin hanno usato abilità o Tripudio elementale a breve distanza: la squadra ottiene <strong>Grande Patto</strong>",

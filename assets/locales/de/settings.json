@@ -44,7 +44,12 @@
     },
     "edited": "Bearbeitet {{when}}",
     "name": "Name der Datenbank",
-    "swapTip": "Diese Datenbank nutzen: Die jetzige bleibt erhalten."
+    "swapTip": "Diese Datenbank nutzen: Die jetzige bleibt erhalten.",
+    "failed": {
+      "copy": "Die Datenbank konnte nicht kopiert werden. Versuche es mit „Herunterladen“.",
+      "download": "Die Datenbank konnte nicht heruntergeladen werden. Versuche es mit „Zwischenablage“.",
+      "save": "Das konnte nicht gespeichert werden. Vielleicht hat dein Browser für diese Seite keinen Platz mehr."
+    }
   },
   "uploadCard": {
     "title": "Datenbank hochladen",

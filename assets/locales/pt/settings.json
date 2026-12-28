@@ -45,7 +45,12 @@
     },
     "edited": "Editado {{when}}",
     "name": "Nome do banco de dados",
-    "swapTip": "Usar este banco de dados: o que está em uso agora é mantido."
+    "swapTip": "Usar este banco de dados: o que está em uso agora é mantido.",
+    "failed": {
+      "copy": "Não foi possível copiar o banco de dados. Tente Baixar.",
+      "download": "Não foi possível baixar o banco de dados. Tente Área de transferência.",
+      "save": "Não foi possível salvar. Talvez seu navegador não tenha mais espaço para este site."
+    }
   },
   "uploadCard": {
     "title": "Envio de banco de dados",

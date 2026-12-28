@@ -7,7 +7,6 @@
   "blades": "소환한 영도",
   "enlightened": {
     "bladeDmg": "영도 협동 공격 피해",
-    "fieldActive": "<strong>중첩의 서리</strong> 영역 지속 중",
     "c6AfterCast": "<strong>영도·중첩의 서리</strong> 또는 <strong>영도·떨어지는 별</strong> 사용 후"
   }
 }

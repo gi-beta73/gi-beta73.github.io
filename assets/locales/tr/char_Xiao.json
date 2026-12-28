@@ -14,7 +14,8 @@
     "featheredStacks": "Maks. Tüylü Dövüş kademesi",
     "grandAccordEnergy": "Yenilenen Enerji (savaş başına bir kez)",
     "c1Energy": "Tüylü Dövüş tüketildiğinde yenilenen Enerji",
-    "c2Cond": "Alandayken alınan darbeler",
-    "c6FeatheredDmg": "Tüylü Dövüş ek Hasarı (tüketilen kademe başına)"
+    "c2Cond": "Alandayken Can kaybetme sayısı",
+    "c6FeatheredDmg": "Tüylü Dövüş ek Hasarı (tüketilen kademe başına)",
+    "c1Feathered": "<strong>Tüylü Dövüş</strong> kazandıktan sonra"
   }
 }

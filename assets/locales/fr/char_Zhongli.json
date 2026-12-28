@@ -13,7 +13,7 @@
     "lithicUnity": "Le personnage déployé a une <strong>unité lithique</strong> (près d’une dorsale rocheuse)",
     "c1TwoSteles": "Un personnage avec une <strong>unité lithique</strong> est affecté par 2 dorsales rocheuses",
     "empyreanMult": "DGT de Résonance d’Empyrée (de l’original)",
-    "c2JadeShield": "Personnages protégés par le <strong>Bouclier de jade</strong> (la condition de bouclier de la compétence)",
-    "c6SpearDmg": "DGT de la lance de pierre de Ciel resplendissant"
+    "c6SpearDmg": "DGT de la lance de pierre de Ciel resplendissant",
+    "lithicUnityFor": "Pour Zhongli, même non déployé, et le personnage déployé"
   }
 }

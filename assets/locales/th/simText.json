@@ -414,7 +414,7 @@
   "High Plunge": "พุ่งลงจากที่สูง",
   "Low Plunge": "พุ่งลงจากที่ต่ำ",
   "Xiao: a Plunging Attack needs a jump right before it (\"J HP\" or \"J LP\"): one without it is played without the jump’s frames.": "Xiao: โจมตีพุ่งลงต้องมีการกระโดดก่อนหน้าทันที (“J HP” หรือ “J LP”): หากไม่มี จะเล่นโดยไม่รวมเฟรมกระโดด",
-  "Xiao C2 (Enlightened): Bane of All Evil's HP drain counts as DMG he takes (a CRIT DMG stack each second); enemy hits are not modelled.": "Xiao C2 (ไขศาสตร์ลับ): พลังชีวิตที่เสียจาก Bane of All Evil นับเป็นความเสียหายที่เขาได้รับ (ได้สแต็คความแรงคริทุกวินาที) ไม่ได้จำลองการโจมตีจากศัตรู",
+  "Xiao C2 (Enlightened): Bane of All Evil's HP drain gives a CRIT DMG stack each second; enemy hits are not modelled.": "Xiao C2 (ไขศาสตร์ลับ): พลังชีวิตที่เสียจาก Bane of All Evil ให้สแต็คความแรงคริทุกวินาที ไม่ได้จำลองการโจมตีจากศัตรู",
   "Xilonen cannot Charged Attack in Nightsoul": "Xilonen ใช้ชาร์จโจมตีในพรวิญญาณราตรีไม่ได้",
   "Xilonen: A1 and A4 are assumed unlocked.": "Xilonen: ถือว่าปลดล็อก A1 และ A4 แล้ว",
   "Sweeping Fervor shield": "โล่ Sweeping Fervor",

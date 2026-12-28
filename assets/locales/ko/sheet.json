@@ -300,10 +300,11 @@
       "both": "{{val}}: <strong>양기운</strong>과 <strong>음기운</strong> 모두로 간주"
     },
     "talentEnhance": "특성이 강화됨",
-    "accord": "<strong>소합일</strong>: 파티에 양기운 캐릭터와 음기운 캐릭터가 있음",
+    "accord": "<strong>소합일</strong>: 파티에 각성 캐릭터가 2명 이상 있고, 그중에 양기운과 음기운 캐릭터가 모두 있음",
     "noAccord": {
       "yang": "아직 <strong>소합일</strong>이 아님: 파티에 각성·<strong>음기운</strong> 캐릭터도 필요하며, 그 파티원의 <strong>각성 비전록</strong> 임무 스위치가 켜져 있어야 함",
-      "yin": "아직 <strong>소합일</strong>이 아님: 파티에 각성·<strong>양기운</strong> 캐릭터도 필요하며, 그 파티원의 <strong>각성 비전록</strong> 임무 스위치가 켜져 있어야 함"
+      "yin": "아직 <strong>소합일</strong>이 아님: 파티에 각성·<strong>양기운</strong> 캐릭터도 필요하며, 그 파티원의 <strong>각성 비전록</strong> 임무 스위치가 켜져 있어야 함",
+      "both": "아직 <strong>소합일</strong>이 아님: 파티에 각성 캐릭터가 한 명 더 필요하며, 그 파티원의 <strong>각성 비전록</strong> 임무 스위치가 켜져 있어야 함"
     },
     "grandAccordCond": "대합일",
     "grandAccordParty": "양기운 캐릭터와 음기운 캐릭터가 짧은 간격으로 원소전투 스킬 또는 원소폭발 사용: 파티가 <strong>대합일</strong> 획득",

@@ -63,7 +63,10 @@
     "titleNew": "Adicionar um artefato",
     "updatedToast": "Artefato atualizado",
     "wornBy": "Usado por",
-    "screenshotAlt": "Captura de tela para ler os valores do artefato"
+    "screenshotAlt": "Captura de tela para ler os valores do artefato",
+    "unreadable_one": "Não foi possível ler {{names}}. Imagens PNG e JPG funcionam.",
+    "unreadable_many": "Não foi possível ler {{count}} imagens ({{names}}). Imagens PNG e JPG funcionam.",
+    "unreadable_other": "Não foi possível ler {{count}} imagens ({{names}}). Imagens PNG e JPG funcionam."
   },
   "slot": "Slot",
   "setEffectNum": "Conj. de {{setNum}} pç.",

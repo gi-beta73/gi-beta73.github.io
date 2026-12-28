@@ -13,7 +13,7 @@
     "lithicUnity": "현재 필드 위 캐릭터가 <strong>천암 동심</strong> 보유(암주 근처)",
     "c1TwoSteles": "<strong>천암 동심</strong>을 보유한 캐릭터가 암주 2개의 영향을 받음",
     "empyreanMult": "천도의 공명 피해(기존 대비)",
-    "c2JadeShield": "<strong>옥홀 방패</strong>의 보호를 받는 캐릭터(스킬의 보호막 조건)",
-    "c6SpearDmg": "찬란한 천도 바위창 피해"
+    "c6SpearDmg": "찬란한 천도 바위창 피해",
+    "lithicUnityFor": "종려(대기 상태 포함)와 필드 위 캐릭터에게 적용"
   }
 }

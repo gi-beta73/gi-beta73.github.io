@@ -9,5 +9,6 @@
   "c1Cond": "Manifestazioni di Enigma negli ultimi 6 s (un accumulo per paesaggio)",
   "c4Cond": "Avversario vicino a un Enigma manifestato",
   "c6CritCond": "Purificazione ottenuta negli ultimi 3 s",
-  "c6Hits": "Colpi con DAN da attacco normale"
+  "c6Hits": "Colpi con DAN da attacco normale",
+  "cleansingAtk": "ATT usato per la Purificazione"
 }

@@ -7,7 +7,6 @@
   "blades": "Lâminas Espirituais evocadas",
   "enlightened": {
     "bladeDmg": "Dano da Lâmina Espiritual coordenada",
-    "fieldActive": "Enquanto o campo da <strong>Geada de Chongyun</strong> durar",
     "c6AfterCast": "Depois de usar <strong>Lâmina Espiritual - Geada de Chongyun</strong> ou <strong>Lâmina Espiritual - Estrela Cadente</strong>"
   }
 }

@@ -414,7 +414,7 @@
   "High Plunge": "Fall aus großer Höhe",
   "Low Plunge": "Fall aus niedriger Höhe",
   "Xiao: a Plunging Attack needs a jump right before it (\"J HP\" or \"J LP\"): one without it is played without the jump’s frames.": "Xiao: Ein Angriff aus dem Fall braucht direkt davor einen Sprung („J HP“ oder „J LP“): Einer ohne wird ohne die Frames des Sprungs gespielt.",
-  "Xiao C2 (Enlightened): Bane of All Evil's HP drain counts as DMG he takes (a CRIT DMG stack each second); enemy hits are not modelled.": "Xiao C2 (Erleuchtung): Der LP-Verlust durch „Geistervertreibung“ zählt als Schaden, den er erleidet (jede Sekunde eine KSCH-Stapelung); Treffer der Gegner sind nicht nachgebildet.",
+  "Xiao C2 (Enlightened): Bane of All Evil's HP drain gives a CRIT DMG stack each second; enemy hits are not modelled.": "Xiao C2 (Erleuchtung): Der LP-Verlust durch „Geistervertreibung“ gibt jede Sekunde eine KSCH-Stapelung; Treffer der Gegner sind nicht nachgebildet.",
   "Xilonen cannot Charged Attack in Nightsoul": "Xilonen kann im Nachtseelensegen keine heftigen Schläge ausführen",
   "Xilonen: A1 and A4 are assumed unlocked.": "Xilonen: A1 und A4 gelten als freigeschaltet.",
   "Sweeping Fervor shield": "Schild von „Schlag in die Saiten“",

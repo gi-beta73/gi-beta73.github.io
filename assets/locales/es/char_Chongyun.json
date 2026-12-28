@@ -7,7 +7,6 @@
   "blades": "Filos espirituales invocados",
   "enlightened": {
     "bladeDmg": "Daño del filo espiritual coordinado",
-    "fieldActive": "Mientras dura el campo de <strong>Estratos de escarcha</strong>",
     "c6AfterCast": "Tras usar <strong>Filo espiritual: Estratos de escarcha Chonghua</strong> o <strong>Filo espiritual: Estrella cortanubes</strong>"
   }
 }

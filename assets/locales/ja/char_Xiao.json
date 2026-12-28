@@ -14,7 +14,8 @@
     "featheredStacks": "奮羽の最大層数",
     "grandAccordEnergy": "元素エネルギーの回復（1戦闘に1回）",
     "c1Energy": "奮羽の消費時に回復する元素エネルギー",
-    "c2Cond": "出場中に受けたヒット数",
-    "c6FeatheredDmg": "奮羽の追加ダメージ（消費した1層につき）"
+    "c2Cond": "出場中にHPを失った回数",
+    "c6FeatheredDmg": "奮羽の追加ダメージ（消費した1層につき）",
+    "c1Feathered": "<strong>奮羽</strong>を獲得した後"
   }
 }

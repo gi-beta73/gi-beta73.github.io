@@ -59,7 +59,8 @@
     "titleNew": "聖遺物を追加",
     "updatedToast": "聖遺物を更新しました",
     "wornBy": "装備者",
-    "screenshotAlt": "聖遺物の数値を読み取るスクリーンショット"
+    "screenshotAlt": "聖遺物の数値を読み取るスクリーンショット",
+    "unreadable_other": "{{count}}枚の画像を読み取れませんでした（{{names}}）。PNGとJPGの画像に対応しています。"
   },
   "slot": "部位",
   "setEffectNum": "{{setNum}}セット",

@@ -300,10 +300,11 @@
       "both": "{{val}} được tính là cả <strong>Hiển Dương</strong> lẫn <strong>Động Âm</strong>"
     },
     "talentEnhance": "Thiên phú được cường hóa",
-    "accord": "<strong>Tiểu Hợp Nghi</strong>: đội có một nhân vật Hiển Dương và một nhân vật Động Âm",
+    "accord": "<strong>Tiểu Hợp Nghi</strong>: đội có ít nhất hai nhân vật Khải Huyền, trong đó có một Hiển Dương và một Động Âm",
     "noAccord": {
       "yang": "Chưa có <strong>Tiểu Hợp Nghi</strong>: đội còn cần một nhân vật Khải Huyền - <strong>Động Âm</strong>, đã bật công tắc nhiệm vụ <strong>Khải Huyền Bí Lục</strong> của chính thành viên đó",
-      "yin": "Chưa có <strong>Tiểu Hợp Nghi</strong>: đội còn cần một nhân vật Khải Huyền - <strong>Hiển Dương</strong>, đã bật công tắc nhiệm vụ <strong>Khải Huyền Bí Lục</strong> của chính thành viên đó"
+      "yin": "Chưa có <strong>Tiểu Hợp Nghi</strong>: đội còn cần một nhân vật Khải Huyền - <strong>Hiển Dương</strong>, đã bật công tắc nhiệm vụ <strong>Khải Huyền Bí Lục</strong> của chính thành viên đó",
+      "both": "Chưa có <strong>Tiểu Hợp Nghi</strong>: đội còn cần thêm một nhân vật Khải Huyền nữa, đã bật công tắc nhiệm vụ <strong>Khải Huyền Bí Lục</strong> của chính thành viên đó"
     },
     "grandAccordCond": "Đại Hợp Nghi",
     "grandAccordParty": "Một nhân vật Hiển Dương và một nhân vật Động Âm đã dùng Kỹ Năng Nguyên Tố hoặc Kỹ Năng Nộ gần nhau: đội nhận <strong>Đại Hợp Nghi</strong>",

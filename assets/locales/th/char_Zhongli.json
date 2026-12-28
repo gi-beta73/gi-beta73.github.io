@@ -13,7 +13,7 @@
     "lithicUnity": "ตัวละครในสนามมี <strong>Lithic Unity</strong> (อยู่ใกล้ Stone Stele)",
     "c1TwoSteles": "ตัวละครที่มี <strong>Lithic Unity</strong> ได้รับผลจาก Stone Stele 2 แท่ง",
     "empyreanMult": "ความเสียหายการสั่นพ้องแห่งนภาสูง (เทียบกับเดิม)",
-    "c2JadeShield": "ตัวละครที่ <strong>Jade Shield</strong> ปกป้อง (เงื่อนไขโล่ของสกิล)",
-    "c6SpearDmg": "ความเสียหายหอกหินของ Splendorous Heavens"
+    "c6SpearDmg": "ความเสียหายหอกหินของ Splendorous Heavens",
+    "lithicUnityFor": "สำหรับ Zhongli (รวมถึงตอนอยู่นอกสนาม) และตัวละครในสนาม"
   }
 }

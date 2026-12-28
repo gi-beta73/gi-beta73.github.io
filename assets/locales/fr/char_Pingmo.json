@@ -9,5 +9,6 @@
   "c1Cond": "Manifestations d’énigmes ces 6 dernières s (un cumul par paysage)",
   "c4Cond": "Ennemi à proximité d’une énigme manifestée",
   "c6CritCond": "A obtenu une purification ces 3 dernières s",
-  "c6Hits": "Instances de DGT d’attaque normale"
+  "c6Hits": "Instances de DGT d’attaque normale",
+  "cleansingAtk": "ATQ utilisée pour la purification"
 }

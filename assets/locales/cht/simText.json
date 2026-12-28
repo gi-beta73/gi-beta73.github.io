@@ -414,7 +414,7 @@
   "High Plunge": "高空下落攻擊",
   "Low Plunge": "低空下落攻擊",
   "Xiao: a Plunging Attack needs a jump right before it (\"J HP\" or \"J LP\"): one without it is played without the jump’s frames.": "魈：下落攻擊前必須緊接跳躍（「J HP」或「J LP」）：沒有寫跳躍時，執行時不含跳躍的幀數。",
-  "Xiao C2 (Enlightened): Bane of All Evil's HP drain counts as DMG he takes (a CRIT DMG stack each second); enemy hits are not modelled.": "魈 2命（啟玄）：靖妖儺舞消耗的生命值計為他受到的傷害（每秒疊加一層暴擊傷害）；未模擬敵人的攻擊。",
+  "Xiao C2 (Enlightened): Bane of All Evil's HP drain gives a CRIT DMG stack each second; enemy hits are not modelled.": "魈 2命（啟玄）：靖妖儺舞消耗生命值時，每秒疊加一層暴擊傷害；未模擬敵人的攻擊。",
   "Xilonen cannot Charged Attack in Nightsoul": "希諾寧在夜魂狀態下無法進行重擊",
   "Xilonen: A1 and A4 are assumed unlocked.": "希諾寧：假設已解鎖固有天賦 1 與 2。",
   "Sweeping Fervor shield": "熱情拂掃護盾",

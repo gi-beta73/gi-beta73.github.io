@@ -59,7 +59,8 @@
     "titleNew": "新增聖遺物",
     "updatedToast": "已更新聖遺物",
     "wornBy": "裝備者",
-    "screenshotAlt": "用於辨識聖遺物數值的螢幕截圖"
+    "screenshotAlt": "用於辨識聖遺物數值的螢幕截圖",
+    "unreadable_other": "有 {{count}} 張圖片無法讀取（{{names}}）。可以使用 PNG 和 JPG 圖片。"
   },
   "slot": "部位",
   "setEffectNum": "{{setNum}} 件套",

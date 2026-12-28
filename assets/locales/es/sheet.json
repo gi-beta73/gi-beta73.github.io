@@ -316,10 +316,11 @@
       "both": "{{val}} cuenta como <strong>yang</strong> y como <strong>yin</strong>"
     },
     "talentEnhance": "Los talentos se potencian",
-    "accord": "<strong>Avenencia</strong>: el equipo tiene un personaje yang y uno yin",
+    "accord": "<strong>Avenencia</strong>: el equipo tiene al menos dos personajes iluminados, entre ellos uno yang y uno yin",
     "noAccord": {
       "yang": "Aún sin <strong>avenencia</strong>: el equipo también necesita un personaje iluminado <strong>yin</strong>, con el interruptor de su propia misión <strong>Compendio de la iluminación</strong> activado",
-      "yin": "Aún sin <strong>avenencia</strong>: el equipo también necesita un personaje iluminado <strong>yang</strong>, con el interruptor de su propia misión <strong>Compendio de la iluminación</strong> activado"
+      "yin": "Aún sin <strong>avenencia</strong>: el equipo también necesita un personaje iluminado <strong>yang</strong>, con el interruptor de su propia misión <strong>Compendio de la iluminación</strong> activado",
+      "both": "Aún sin <strong>avenencia</strong>: el equipo también necesita otro personaje iluminado, con el interruptor de su propia misión <strong>Compendio de la iluminación</strong> activado"
     },
     "grandAccordCond": "Gran avenencia",
     "grandAccordParty": "Un personaje yang y uno yin usaron su Habilidad Elemental o Definitiva con poco tiempo de diferencia: el equipo obtiene <strong>gran avenencia</strong>",

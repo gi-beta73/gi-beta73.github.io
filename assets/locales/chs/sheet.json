@@ -300,10 +300,11 @@
       "both": "{{val}}同时视为<strong>显阳</strong>与<strong>洞阴</strong>"
     },
     "talentEnhance": "天赋获得强化",
-    "accord": "<strong>小合仪</strong>：队伍中有显阳角色和洞阴角色",
+    "accord": "<strong>小合仪</strong>：队伍中至少有两名启玄角色，且其中同时有显阳和洞阴角色",
     "noAccord": {
       "yang": "尚无<strong>小合仪</strong>：队伍还需要一名启玄·<strong>洞阴</strong>角色，且该成员自己的<strong>启玄存秘录</strong>任务开关已开启",
-      "yin": "尚无<strong>小合仪</strong>：队伍还需要一名启玄·<strong>显阳</strong>角色，且该成员自己的<strong>启玄存秘录</strong>任务开关已开启"
+      "yin": "尚无<strong>小合仪</strong>：队伍还需要一名启玄·<strong>显阳</strong>角色，且该成员自己的<strong>启玄存秘录</strong>任务开关已开启",
+      "both": "尚无<strong>小合仪</strong>：队伍还需要另一名启玄角色，且该成员自己的<strong>启玄存秘录</strong>任务开关已开启"
     },
     "grandAccordCond": "大合仪",
     "grandAccordParty": "显阳角色与洞阴角色在短时间内先后施放元素战技或元素爆发：队伍获得<strong>大合仪</strong>",

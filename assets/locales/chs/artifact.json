@@ -59,7 +59,8 @@
     "titleNew": "添加圣遗物",
     "updatedToast": "已更新圣遗物",
     "wornBy": "佩戴者",
-    "screenshotAlt": "用于识别圣遗物数值的截图"
+    "screenshotAlt": "用于识别圣遗物数值的截图",
+    "unreadable_other": "有 {{count}} 张图片无法读取（{{names}}）。可以使用 PNG 和 JPG 图片。"
   },
   "slot": "部位",
   "setEffectNum": "{{setNum}}件套",

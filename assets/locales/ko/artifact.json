@@ -59,7 +59,8 @@
     "titleNew": "성유물 추가",
     "updatedToast": "성유물 업데이트됨",
     "wornBy": "착용 캐릭터",
-    "screenshotAlt": "성유물 수치를 읽을 스크린샷"
+    "screenshotAlt": "성유물 수치를 읽을 스크린샷",
+    "unreadable_other": "이미지 {{count}}개를 읽을 수 없습니다({{names}}). PNG와 JPG 이미지를 사용할 수 있습니다."
   },
   "slot": "부위",
   "setEffectNum": "{{setNum}}세트",

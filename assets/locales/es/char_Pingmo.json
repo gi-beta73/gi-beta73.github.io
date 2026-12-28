@@ -9,5 +9,6 @@
   "c1Cond": "Transformaciones de vacío arcano en los últimos 6s (una carga por paisaje)",
   "c4Cond": "Enemigo cerca de un vacío arcano transformado",
   "c6CritCond": "Obtuvo purificación en los últimos 3s",
-  "c6Hits": "Golpes de Ataque Normal"
+  "c6Hits": "Golpes de Ataque Normal",
+  "cleansingAtk": "ATQ usado para la purificación"
 }

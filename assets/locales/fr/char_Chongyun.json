@@ -7,7 +7,6 @@
   "blades": "Lames éthérées invoquées",
   "enlightened": {
     "bladeDmg": "DGT de lame éthérée coordonnée",
-    "fieldActive": "Tant que le champ de <strong>Givre superposé</strong> dure",
     "c6AfterCast": "Après avoir utilisé <strong>Lame de l’esprit : Givre superposé</strong> ou <strong>Lame de l’esprit : Chute d’étoiles</strong>"
   }
 }

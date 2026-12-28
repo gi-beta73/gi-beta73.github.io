@@ -61,7 +61,9 @@
     "titleNew": "Yadigar ekle",
     "updatedToast": "Yadigar güncellendi",
     "wornBy": "Takan",
-    "screenshotAlt": "Yadigar değerleri için okunacak ekran görüntüsü"
+    "screenshotAlt": "Yadigar değerleri için okunacak ekran görüntüsü",
+    "unreadable_one": "{{names}} okunamadı. PNG ve JPG resimler kullanılabilir.",
+    "unreadable_other": "{{count}} resim okunamadı ({{names}}). PNG ve JPG resimler kullanılabilir."
   },
   "slot": "Yuva",
   "setEffectNum": "{{setNum}} Parçalı Set",

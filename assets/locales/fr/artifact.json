@@ -63,7 +63,10 @@
     "titleNew": "Ajouter un artéfact",
     "updatedToast": "Artéfact mis à jour",
     "wornBy": "Porté par",
-    "screenshotAlt": "Capture d’écran à analyser"
+    "screenshotAlt": "Capture d’écran à analyser",
+    "unreadable_one": "{{names}} n’a pas pu être lu. Les images PNG et JPG fonctionnent.",
+    "unreadable_many": "{{count}} images n’ont pas pu être lues ({{names}}). Les images PNG et JPG fonctionnent.",
+    "unreadable_other": "{{count}} images n’ont pas pu être lues ({{names}}). Les images PNG et JPG fonctionnent."
   },
   "slot": "Emplacement",
   "setEffectNum": "Set {{setNum}}",

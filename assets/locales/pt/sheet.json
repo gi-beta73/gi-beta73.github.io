@@ -316,10 +316,11 @@
       "both": "{{val}} conta como <strong>Yang</strong> e <strong>Yin</strong>"
     },
     "talentEnhance": "Os talentos são aprimorados",
-    "accord": "<strong>Acordo</strong>: a equipe tem um personagem Yang e um Yin",
+    "accord": "<strong>Acordo</strong>: a equipe tem pelo menos dois personagens Iluminados, entre eles um Yang e um Yin",
     "noAccord": {
       "yang": "Ainda sem <strong>Acordo</strong>: a equipe também precisa de um personagem Iluminado <strong>Yin</strong>, com a opção da missão <strong>Crônicas da Iluminação</strong> desse membro ligada",
-      "yin": "Ainda sem <strong>Acordo</strong>: a equipe também precisa de um personagem Iluminado <strong>Yang</strong>, com a opção da missão <strong>Crônicas da Iluminação</strong> desse membro ligada"
+      "yin": "Ainda sem <strong>Acordo</strong>: a equipe também precisa de um personagem Iluminado <strong>Yang</strong>, com a opção da missão <strong>Crônicas da Iluminação</strong> desse membro ligada",
+      "both": "Ainda sem <strong>Acordo</strong>: a equipe também precisa de outro personagem Iluminado, com a opção da missão <strong>Crônicas da Iluminação</strong> desse membro ligada"
     },
     "grandAccordCond": "Grande Acordo",
     "grandAccordParty": "Um personagem Yang e um Yin usaram a Habilidade Elemental ou o Supremo em um curto intervalo: a equipe recebe <strong>Grande Acordo</strong>",

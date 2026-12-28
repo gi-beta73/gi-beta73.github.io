@@ -9,5 +9,6 @@
   "c1Cond": "Số lần Nguyên Hư hiện hóa trong 6s gần nhất (mỗi cảnh một tầng)",
   "c4Cond": "Kẻ địch ở gần Nguyên Hư vừa hiện hóa",
   "c6CritCond": "Đã nhận Tẩy Trần trong 3s gần nhất",
-  "c6Hits": "Số lần gây sát thương Tấn Công Thường"
+  "c6Hits": "Số lần gây sát thương Tấn Công Thường",
+  "cleansingAtk": "Tấn Công dùng để tính Tẩy Trần"
 }

@@ -300,10 +300,11 @@
       "both": "{{val}} dihitung sebagai <strong>Radiant Yang</strong> sekaligus <strong>Profound Yin</strong>"
     },
     "talentEnhance": "Talenta diperkuat",
-    "accord": "<strong>Accord</strong>: party memiliki karakter Radiant Yang dan karakter Profound Yin",
+    "accord": "<strong>Accord</strong>: party memiliki minimal dua karakter Tercerahkan, di antaranya satu Radiant Yang dan satu Profound Yin",
     "noAccord": {
       "yang": "Belum ada <strong>Accord</strong>: party juga butuh karakter Tercerahkan <strong>Profound Yin</strong>, dengan sakelar quest <strong>Hikayat Pencerahan</strong> milik anggota itu aktif",
-      "yin": "Belum ada <strong>Accord</strong>: party juga butuh karakter Tercerahkan <strong>Radiant Yang</strong>, dengan sakelar quest <strong>Hikayat Pencerahan</strong> milik anggota itu aktif"
+      "yin": "Belum ada <strong>Accord</strong>: party juga butuh karakter Tercerahkan <strong>Radiant Yang</strong>, dengan sakelar quest <strong>Hikayat Pencerahan</strong> milik anggota itu aktif",
+      "both": "Belum ada <strong>Accord</strong>: party juga butuh satu karakter Tercerahkan lagi, dengan sakelar quest <strong>Hikayat Pencerahan</strong> milik anggota itu aktif"
     },
     "grandAccordCond": "Grand Accord",
     "grandAccordParty": "Karakter Radiant Yang dan karakter Profound Yin melancarkan Elemental Skill atau Burst berdekatan: party mendapatkan <strong>Grand Accord</strong>",

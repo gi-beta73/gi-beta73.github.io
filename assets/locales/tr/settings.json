@@ -44,7 +44,12 @@
     },
     "edited": "Düzenlendi: {{when}}",
     "name": "Veritabanı adı",
-    "swapTip": "Bu veritabanını kullan: şu anda kullanılan korunur."
+    "swapTip": "Bu veritabanını kullan: şu anda kullanılan korunur.",
+    "failed": {
+      "copy": "Veritabanı kopyalanamadı. Bunun yerine İndir’i dene.",
+      "download": "Veritabanı indirilemedi. Bunun yerine Pano’yu dene.",
+      "save": "Bu kaydedilemedi. Tarayıcında bu site için yer kalmamış olabilir."
+    }
   },
   "uploadCard": {
     "title": "Veritabanı yükleme",

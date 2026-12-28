@@ -14,7 +14,8 @@
     "featheredStacks": "Cargas máx. de pugna emplumada",
     "grandAccordEnergy": "Energía recuperada (una vez por combate)",
     "c1Energy": "Energía recuperada al consumir pugna emplumada",
-    "c2Cond": "Golpes recibidos en el campo",
-    "c6FeatheredDmg": "Daño extra de pugna emplumada (por carga consumida)"
+    "c2Cond": "Veces que perdió Vida en el campo",
+    "c6FeatheredDmg": "Daño extra de pugna emplumada (por carga consumida)",
+    "c1Feathered": "Tras obtener <strong>pugna emplumada</strong>"
   }
 }

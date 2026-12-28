@@ -43,7 +43,12 @@
     },
     "edited": "Diedit {{when}}",
     "name": "Nama database",
-    "swapTip": "Pakai database ini: yang sedang dipakai tetap disimpan."
+    "swapTip": "Pakai database ini: yang sedang dipakai tetap disimpan.",
+    "failed": {
+      "copy": "Database tidak bisa disalin. Coba Unduh saja.",
+      "download": "Database tidak bisa diunduh. Coba Clipboard saja.",
+      "save": "Ini tidak bisa disimpan. Mungkin browser-mu sudah tidak punya ruang untuk situs ini."
+    }
   },
   "uploadCard": {
     "title": "Unggah Database",

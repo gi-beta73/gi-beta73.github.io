@@ -9,5 +9,6 @@
   "c1Cond": "Manifestationen des Gestaltwandlers in den letzten 6 s (eine Stapelung pro Szenerie)",
   "c4Cond": "Gegner nahe einem manifestierten Gestaltwandler",
   "c6CritCond": "In den letzten 3 s „Reinigung“ erhalten",
-  "c6Hits": "Zahl der Standardangriffs-Schadensinstanzen"
+  "c6Hits": "Zahl der Standardangriffs-Schadensinstanzen",
+  "cleansingAtk": "ANG, die für Reinigung zählt"
 }

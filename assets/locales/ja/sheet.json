@@ -300,10 +300,11 @@
       "both": "{{val}}を<strong>顕陽</strong>と<strong>洞陰</strong>の両方として数える"
     },
     "talentEnhance": "天賦が強化される",
-    "accord": "<strong>小合儀</strong>：チームに顕陽キャラクターと洞陰キャラクターがいる",
+    "accord": "<strong>小合儀</strong>：チームに啓導のキャラクターが2人以上いて、その中に顕陽と洞陰の両方がいる",
     "noAccord": {
       "yang": "<strong>小合儀</strong>なし：啓導の<strong>洞陰</strong>キャラクターも必要です。そのメンバー自身の任務<strong>玄奥秘伝録</strong>のスイッチもオンにしてください",
-      "yin": "<strong>小合儀</strong>なし：啓導の<strong>顕陽</strong>キャラクターも必要です。そのメンバー自身の任務<strong>玄奥秘伝録</strong>のスイッチもオンにしてください"
+      "yin": "<strong>小合儀</strong>なし：啓導の<strong>顕陽</strong>キャラクターも必要です。そのメンバー自身の任務<strong>玄奥秘伝録</strong>のスイッチもオンにしてください",
+      "both": "<strong>小合儀</strong>なし：啓導のキャラクターがもう1人必要です。そのメンバー自身の任務<strong>玄奥秘伝録</strong>のスイッチもオンにしてください"
     },
     "grandAccordCond": "大合儀",
     "grandAccordParty": "顕陽キャラクターと洞陰キャラクターが、短時間に続けて元素スキルか元素爆発を発動：チームが<strong>大合儀</strong>を獲得",

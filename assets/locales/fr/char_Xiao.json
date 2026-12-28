@@ -14,7 +14,8 @@
     "featheredStacks": "Cumuls max de plume combative",
     "grandAccordEnergy": "Énergie restaurée (une fois par combat)",
     "c1Energy": "Énergie restaurée en consommant une plume combative",
-    "c2Cond": "Coups reçus en étant déployé",
-    "c6FeatheredDmg": "DGT supplémentaires de plume combative (par cumul consommé)"
+    "c2Cond": "Nombre de pertes de PV en étant déployé",
+    "c6FeatheredDmg": "DGT supplémentaires de plume combative (par cumul consommé)",
+    "c1Feathered": "Après avoir obtenu une <strong>plume combative</strong>"
   }
 }

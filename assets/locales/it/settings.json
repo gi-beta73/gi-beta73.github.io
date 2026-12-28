@@ -45,7 +45,12 @@
     },
     "edited": "Modificato {{when}}",
     "name": "Nome del database",
-    "swapTip": "Usa questo database: quello in uso ora viene conservato."
+    "swapTip": "Usa questo database: quello in uso ora viene conservato.",
+    "failed": {
+      "copy": "Impossibile copiare il database. Prova con Scarica.",
+      "download": "Impossibile scaricare il database. Prova con Appunti.",
+      "save": "Impossibile salvare. Forse il tuo browser non ha più spazio per questo sito."
+    }
   },
   "uploadCard": {
     "title": "Carica database",

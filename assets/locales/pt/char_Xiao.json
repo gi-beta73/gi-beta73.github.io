@@ -14,7 +14,8 @@
     "featheredStacks": "Máximo de acúmulos de Penas da Agitação",
     "grandAccordEnergy": "Energia restaurada (uma vez por combate)",
     "c1Energy": "Energia restaurada ao consumir Penas da Agitação",
-    "c2Cond": "Golpes recebidos em campo",
-    "c6FeatheredDmg": "Dano extra de Penas da Agitação (por acúmulo consumido)"
+    "c2Cond": "Vezes em que perdeu Vida em campo",
+    "c6FeatheredDmg": "Dano extra de Penas da Agitação (por acúmulo consumido)",
+    "c1Feathered": "Depois de obter <strong>Penas da Agitação</strong>"
   }
 }

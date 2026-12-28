@@ -65,7 +65,11 @@
     "titleNew": "Добавить артефакт",
     "updatedToast": "Артефакт обновлён",
     "wornBy": "Кто носит",
-    "screenshotAlt": "Скриншот, с которого считать статы артефакта"
+    "screenshotAlt": "Скриншот, с которого считать статы артефакта",
+    "unreadable_one": "Не удалось прочитать {{names}}. Подходят изображения PNG и JPG.",
+    "unreadable_few": "Не удалось прочитать {{count}} изображения ({{names}}). Подходят PNG и JPG.",
+    "unreadable_many": "Не удалось прочитать {{count}} изображений ({{names}}). Подходят PNG и JPG.",
+    "unreadable_other": "Не удалось прочитать {{count}} изображения ({{names}}). Подходят PNG и JPG."
   },
   "slot": "Слот",
   "setEffectNum": "{{setNum}} предмета",

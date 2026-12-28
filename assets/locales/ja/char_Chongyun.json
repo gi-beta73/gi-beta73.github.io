@@ -7,7 +7,6 @@
   "blades": "召喚された霊刃の数",
   "enlightened": {
     "bladeDmg": "協同攻撃の霊刃ダメージ",
-    "fieldActive": "<strong>重華積霜</strong>の領域の継続中",
     "c6AfterCast": "<strong>霊刃・重華積霜</strong>か<strong>霊刃・雲開星落</strong>を発動した後"
   }
 }

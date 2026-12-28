@@ -45,7 +45,12 @@
     },
     "edited": "Editada {{when}}",
     "name": "Nombre de la base de datos",
-    "swapTip": "Usar esta base de datos: la que está en uso ahora se conserva."
+    "swapTip": "Usar esta base de datos: la que está en uso ahora se conserva.",
+    "failed": {
+      "copy": "No se pudo copiar la base de datos. Prueba con «Descargar».",
+      "download": "No se pudo descargar la base de datos. Prueba con «Portapapeles».",
+      "save": "No se pudo guardar. Puede que a tu navegador no le quede espacio para este sitio."
+    }
   },
   "uploadCard": {
     "title": "Subir base de datos",

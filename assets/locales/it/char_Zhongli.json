@@ -13,7 +13,7 @@
     "lithicUnity": "Il personaggio attivo ha <strong>Unità litica</strong> (vicino a una Stele di pietra)",
     "c1TwoSteles": "Il personaggio con <strong>Unità litica</strong> è sotto l'effetto di 2 Stele di pietra",
     "empyreanMult": "DAN da Risonanza empirea (dell'originale)",
-    "c2JadeShield": "Personaggi protetti dallo <strong>Scudo di giada</strong> (la condizione dello scudo dell'abilità)",
-    "c6SpearDmg": "DAN da lancia di pietra di Cieli sfolgoranti"
+    "c6SpearDmg": "DAN da lancia di pietra di Cieli sfolgoranti",
+    "lithicUnityFor": "Per Zhongli, anche fuori campo, e per il personaggio attivo"
   }
 }

@@ -308,10 +308,11 @@
       "both": "{{val}} zählt sowohl als <strong>Xianyang</strong> als auch als <strong>Dongyin</strong>"
     },
     "talentEnhance": "Talente werden verstärkt",
-    "accord": "<strong>Einklang</strong>: Das Team hat eine Xianyang- und eine Dongyin-Figur",
+    "accord": "<strong>Einklang</strong>: Das Team hat mindestens zwei erleuchtete Figuren, darunter eine Xianyang- und eine Dongyin-Figur",
     "noAccord": {
       "yang": "Noch kein <strong>Einklang</strong>: Das Team braucht auch eine erleuchtete <strong>Dongyin</strong>-Figur, bei der der eigene Schalter für den Auftrag <strong>Annalen der Erleuchtung</strong> an ist",
-      "yin": "Noch kein <strong>Einklang</strong>: Das Team braucht auch eine erleuchtete <strong>Xianyang</strong>-Figur, bei der der eigene Schalter für den Auftrag <strong>Annalen der Erleuchtung</strong> an ist"
+      "yin": "Noch kein <strong>Einklang</strong>: Das Team braucht auch eine erleuchtete <strong>Xianyang</strong>-Figur, bei der der eigene Schalter für den Auftrag <strong>Annalen der Erleuchtung</strong> an ist",
+      "both": "Noch kein <strong>Einklang</strong>: Das Team braucht noch eine erleuchtete Figur, bei der der eigene Schalter für den Auftrag <strong>Annalen der Erleuchtung</strong> an ist"
     },
     "grandAccordCond": "Großer Einklang",
     "grandAccordParty": "Eine Xianyang- und eine Dongyin-Figur haben kurz nacheinander ihre Elementar- oder Spezialfähigkeit angewendet: Das Team erhält <strong>Großer Einklang</strong>",

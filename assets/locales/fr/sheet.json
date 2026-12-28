@@ -316,10 +316,11 @@
       "both": "{{val}} compte à la fois comme <strong>Yang radieux</strong> et <strong>Yin profond</strong>"
     },
     "talentEnhance": "Les aptitudes sont renforcées",
-    "accord": "<strong>Accord</strong> : l’équipe a un personnage Yang radieux et un personnage Yin profond",
+    "accord": "<strong>Accord</strong> : l’équipe a au moins deux personnages illuminés, dont un Yang radieux et un Yin profond",
     "noAccord": {
       "yang": "Pas encore d’<strong>Accord</strong> : il faut aussi à l’équipe un personnage illuminé <strong>Yin profond</strong>, avec l’option de sa propre <strong>chronique d’illumination</strong> activée",
-      "yin": "Pas encore d’<strong>Accord</strong> : il faut aussi à l’équipe un personnage illuminé <strong>Yang radieux</strong>, avec l’option de sa propre <strong>chronique d’illumination</strong> activée"
+      "yin": "Pas encore d’<strong>Accord</strong> : il faut aussi à l’équipe un personnage illuminé <strong>Yang radieux</strong>, avec l’option de sa propre <strong>chronique d’illumination</strong> activée",
+      "both": "Pas encore d’<strong>Accord</strong> : il faut aussi à l’équipe un autre personnage illuminé, avec l’option de sa propre <strong>chronique d’illumination</strong> activée"
     },
     "grandAccordCond": "Grand accord",
     "grandAccordParty": "Un personnage Yang radieux et un personnage Yin profond ont utilisé leur compétence ou leur déchaînement élémentaire à peu d’intervalle : l’équipe obtient <strong>Grand accord</strong>",

@@ -14,7 +14,8 @@
     "featheredStacks": "Max. Stapelungen „Schwungfeder“",
     "grandAccordEnergy": "Wiederhergestellte Energie (einmal pro Kampf)",
     "c1Energy": "Wiederhergestellte Energie beim Verbrauchen von „Schwungfeder“",
-    "c2Cond": "Auf dem Feld erlittene Treffer",
-    "c6FeatheredDmg": "Zusätzlicher SCH von „Schwungfeder“ (pro verbrauchter Stapelung)"
+    "c2Cond": "Wie oft er auf dem Feld LP verlor",
+    "c6FeatheredDmg": "Zusätzlicher SCH von „Schwungfeder“ (pro verbrauchter Stapelung)",
+    "c1Feathered": "Nach Erhalt von <strong>„Schwungfeder“</strong>"
   }
 }

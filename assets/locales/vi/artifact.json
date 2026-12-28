@@ -59,7 +59,8 @@
     "titleNew": "Thêm một Thánh Di Vật",
     "updatedToast": "Đã cập nhật Thánh Di Vật",
     "wornBy": "Người đang mang",
-    "screenshotAlt": "Ảnh chụp màn hình để đọc giá trị Thánh Di Vật"
+    "screenshotAlt": "Ảnh chụp màn hình để đọc giá trị Thánh Di Vật",
+    "unreadable_other": "Không thể đọc {{count}} ảnh ({{names}}). Có thể dùng ảnh PNG và JPG."
   },
   "slot": "Vị trí",
   "setEffectNum": "{{setNum}} món",

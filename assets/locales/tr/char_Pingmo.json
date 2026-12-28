@@ -9,5 +9,6 @@
   "c1Cond": "Son 6 sn’deki Muamma tezahürleri (manzara başına bir kademe)",
   "c4Cond": "Tezahür eden bir Muammanın yakınındaki düşman",
   "c6CritCond": "Son 3 sn içinde Arınma kazanıldı",
-  "c6Hits": "Normal Saldırı Hasar sayısı"
+  "c6Hits": "Normal Saldırı Hasar sayısı",
+  "cleansingAtk": "Arınma için kullanılan Saldırı"
 }

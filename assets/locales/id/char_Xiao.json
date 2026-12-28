@@ -14,7 +14,8 @@
     "featheredStacks": "Lapisan maks. Feathered Fight",
     "grandAccordEnergy": "Energy yang dipulihkan (sekali per pertempuran)",
     "c1Energy": "Energy yang dipulihkan saat mengonsumsi Feathered Fight",
-    "c2Cond": "Hit yang diterima di medan pertempuran",
-    "c6FeatheredDmg": "DMG tambahan Feathered Fight (per lapis yang dikonsumsi)"
+    "c2Cond": "Berapa kali HP-nya berkurang di medan pertempuran",
+    "c6FeatheredDmg": "DMG tambahan Feathered Fight (per lapis yang dikonsumsi)",
+    "c1Feathered": "Setelah mendapat <strong>Feathered Fight</strong>"
   }
 }

@@ -414,7 +414,7 @@
   "High Plunge": "高空落下攻撃",
   "Low Plunge": "低空落下攻撃",
   "Xiao: a Plunging Attack needs a jump right before it (\"J HP\" or \"J LP\"): one without it is played without the jump’s frames.": "魈：落下攻撃の直前にはジャンプが必要です（「J HP」または「J LP」）。ない場合は、ジャンプのフレームなしで再生します。",
-  "Xiao C2 (Enlightened): Bane of All Evil's HP drain counts as DMG he takes (a CRIT DMG stack each second); enemy hits are not modelled.": "魈2凸（啓導）：靖妖儺舞のHP減少は被ダメージとして数えます（毎秒、会心ダメージの層を1つ獲得）。敵からの攻撃は再現していません。",
+  "Xiao C2 (Enlightened): Bane of All Evil's HP drain gives a CRIT DMG stack each second; enemy hits are not modelled.": "魈2凸（啓導）：靖妖儺舞のHP減少により、毎秒、会心ダメージの層を1つ獲得します。敵からの攻撃は再現していません。",
   "Xilonen cannot Charged Attack in Nightsoul": "シロネンは夜魂の加護の間、重撃を使えません",
   "Xilonen: A1 and A4 are assumed unlocked.": "シロネン：固有天賦1と固有天賦2は解放済みとします。",
   "Sweeping Fervor shield": "情熱の薙ぎ払いのシールド",

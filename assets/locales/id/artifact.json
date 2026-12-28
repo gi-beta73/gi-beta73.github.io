@@ -59,7 +59,8 @@
     "titleNew": "Tambah artefak",
     "updatedToast": "Artefak diperbarui",
     "wornBy": "Dipakai oleh",
-    "screenshotAlt": "Tangkapan layar untuk membaca nilai artefak"
+    "screenshotAlt": "Tangkapan layar untuk membaca nilai artefak",
+    "unreadable_other": "{{count}} gambar tidak bisa dibaca ({{names}}). Gambar PNG dan JPG bisa dipakai."
   },
   "slot": "Slot",
   "setEffectNum": "{{setNum}}-Set",

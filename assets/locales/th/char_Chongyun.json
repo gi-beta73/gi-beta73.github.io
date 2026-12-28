@@ -7,7 +7,6 @@
   "blades": "จำนวนใบมีดวิญญาณที่เรียกออกมา",
   "enlightened": {
     "bladeDmg": "ความเสียหายใบมีดวิญญาณจากการช่วยโจมตี",
-    "fieldActive": "ขณะเขต <strong>Layered Frost</strong> ยังอยู่",
     "c6AfterCast": "หลังใช้ <strong>Spirit Blade: Chonghua's Layered Frost</strong> หรือ <strong>Spirit Blade: Cloud-Parting Star</strong>"
   }
 }

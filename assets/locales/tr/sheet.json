@@ -308,10 +308,11 @@
       "both": "{{val}} hem <strong>Işıltılı Yang</strong> hem de <strong>Derin Yin</strong> sayılır"
     },
     "talentEnhance": "Yetenekler güçlenir",
-    "accord": "<strong>Mutabakat</strong>: grupta bir Işıltılı Yang ve bir Derin Yin karakteri var",
+    "accord": "<strong>Mutabakat</strong>: grupta en az iki Aydınlanmış karakter var, aralarında bir Işıltılı Yang ve bir Derin Yin",
     "noAccord": {
       "yang": "Henüz <strong>Mutabakat</strong> yok: grupta, kendi <strong>Aydınlanma Günlükleri</strong> görevi açık olan Aydınlanmış bir <strong>Derin Yin</strong> karakteri de olmalı",
-      "yin": "Henüz <strong>Mutabakat</strong> yok: grupta, kendi <strong>Aydınlanma Günlükleri</strong> görevi açık olan Aydınlanmış bir <strong>Işıltılı Yang</strong> karakteri de olmalı"
+      "yin": "Henüz <strong>Mutabakat</strong> yok: grupta, kendi <strong>Aydınlanma Günlükleri</strong> görevi açık olan Aydınlanmış bir <strong>Işıltılı Yang</strong> karakteri de olmalı",
+      "both": "Henüz <strong>Mutabakat</strong> yok: grupta, kendi <strong>Aydınlanma Günlükleri</strong> görevi açık olan bir Aydınlanmış karakter daha olmalı"
     },
     "grandAccordCond": "Büyük Mutabakat",
     "grandAccordParty": "Bir Işıltılı Yang ve bir Derin Yin karakteri Element Becerisini veya Patlamasını kısa arayla kullandı: grup <strong>Büyük Mutabakat</strong> kazanır",
