@@ -1,0 +1,1 @@
+import{Fn as e,Tr as t}from"./app-core-B-NQQMEQ.js";import{J as n}from"./vendor-nnMZuSEU.js";import{r}from"./src-Dd64n0YI.js";function i(e,t){return r(e,`icon`,t)||``}function a({characterKey:r,gender:i=`F`}){let a=e(r,i);return n(t,{ns:`charNames_gen`,key18:a})}export{i as n,a as t};
