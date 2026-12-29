@@ -1,0 +1,1 @@
+function e(e){let{message:t,stack:n}=Object(e);return{message:String(t??e),stack:n}}function t({message:e,stack:t},n=Error){let r=new n(e);return t&&(r.stack=t),r}function n(e,t){let{message:n=``,filename:r,lineno:i,colno:a}=e??{},o=n||t;return{message:o,...r&&{stack:`${o}\n    at ${r}:${i}:${a}`}}}export{e as n,n as r,t};
