@@ -1,1 +1,0 @@
-import{Qt as e}from"./app-core-B-NQQMEQ.js";import{T as t}from"./vendor-nnMZuSEU.js";function n(n){let r=e.get(n);return t.isInitialized?t.t(n,{ns:`keymap`,defaultValue:r}):r}export{n as t};
