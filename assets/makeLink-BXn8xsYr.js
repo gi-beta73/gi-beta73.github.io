@@ -1,0 +1,1 @@
+import{i as e,n as t,r as n}from"./src-Cl93ZNKL.js";export{t as makeTeamLink,n as ownTeamOf,e as teamToShare};
