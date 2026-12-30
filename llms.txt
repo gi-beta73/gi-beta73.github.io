@@ -13,5 +13,6 @@ The app itself needs JavaScript. The pages below are plain HTML.
 ## Site
 
 - [FAQ](https://gi-beta73.github.io/faq/): what the optimizer does, data privacy, importing artifacts
+- [Privacy](https://gi-beta73.github.io/privacy/): what is stored where, Google Drive sync, what the site counts
 - [Character optimizers](https://gi-beta73.github.io/optimizers/): links to every character
 - [Stellar Optimizer](https://gi-beta73.github.io/): the optimizer app
