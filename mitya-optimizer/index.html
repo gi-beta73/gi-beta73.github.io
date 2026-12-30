@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Mitya Optimizer: Support &amp; DPS Builds, Artifacts &amp; Weapons | Stellar Optimizer" />
 <meta name="twitter:description" content="Mitya as a support, plus the computed DPS build: 4-piece Disenchantment in Deep Shadow, EM/EM/EM, Starsealed Edict. Optimize yours, free." />
 <meta name="twitter:image" content="https://gi-beta73.github.io/og-image.png?v=2" />
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gi-beta73.github.io/mitya-optimizer/","url":"https://gi-beta73.github.io/mitya-optimizer/","name":"Mitya Optimizer: Support & DPS Builds, Artifacts & Weapons | Stellar Optimizer","description":"Mitya as a support, plus the computed DPS build: 4-piece Disenchantment in Deep Shadow, EM/EM/EM, Starsealed Edict. Optimize yours, free.","dateModified":"2026-11-09","isPartOf":{"@id":"https://gi-beta73.github.io/#website"},"breadcrumb":{"@id":"https://gi-beta73.github.io/mitya-optimizer/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://gi-beta73.github.io/mitya-optimizer/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Stellar Optimizer","item":"https://gi-beta73.github.io/"},{"@type":"ListItem","position":2,"name":"Character optimizers","item":"https://gi-beta73.github.io/optimizers/"},{"@type":"ListItem","position":3,"name":"Mitya Optimizer","item":"https://gi-beta73.github.io/mitya-optimizer/"}]},{"@type":"WebSite","@id":"https://gi-beta73.github.io/#website","url":"https://gi-beta73.github.io/","name":"Stellar Optimizer"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gi-beta73.github.io/mitya-optimizer/","url":"https://gi-beta73.github.io/mitya-optimizer/","name":"Mitya Optimizer: Support & DPS Builds, Artifacts & Weapons | Stellar Optimizer","description":"Mitya as a support, plus the computed DPS build: 4-piece Disenchantment in Deep Shadow, EM/EM/EM, Starsealed Edict. Optimize yours, free.","dateModified":"2026-12-30","isPartOf":{"@id":"https://gi-beta73.github.io/#website"},"breadcrumb":{"@id":"https://gi-beta73.github.io/mitya-optimizer/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://gi-beta73.github.io/mitya-optimizer/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Stellar Optimizer","item":"https://gi-beta73.github.io/"},{"@type":"ListItem","position":2,"name":"Character optimizers","item":"https://gi-beta73.github.io/optimizers/"},{"@type":"ListItem","position":3,"name":"Mitya Optimizer","item":"https://gi-beta73.github.io/mitya-optimizer/"}]},{"@type":"WebSite","@id":"https://gi-beta73.github.io/#website","url":"https://gi-beta73.github.io/","name":"Stellar Optimizer"}]}</script>
 <style>*{box-sizing:border-box}
 body{margin:0;background:#08080a;color:#ece5d8;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:#ece5d8;text-decoration-color:rgba(236,229,216,.35);text-underline-offset:3px}
@@ -29,6 +29,9 @@ header a{display:flex;align-items:center;gap:10px;color:#ece5d8;text-decoration:
 header img{width:26px;height:26px}
 h1{font-size:2rem;line-height:1.2;margin:32px 0 8px}
 h2{font-size:1.15rem;margin:32px 0 8px}
+h3{font-size:1rem;margin:22px 0 4px}
+code{font:.88em/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+pre{margin:8px 0;padding:10px 14px;border:1px solid #2c2c36;border-radius:10px;background:#101014;white-space:pre-wrap}
 .lead{color:#b8b2a7;font-size:1.05rem}
 .note{color:#8f8a80;font-size:.9rem}
 .badge{display:inline-block;padding:2px 10px;border-radius:999px;background:rgba(236,229,216,.1);color:#ece5d8;font-size:.8rem;font-weight:600}
@@ -44,13 +47,14 @@ ul{padding-left:20px}
 table{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:.95rem}
 th,td{text-align:left;padding:7px 10px;border-bottom:1px solid #1d1d24;vertical-align:top}
 th{color:#8f8a80;font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
-td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th.n,td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 td.r{width:2.2em;color:#8f8a80}
 td small{display:block;color:#8f8a80}
 .bar{display:inline-block;height:6px;margin-right:8px;border-radius:3px;background:#ece5d8;vertical-align:middle;opacity:.6}
 dl.faq dt{margin-top:22px;font-weight:700}
 dl.faq dd{margin:6px 0 0;color:#cfc8bb}
-footer{margin-top:48px;padding:24px 20px 40px;border-top:1px solid #22222a;color:#8f8a80;font-size:.85rem}</style>
+footer{margin-top:48px;padding:24px 20px 40px;border-top:1px solid #22222a;color:#8f8a80;font-size:.85rem}
+@media(max-width:600px){table{font-size:.9rem}th,td{padding:7px 5px}th{letter-spacing:0}.bar{display:none}}</style>
 </head>
 <body>
 <header><a href="../"><img src="../favicon.svg" alt="Logo" />Stellar Optimizer</a></header>
@@ -121,6 +125,13 @@ footer{margin-top:48px;padding:24px 20px 40px;border-top:1px solid #22222a;color
 <li>Computed on 2026-11-09.</li>
 </ul>
 <p>Your own best build depends on the artifacts you have, your team and your rotation. <a href="../#/characters/Mitya">Optimize Mitya with your artifacts</a> to get it.</p>
+<h2>Teams with Mitya</h2>
+<table><thead><tr><th>Team</th><th>Mitya's build</th><th class="n">Team DPS</th></tr></thead><tbody>
+<tr><td><a href="../teams/tsaritsa-mitya-danica-odette/">Tsaritsa, Mitya, Danica, Odette</a><small>Mitya: 14.2% of the damage</small></td><td>Sacrificial Jade R1, 4 Tenacity of the Millelith<small>Elemental Mastery / Elemental Mastery / Elemental Mastery</small><small>111% Energy Recharge</small></td><td class="n">226,542</td></tr>
+<tr><td><a href="../teams/sandrone-odette-yae-miko-mitya/">Sandrone, Odette, Yae Miko, Mitya</a><small>Mitya: 11.1% of the damage</small></td><td>Sacrificial Jade R1, 4 Tenacity of the Millelith<small>Elemental Mastery / Elemental Mastery / Elemental Mastery</small><small>111% Energy Recharge</small></td><td class="n">225,294</td></tr>
+<tr><td><a href="../teams/mitya-odette-valeriy-sucrose/">Mitya, Odette, Valeriy, Sucrose</a><small>Mitya: 79.5% of the damage</small></td><td>Etherlight Spindlelute R5, 4 Disenchantment in Deep Shadow<small>Elemental Mastery / Elemental Mastery / CRIT DMG</small><small>157% Energy Recharge, needs 153.2%</small></td><td class="n">156,019</td></tr>
+</tbody></table>
+<p class="note">Played hit by hit with KQM-standard artifacts and no weapons from limited banners. Each team's page has its rotation, and the best weapons and artifact sets for every member.</p>
 <h2>What you can do for Mitya</h2>
 <ul>
 <li>Find the best artifact set and main stats for Mitya from the artifacts you own.</li>
@@ -141,7 +152,7 @@ footer{margin-top:48px;padding:24px 20px 40px;border-top:1px solid #22222a;color
 <ul class="chips"><li><a href="../alyosha-optimizer/">Alyosha</a></li><li><a href="../beidou-optimizer/">Beidou</a></li><li><a href="../clorinde-optimizer/">Clorinde</a></li><li><a href="../cyno-optimizer/">Cyno</a></li><li><a href="../danica-optimizer/">Danica</a></li><li><a href="../dori-optimizer/">Dori</a></li><li><a href="../electro-traveler-optimizer/">Electro Traveler</a></li><li><a href="../fischl-optimizer/">Fischl</a></li><li><a href="../flins-optimizer/">Flins</a></li><li><a href="../iansan-optimizer/">Iansan</a></li><li><a href="../ineffa-optimizer/">Ineffa</a></li><li><a href="../keqing-optimizer/">Keqing</a></li><li><a href="../kujou-sara-optimizer/">Kujou Sara</a></li><li><a href="../kuki-shinobu-optimizer/">Kuki Shinobu</a></li><li><a href="../lisa-optimizer/">Lisa</a></li><li><a href="../ororon-optimizer/">Ororon</a></li><li><a href="../raiden-shogun-optimizer/">Raiden Shogun</a></li><li><a href="../razor-optimizer/">Razor</a></li><li><a href="../sethos-optimizer/">Sethos</a></li><li><a href="../valeriy-optimizer/">Valeriy</a></li><li><a href="../varesa-optimizer/">Varesa</a></li><li><a href="../yae-miko-optimizer/">Yae Miko</a></li></ul>
 </main>
 <footer>
-<p><a href="../optimizers/">All character optimizers</a> · <a href="../faq/">FAQ</a> · <a href="../privacy/">Privacy</a> · <a href="../">Open Stellar Optimizer</a></p>
+<p><a href="../optimizers/">All character optimizers</a> · <a href="../teams/">Team DPS</a> · <a href="../mcp/">MCP</a> · <a href="../faq/">FAQ</a> · <a href="../privacy/">Privacy</a> · <a href="../">Open Stellar Optimizer</a></p>
 <p>Stellar Optimizer is not affiliated with or endorsed by HoYoverse. Genshin Impact and its characters are trademarks of their owners.</p>
 </footer>
 <script>(() => {

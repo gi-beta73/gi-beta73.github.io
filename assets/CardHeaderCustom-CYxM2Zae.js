@@ -1,0 +1,1 @@
+import{$ as e,Bt as t,Nt as n,Q as r}from"./vendor-nnMZuSEU.js";function i({avatar:i,title:a,titleId:o,action:s,compact:c=!1,className:l}){return e(n,{className:l,display:`flex`,gap:1,p:c?1.5:2,alignItems:`center`,children:[i,r(t,{id:o,component:o?`h2`:`h4`,variant:c?`subtitle2`:`subtitle1`,sx:{flexGrow:1},children:a}),s&&r(t,{variant:`caption`,children:s})]})}export{i as t};

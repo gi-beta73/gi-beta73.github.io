@@ -4,6 +4,73 @@
 
 The app itself needs JavaScript. The pages below are plain HTML.
 
+## For AI agents
+
+Calculate a team's DPS, a build or an Energy Recharge need instead of guessing it. This runs the engine of Stellar Optimizer (Node.js 18 or newer, no account, no key):
+
+    npx -y stellar-optimizer simulate_team '{"members":[{"character":"Raiden"},{"character":"Xingqiu"},{"character":"Bennett"},{"character":"Xiangling"}]}'
+    npx -y stellar-optimizer help
+
+- [MCP server and more](https://gi-beta73.github.io/mcp/): setup as an MCP server or a skill for ChatGPT, Claude, Codex, Cursor and others, and the tools for agents in the browser
+
+## Team DPS
+
+Each team played hit by hit against one level 100 enemy with 10% RES, with KQM-standard builds and no weapons from limited banners. The pages have the rotation, everyone's build, Energy Recharge needs, and the best weapons and artifact sets for each member.
+
+- [Tsaritsa, Yae Miko, Danica, Odette](https://gi-beta73.github.io/teams/tsaritsa-yae-miko-danica-odette/): 248,638 DPS
+- [Tsaritsa, Alyosha, Danica, Odette](https://gi-beta73.github.io/teams/tsaritsa-alyosha-danica-odette/): 229,436 DPS
+- [Tsaritsa, Mitya, Danica, Odette](https://gi-beta73.github.io/teams/tsaritsa-mitya-danica-odette/): 226,542 DPS
+- [Sandrone, Odette, Yae Miko, Mitya](https://gi-beta73.github.io/teams/sandrone-odette-yae-miko-mitya/): 225,294 DPS
+- [Sandrone, Yae Miko, Odette, Escoffier](https://gi-beta73.github.io/teams/sandrone-yae-miko-odette-escoffier/): 206,883 DPS
+- [Sandrone, Alyosha, Odette, Vodyanitsa](https://gi-beta73.github.io/teams/sandrone-alyosha-odette-vodyanitsa/): 204,622 DPS
+- [Zibai, Illuga, Linnea, Columbina](https://gi-beta73.github.io/teams/zibai-illuga-linnea-columbina/): 192,634 DPS
+- [Zibai, Gorou, Linnea, Columbina](https://gi-beta73.github.io/teams/zibai-gorou-linnea-columbina/): 173,772 DPS
+- [Mitya, Odette, Valeriy, Sucrose](https://gi-beta73.github.io/teams/mitya-odette-valeriy-sucrose/): 156,019 DPS
+- [Zibai, Illuga, Zhongli, Columbina](https://gi-beta73.github.io/teams/zibai-illuga-zhongli-columbina/): 155,648 DPS
+- [Nefer, Columbina, Nahida, Lauma](https://gi-beta73.github.io/teams/nefer-columbina-nahida-lauma/): 154,288 DPS
+- [Mualani, Mona, Sucrose, Mavuika](https://gi-beta73.github.io/teams/mualani-mona-sucrose-mavuika/): 152,552 DPS
+- [Skirk, Furina, Shenhe, Escoffier](https://gi-beta73.github.io/teams/skirk-furina-shenhe-escoffier/): 142,434 DPS
+- [Skirk, Furina, Citlali, Escoffier](https://gi-beta73.github.io/teams/skirk-furina-citlali-escoffier/): 141,862 DPS
+- [Flins, Ineffa, Columbina, Sucrose](https://gi-beta73.github.io/teams/flins-ineffa-columbina-sucrose/): 141,750 DPS
+- [Mavuika, Citlali, Xilonen, Bennett](https://gi-beta73.github.io/teams/mavuika-citlali-xilonen-bennett/): 140,007 DPS
+- [Mavuika, Bennett, Citlali, Rosaria](https://gi-beta73.github.io/teams/mavuika-bennett-citlali-rosaria/): 129,821 DPS
+- [Neuvillette, Columbina, Ineffa, Kaedehara Kazuha](https://gi-beta73.github.io/teams/neuvillette-columbina-ineffa-kaedehara-kazuha/): 125,699 DPS
+- [Nefer, Aino, Nahida, Lauma](https://gi-beta73.github.io/teams/nefer-aino-nahida-lauma/): 123,917 DPS
+- [Raiden Shogun, Columbina, Durin, Ineffa](https://gi-beta73.github.io/teams/raiden-shogun-columbina-durin-ineffa/): 121,432 DPS
+- [Chasca, Ineffa, Columbina, Mavuika](https://gi-beta73.github.io/teams/chasca-ineffa-columbina-mavuika/): 120,882 DPS
+- [Clorinde, Columbina, Durin, Ineffa](https://gi-beta73.github.io/teams/clorinde-columbina-durin-ineffa/): 120,744 DPS
+- [Ganyu, Durin, Emilie, Nicole](https://gi-beta73.github.io/teams/ganyu-durin-emilie-nicole/): 120,487 DPS
+- [Hu Tao, Yelan, Columbina, Ineffa](https://gi-beta73.github.io/teams/hu-tao-yelan-columbina-ineffa/): 119,810 DPS
+- [Varesa, Chevreuse, Durin, Nicole](https://gi-beta73.github.io/teams/varesa-chevreuse-durin-nicole/): 117,806 DPS
+- [Arlecchino, Yelan, Xilonen, Bennett](https://gi-beta73.github.io/teams/arlecchino-yelan-xilonen-bennett/): 115,892 DPS
+- [Xiao, Faruzan, Durin, Nicole](https://gi-beta73.github.io/teams/xiao-faruzan-durin-nicole/): 113,277 DPS
+- [Razor, Chevreuse, Durin, Nicole](https://gi-beta73.github.io/teams/razor-chevreuse-durin-nicole/): 112,822 DPS
+- [Flins, Ineffa, Aino, Sucrose](https://gi-beta73.github.io/teams/flins-ineffa-aino-sucrose/): 112,553 DPS
+- [Kamisato Ayaka, Furina, Shenhe, Escoffier](https://gi-beta73.github.io/teams/kamisato-ayaka-furina-shenhe-escoffier/): 112,401 DPS
+- [Varesa, Ororon, Mavuika, Chevreuse](https://gi-beta73.github.io/teams/varesa-ororon-mavuika-chevreuse/): 107,169 DPS
+- [Ganyu, Shenhe, Furina, Escoffier](https://gi-beta73.github.io/teams/ganyu-shenhe-furina-escoffier/): 98,400 DPS
+- [Navia, Xilonen, Bennett, Furina](https://gi-beta73.github.io/teams/navia-xilonen-bennett-furina/): 92,817 DPS
+- [Wriothesley, Furina, Shenhe, Escoffier](https://gi-beta73.github.io/teams/wriothesley-furina-shenhe-escoffier/): 91,967 DPS
+- [Clorinde, Fischl, Kaedehara Kazuha, Nahida](https://gi-beta73.github.io/teams/clorinde-fischl-kaedehara-kazuha-nahida/): 91,442 DPS
+- [Neuvillette, Furina, Zhongli, Kaedehara Kazuha](https://gi-beta73.github.io/teams/neuvillette-furina-zhongli-kaedehara-kazuha/): 88,011 DPS
+- [Tighnari, Furina, Kuki Shinobu, Nahida](https://gi-beta73.github.io/teams/tighnari-furina-kuki-shinobu-nahida/): 85,978 DPS
+- [Freminet, Furina, Shenhe, Escoffier](https://gi-beta73.github.io/teams/freminet-furina-shenhe-escoffier/): 84,847 DPS
+- [Eula, Furina, Shenhe, Escoffier](https://gi-beta73.github.io/teams/eula-furina-shenhe-escoffier/): 83,710 DPS
+- [Wanderer, Furina, Faruzan, Bennett](https://gi-beta73.github.io/teams/wanderer-furina-faruzan-bennett/): 83,086 DPS
+- [Keqing, Chevreuse, Ororon, Mavuika](https://gi-beta73.github.io/teams/keqing-chevreuse-ororon-mavuika/): 82,293 DPS
+- [Mualani, Mavuika, Citlali, Xilonen](https://gi-beta73.github.io/teams/mualani-mavuika-citlali-xilonen/): 79,791 DPS
+- [Yoimiya, Yelan, Ineffa, Bennett](https://gi-beta73.github.io/teams/yoimiya-yelan-ineffa-bennett/): 79,609 DPS
+- [Lyney, Xiangling, Kaedehara Kazuha, Bennett](https://gi-beta73.github.io/teams/lyney-xiangling-kaedehara-kazuha-bennett/): 79,370 DPS
+- [Wriothesley, Furina, Bennett, Xiangling](https://gi-beta73.github.io/teams/wriothesley-furina-bennett-xiangling/): 78,374 DPS
+- [Raiden Shogun, Bennett, Xingqiu, Xiangling](https://gi-beta73.github.io/teams/raiden-shogun-bennett-xingqiu-xiangling/): 75,379 DPS
+- [Chasca, Ororon, Furina, Bennett](https://gi-beta73.github.io/teams/chasca-ororon-furina-bennett/): 75,297 DPS
+- [Arataki Itto, Xilonen, Furina, Mavuika](https://gi-beta73.github.io/teams/arataki-itto-xilonen-furina-mavuika/): 75,077 DPS
+- [Keqing, Fischl, Nahida, Xilonen](https://gi-beta73.github.io/teams/keqing-fischl-nahida-xilonen/): 72,306 DPS
+- [Tartaglia, Xiangling, Furina, Bennett](https://gi-beta73.github.io/teams/tartaglia-xiangling-furina-bennett/): 61,348 DPS
+- [Cyno, Fischl, Zhongli, Nahida](https://gi-beta73.github.io/teams/cyno-fischl-zhongli-nahida/): 57,958 DPS
+- [Tartaglia, Bennett, Xiangling, Kaedehara Kazuha](https://gi-beta73.github.io/teams/tartaglia-bennett-xiangling-kaedehara-kazuha/): 52,843 DPS
+- [Eula, Raiden Shogun, Rosaria, Zhongli](https://gi-beta73.github.io/teams/eula-raiden-shogun-rosaria-zhongli/): 44,866 DPS
+
 ## Computed DPS builds
 
 - [Danica Optimizer](https://gi-beta73.github.io/danica-optimizer/): best artifact sets, main stats, substats and weapons for Danica's DPS build, computed by the optimizer (best: 4-piece Disenchantment in Deep Shadow with Torrents of Spring), plus what Danica gives the party as a support
@@ -15,4 +82,5 @@ The app itself needs JavaScript. The pages below are plain HTML.
 - [FAQ](https://gi-beta73.github.io/faq/): what the optimizer does, data privacy, importing artifacts
 - [Privacy](https://gi-beta73.github.io/privacy/): what is stored where, Google Drive sync, links to a team, what the site counts
 - [Character optimizers](https://gi-beta73.github.io/optimizers/): links to every character
+- [Team DPS](https://gi-beta73.github.io/teams/): the teams above, compared
 - [Stellar Optimizer](https://gi-beta73.github.io/): the optimizer app

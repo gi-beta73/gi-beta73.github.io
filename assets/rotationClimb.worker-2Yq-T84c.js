@@ -1,0 +1,1 @@
+import"./workers-src-DkD14dGo.js";import{n as e}from"./workers-workerError-DSUjTIf1.js";import{t}from"./workers-rotationClimbJobs-CpMsmWCr.js";var n=new t,r=e=>self.postMessage(e);self.onmessage=({data:t})=>{let{id:i}=t;try{t.type===`start`?n.start(i,t.job,t.line):t.type===`end`?n.end(i):r({type:`answer`,id:i,answer:n.turn(i,t.turn)})}catch(t){r({type:`error`,id:i,...e(t)})}};
