@@ -1,0 +1,1 @@
+import{t as e}from"./workers-optimizeTc-KD1ona9A.js";self.onmessage=async t=>{let{nodes:n,valueFilter:r,buildTc:i}=t.data;e(n,r,i,e=>postMessage(e))};
