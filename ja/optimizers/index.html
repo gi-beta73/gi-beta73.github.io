@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>原神 全キャラのビルド一覧: 武器・聖遺物・元チャ（7.3）</title>
+<meta name="description" content="原神 7.3の全キャラについて、最適なチームのDPSで選んだおすすめ武器、聖遺物セット、メインステ、必要な元素チャージ効率を一覧にしました。" />
+<meta name="robots" content="noindex, follow" />
+<link rel="canonical" href="https://gi-beta73.github.io/ja/optimizers/" />
+<meta name="theme-color" content="#08080a" />
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Stellar Optimizer" />
+<meta property="og:title" content="原神 全キャラのビルド一覧: 武器・聖遺物・元チャ（7.3）" />
+<meta property="og:description" content="原神 7.3の全キャラについて、最適なチームのDPSで選んだおすすめ武器、聖遺物セット、メインステ、必要な元素チャージ効率を一覧にしました。" />
+<meta property="og:url" content="https://gi-beta73.github.io/ja/optimizers/" />
+<meta property="og:image" content="https://gi-beta73.github.io/og-image.png?v=2" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="原神 全キャラのビルド一覧: 武器・聖遺物・元チャ（7.3）" />
+<meta name="twitter:description" content="原神 7.3の全キャラについて、最適なチームのDPSで選んだおすすめ武器、聖遺物セット、メインステ、必要な元素チャージ効率を一覧にしました。" />
+<meta name="twitter:image" content="https://gi-beta73.github.io/og-image.png?v=2" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gi-beta73.github.io/ja/optimizers/","url":"https://gi-beta73.github.io/ja/optimizers/","name":"原神 全キャラのビルド一覧: 武器・聖遺物・元チャ（7.3）","description":"原神 7.3の全キャラについて、最適なチームのDPSで選んだおすすめ武器、聖遺物セット、メインステ、必要な元素チャージ効率を一覧にしました。","dateModified":"2026-12-31","inLanguage":"ja","isPartOf":{"@id":"https://gi-beta73.github.io/#website"},"breadcrumb":{"@id":"https://gi-beta73.github.io/ja/optimizers/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://gi-beta73.github.io/ja/optimizers/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Stellar Optimizer","item":"https://gi-beta73.github.io/ja/"},{"@type":"ListItem","position":2,"name":"キャラ別ビルド","item":"https://gi-beta73.github.io/ja/optimizers/"}]},{"@type":"WebSite","@id":"https://gi-beta73.github.io/#website","url":"https://gi-beta73.github.io/","name":"Stellar Optimizer"}]}</script>
+<style>*{box-sizing:border-box}
+body{margin:0;background:#08080a;color:#ece5d8;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:#ece5d8;text-decoration-color:rgba(236,229,216,.35);text-underline-offset:3px}
+header,main,footer{max-width:780px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:10px;height:64px;border-bottom:1px solid #22222a}
+header a{display:flex;align-items:center;gap:10px;color:#ece5d8;text-decoration:none;font-weight:700}
+header img{width:26px;height:26px}
+h1{font-size:2rem;line-height:1.2;margin:32px 0 8px}
+h2{font-size:1.15rem;margin:32px 0 8px}
+h3{font-size:1rem;margin:22px 0 4px}
+code{font:.88em/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+pre{margin:8px 0;padding:10px 14px;border:1px solid #2c2c36;border-radius:10px;background:#101014;white-space:pre-wrap}
+.lead{color:#b8b2a7;font-size:1.05rem}
+.note{color:#8f8a80;font-size:.9rem}
+.badge{display:inline-block;padding:2px 10px;border-radius:999px;background:rgba(236,229,216,.1);color:#ece5d8;font-size:.8rem;font-weight:600}
+.cta{display:inline-block;margin:16px 0;padding:12px 22px;border-radius:10px;background:#ece5d8;color:#121214;font-weight:700;text-decoration:none}
+ul{padding-left:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.chips a{display:inline-block;padding:4px 12px;border:1px solid #2c2c36;border-radius:999px;text-decoration:none;color:#ece5d8}
+.summary{margin:20px 0 4px;padding:6px 20px 10px;border:1px solid #2c2c36;border-radius:12px;background:#101014}
+.summary h2{margin:12px 0 4px}
+.summary dl{display:grid;grid-template-columns:fit-content(45%) 1fr;gap:6px 18px;margin:10px 0}
+.summary dt{color:#8f8a80}
+.summary dd{margin:0}
+table{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:.95rem}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid #1d1d24;vertical-align:top}
+th{color:#8f8a80;font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
+th.n,td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.r{width:2.2em;color:#8f8a80}
+td small{display:block;margin-top:4px;color:#8f8a80}
+th[scope=row]{color:inherit;font-size:inherit;text-transform:none;letter-spacing:0}
+.bar{display:inline-block;height:6px;border-radius:3px;background:#ece5d8;vertical-align:middle;opacity:.6}
+.of{display:inline-block;min-width:3.9em}
+.gear td:first-child{width:32%}
+.gear td:nth-child(2):not(:last-child){width:27%}
+dl.faq dt{margin-top:22px;font-weight:700}
+dl.faq dd{margin:6px 0 0;color:#cfc8bb}
+footer{margin-top:48px;padding:24px 20px 40px;border-top:1px solid #22222a;color:#8f8a80;font-size:.85rem}
+@media(max-width:600px){main{padding:0 16px}table{font-size:.88rem}table:has(th:nth-child(4)){font-size:clamp(.76rem,3.4vw,.88rem)}table:has(th:nth-child(5)){font-size:clamp(.74rem,3.25vw,.88rem)}th,td{padding:7px 3px}th{font-size:.72rem;letter-spacing:0}th.n,td.n{white-space:normal}td.r{width:1.4em}.bar{display:none}.of{min-width:0}html:not([lang=en]) :is(th,td){-webkit-hyphens:auto;hyphens:auto}}
+@media(max-width:380px){th{font-size:.68rem}th,td{padding:7px 2px}}
+@media(max-width:340px){th,td{-webkit-hyphens:auto;hyphens:auto}td{overflow-wrap:anywhere}}</style>
+</head>
+<body>
+<header><a href="../../ja/"><img src="../../favicon.svg" alt="Logo" />Stellar Optimizer</a></header>
+<main>
+<h1>原神 全キャラのビルド一覧</h1>
+<p class="lead">バージョン7.3の各キャラのおすすめ武器、聖遺物、元素チャージ効率を、最適なチームのDPSから1ヒットずつ計算して選びました。キャラのページには、ほかのチーム、武器、セットと、凸の効果も載っています。</p>
+<a class="cta" href="../../ja/">自分の聖遺物から最適なビルドを探す</a>
+<h2>新キャラ・実装予定</h2>
+<ul class="chips"><li><a href="../../pingmo-optimizer/">萍末</a></li><li><a href="../../qingping-optimizer/">青枰</a></li></ul>
+<h2>炎元素</h2>
+<table><thead><tr><th>キャラ</th><th>おすすめ武器</th><th>聖遺物</th><th class="n">元素チャージ効率</th></tr></thead><tbody>
+<tr><td><a href="../../amber-optimizer/">アンバー</a> <small><a href="../../teams/amber-bennett-rosaria-zhongli/">46,095&nbsp;DPS</a></small></td><td>暁を告げる歴史 精錬1 <small>または 天空の翼 精錬1、98.3%</small></td><td>4 旧貴族のしつけ <small>攻撃% / 炎 / 会心率</small></td><td class="n">138%</td></tr>
+<tr><td><a href="../../arlecchino-optimizer/">アルレッキーノ</a> <small><a href="../../teams/arlecchino-yelan-xilonen-bennett/">121,873&nbsp;DPS</a></small></td><td>赤月のシルエット 精錬1 <small>または 和璞鳶 精錬1、93%</small></td><td>4 諧律奇想の断章 <small>攻撃% / 熟知 / 会心率</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../bennett-optimizer/">ベネット</a> <small><a href="../../teams/mavuika-citlali-xilonen-bennett/">152,424&nbsp;DPS</a></small></td><td>蝶の羽化 精錬1 <small>または 風鷹剣 精錬1、99.4%</small></td><td>4 旧貴族のしつけ <small>元チャ / 炎 / 会心率</small></td><td class="n">179%〜218%</td></tr>
+<tr><td><a href="../../chevreuse-optimizer/">シュヴルーズ</a> <small><a href="../../teams/mavuika-bennett-chevreuse-ororon/">132,801&nbsp;DPS</a></small></td><td>西風長槍 精錬5</td><td>4 在りし日の歌 <small>HP% / HP% / HP%</small></td><td class="n">124%〜181%</td></tr>
+<tr><td><a href="../../dehya-optimizer/">ディシア</a> <small><a href="../../teams/dehya-furina-bennett-kaedehara-kazuha/">62,862&nbsp;DPS</a></small></td><td>西風大剣 精錬5</td><td>4 ファントムハンター <small>熟知 / 炎 / 会ダメ</small></td><td class="n">155%</td></tr>
+<tr><td><a href="../../diluc-optimizer/">ディルック</a> <small><a href="../../teams/diluc-bennett-furina-xianyun/">87,655&nbsp;DPS</a></small></td><td>実りの鉤鉈 精錬5 <small>または 螭龍の剣 精錬1、92.6%</small></td><td>4 長き夜の誓い <small>熟知 / 炎 / 会ダメ</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../durin-optimizer/">ドゥリン</a> <small><a href="../../teams/varka-durin-nicole-prune/">155,393&nbsp;DPS</a></small></td><td>黒蝕 精錬1 <small>または 星鋒の剣 精錬1、92.5%</small></td><td>4 風立ちの日 <small>攻撃% / 炎 / 会ダメ</small></td><td class="n">106%〜134%</td></tr>
+<tr><td><a href="../../gaming-optimizer/">嘉明</a> <small><a href="../../teams/gaming-bennett-furina-xianyun/">97,400&nbsp;DPS</a></small></td><td>実りの鉤鉈 精錬5 <small>または 螭龍の剣 精錬1、94.1%</small></td><td>4 燃え盛る炎の魔女 <small>熟知 / 炎 / 会ダメ</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../hu-tao-optimizer/">胡桃</a> <small><a href="../../teams/hu-tao-yelan-columbina-ineffa/">131,063&nbsp;DPS</a></small></td><td>護摩の杖 精錬1 <small>または 匣中滅龍 精錬5、92.7%</small></td><td>4 天穹の顕現せし夜 <small>HP% / 炎 / 会心率</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../klee-optimizer/">クレー</a> <small><a href="../../teams/klee-durin-nicole-fischl/">119,356&nbsp;DPS</a></small></td><td>秘星の聖典 精錬1 <small>または 四風原典 精錬1、96.6%</small></td><td>4 風立ちの日 <small>攻撃% / 炎 / 会心率</small></td><td class="n">100%〜113%</td></tr>
+<tr><td><a href="../../lyney-optimizer/">リネ</a> <small><a href="../../teams/lyney-bennett-chevreuse-fischl/">107,737&nbsp;DPS</a></small></td><td>始まりの大魔術 精錬1 <small>または 天空の翼 精錬1、88.2%</small></td><td>4 ファントムハンター <small>攻撃% / 炎 / 会ダメ</small></td><td class="n">100%〜109%</td></tr>
+<tr><td><a href="../../mavuika-optimizer/">マーヴィカ</a> <small><a href="../../teams/mavuika-citlali-iansan-xilonen/">153,647&nbsp;DPS</a></small></td><td>千烈の日輪 精錬1 <small>または 螭龍の剣 精錬1、81.4%</small></td><td>4 黒曜の秘典 <small>熟知 / 炎 / 会ダメ</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../nicole-optimizer/">ニコ</a> <small><a href="../../teams/varka-durin-nicole-prune/">155,393&nbsp;DPS</a></small></td><td>塵と光の七つの誓約 精錬1 <small>または 天空の巻 精錬1、91.8%</small></td><td>4 天からの贈り物 <small>攻撃% / 攻撃% / 攻撃%</small></td><td class="n">100%〜156%</td></tr>
+<tr><td><a href="../../pyro-traveler-optimizer/">旅人 (炎元素)</a> <small><a href="../../teams/mualani-pyro-traveler-mona-sucrose/">123,980&nbsp;DPS</a></small></td><td>星鋒の剣 精錬1</td><td>4 灰燼の都に立つ英雄の絵巻 <small>元チャ / 攻撃% / 会ダメ</small></td><td class="n">183%〜190%</td></tr>
+<tr><td><a href="../../thoma-optimizer/">トーマ</a> <small><a href="../../teams/wriothesley-thoma-bennett-kaedehara-kazuha/">62,118&nbsp;DPS</a></small></td><td>西風長槍 精錬5</td><td>4 灰燼の都に立つ英雄の絵巻 <small>元チャ / 炎 / 会心率</small></td><td class="n">133%〜183%</td></tr>
+<tr><td><a href="../../xiangling-optimizer/">香菱</a> <small><a href="../../teams/xiangling-xingqiu-bennett-kaedehara-kazuha/">65,614&nbsp;DPS</a></small></td><td>西風長槍 精錬5</td><td>4 金メッキの夢 <small>攻撃% / 炎 / 会心率</small></td><td class="n">157%〜204%</td></tr>
+<tr><td><a href="../../xinyan-optimizer/">辛炎</a> <small><a href="../../teams/xinyan-bennett-chevreuse-fischl/">57,788&nbsp;DPS</a></small></td><td>マカイラの水色 精錬5 <small>または 雨裁 精錬5、97.8%</small></td><td>4 灰燼の都に立つ英雄の絵巻 <small>熟知 / 熟知 / 熟知</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../yanfei-optimizer/">煙緋</a> <small><a href="../../teams/yanfei-bennett-furina-yelan/">73,160&nbsp;DPS</a></small></td><td>秘星の聖典 精錬1 <small>または 流浪楽章 精錬5、95.7%</small></td><td>4 ファントムハンター <small>熟知 / 炎 / 会心率</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../yoimiya-optimizer/">宵宮</a> <small><a href="../../teams/yoimiya-furina-xilonen-yun-jin/">87,519&nbsp;DPS</a></small></td><td>飛雷の鳴弦 精錬1 <small>または 弓蔵 精錬5、97.6%</small></td><td>4 ファントムハンター <small>熟知 / 炎 / 会ダメ</small></td><td class="n">100%〜128%</td></tr>
+</tbody></table>
+
+<h2>水元素</h2>
+<table><thead><tr><th>キャラ</th><th>おすすめ武器</th><th>聖遺物</th><th class="n">元素チャージ効率</th></tr></thead><tbody>
+<tr><td><a href="../../aino-optimizer/">アイノ</a> <small><a href="../../teams/nefer-aino-nahida-lauma/">132,321&nbsp;DPS</a></small></td><td>森林のレガリア 精錬5</td><td>4 教官 <small>元チャ / 水 / 攻撃%</small></td><td class="n">137%〜196%</td></tr>
+<tr><td><a href="../../barbara-optimizer/">バーバラ</a> <small><a href="../../teams/nilou-nahida-barbara-collei/">55,089&nbsp;DPS</a></small></td><td>烏髄の孤灯 精錬5</td><td>4 教官 <small>熟知 / 熟知 / 熟知</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../candace-optimizer/">キャンディス</a> <small><a href="../../teams/mualani-candace-mavuika-xilonen/">100,378&nbsp;DPS</a></small></td><td>西風長槍 精錬5</td><td>4 悠久の磐岩 <small>HP% / 水 / 会心率</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../columbina-optimizer/">コロンビーナ</a> <small><a href="../../teams/zibai-illuga-linnea-columbina/">192,634&nbsp;DPS</a></small></td><td>帳の夜曲 精錬1 <small>または 金珀·試作 精錬5、96%</small></td><td>4 月を紡ぐ夜の歌 <small>元チャ / HP% / 会心率</small></td><td class="n">107%〜179%</td></tr>
+<tr><td><a href="../../dahlia-optimizer/">ダリア</a> <small><a href="../../teams/skirk-escoffier-furina-dahlia/">138,891&nbsp;DPS</a></small></td><td>西風剣 精錬5</td><td>4 旧貴族のしつけ <small>攻撃% / 水 / 会心率</small></td><td class="n">187%</td></tr>
+<tr><td><a href="../../furina-optimizer/">フリーナ</a> <small><a href="../../teams/skirk-escoffier-furina-vodyanitsa/">169,359&nbsp;DPS</a></small></td><td>西風剣 精錬5</td><td>4 灰燼の都に立つ英雄の絵巻 <small>HP% / 水 / 会心率</small></td><td class="n">138%〜188%</td></tr>
+<tr><td><a href="../../hydro-traveler-optimizer/">旅人 (水元素)</a> <small><a href="../../teams/hydro-traveler-furina-yelan-xilonen/">69,471&nbsp;DPS</a></small></td><td>蝶の羽化 精錬1 <small>または 星鋒の剣 精錬1、99.4%</small></td><td>4 悠久の磐岩 <small>攻撃% / 攻撃% / 会心率</small></td><td class="n">137%</td></tr>
+<tr><td><a href="../../kamisato-ayato-optimizer/">神里綾人</a> <small><a href="../../teams/kamisato-ayato-furina-kaedehara-kazuha-xilonen/">67,984&nbsp;DPS</a></small></td><td>磐岩結緑 精錬1 <small>または 海淵のフィナーレ 精錬5、93.9%</small></td><td>4 ファントムハンター <small>攻撃% / 水 / 会ダメ</small></td><td class="n">100%〜145%</td></tr>
+<tr><td><a href="../../mona-optimizer/">モナ</a> <small><a href="../../teams/mualani-mona-sucrose-mavuika/">152,552&nbsp;DPS</a></small></td><td>西風秘典 精錬5</td><td>4 天からの贈り物 <small>攻撃% / 攻撃% / 会心率</small></td><td class="n">207%〜230%</td></tr>
+<tr><td><a href="../../mualani-optimizer/">ムアラニ</a> <small><a href="../../teams/mualani-mona-sucrose-mavuika/">152,552&nbsp;DPS</a></small></td><td>サーフィンタイム 精錬1 <small>または 流浪楽章 精錬5、88.6%</small></td><td>4 黒曜の秘典 <small>HP% / HP% / 会ダメ</small></td><td class="n">100%〜117%</td></tr>
+<tr><td><a href="../../neuvillette-optimizer/">ヌヴィレット</a> <small><a href="../../teams/neuvillette-columbina-ineffa-lauma/">132,280&nbsp;DPS</a></small></td><td>久遠流転の大典 精錬1 <small>または 古祠の瓏 精錬1、94%</small></td><td>4 ファントムハンター <small>HP% / 水 / 会心率</small></td><td class="n">100%〜107%</td></tr>
+<tr><td><a href="../../nilou-optimizer/">ニィロウ</a> <small><a href="../../teams/lauma-nilou-columbina-nahida/">129,343&nbsp;DPS</a></small></td><td>聖顕の鍵 精錬1 <small>または 原木刀 精錬5、90.2%</small></td><td>4 月を紡ぐ夜の歌 <small>HP% / HP% / HP%</small></td><td class="n">133%〜181%</td></tr>
+<tr><td><a href="../../sangonomiya-kokomi-optimizer/">珊瑚宮心海</a> <small><a href="../../teams/sangonomiya-kokomi-furina-yelan-kaedehara-kazuha/">80,726&nbsp;DPS</a></small></td><td>旋流の讃美歌 精錬1 <small>または 蒼紋の角杯 精錬5、97.1%</small></td><td>4 海染硨磲 <small>HP% / 水 / 治療効果</small></td><td class="n">137%〜166%</td></tr>
+<tr><td><a href="../../sigewinne-optimizer/">シグウィン</a> <small><a href="../../teams/sigewinne-furina-yelan-xilonen/">82,245&nbsp;DPS</a></small></td><td>白雨心弦 精錬1 <small>または 冷寂の音 精錬5、97.9%</small></td><td>4 海染硨磲 <small>HP% / HP% / HP%</small></td><td class="n">100%〜107%</td></tr>
+<tr><td><a href="../../tartaglia-optimizer/">タルタリヤ</a> <small><a href="../../teams/tartaglia-xiangling-furina-bennett/">63,912&nbsp;DPS</a></small></td><td>始まりの大魔術 精錬1 <small>または 天空の翼 精錬1、99%</small></td><td>4 ファントムハンター <small>攻撃% / 水 / 会心率</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../vodyanitsa-optimizer/">ヴォジャニーツァ</a> <small><a href="../../teams/vesna-tsaritsa-odette-vodyanitsa/">249,176&nbsp;DPS</a></small></td><td>旋流の讃美歌 精錬1 <small>または 龍殺しの英傑譚 精錬5、91.8%</small></td><td>4 千岩牢固 <small>HP% / HP% / HP%</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../xingqiu-optimizer/">行秋</a> <small><a href="../../teams/nahida-xingqiu-yelan-electro-traveler/">88,557&nbsp;DPS</a></small></td><td>磐岩結緑 精錬1 <small>または 匣中龍吟 精錬5、97.6%</small></td><td>4 絶縁の旗印 <small>攻撃% / 水 / 会ダメ</small></td><td class="n">153%〜182%</td></tr>
+<tr><td><a href="../../yelan-optimizer/">夜蘭</a> <small><a href="../../teams/skirk-escoffier-furina-yelan/">156,482&nbsp;DPS</a></small></td><td>西風猟弓 精錬5</td><td>4 旧貴族のしつけ <small>HP% / 水 / 会ダメ</small></td><td class="n">157%〜209%</td></tr>
+</tbody></table>
+<ul class="chips"><li><a href="../../pingmo-optimizer/">萍末</a></li></ul>
+<h2>風元素</h2>
+<table><thead><tr><th>キャラ</th><th>おすすめ武器</th><th>聖遺物</th><th class="n">元素チャージ効率</th></tr></thead><tbody>
+<tr><td><a href="../../anemo-traveler-optimizer/">旅人 (風元素)</a> <small><a href="../../teams/kamisato-ayaka-sangonomiya-kokomi-shenhe-anemo-traveler/">60,320&nbsp;DPS</a></small></td><td>西風剣 精錬5</td><td>4 翠緑の影 <small>攻撃% / 風 / 会心率</small></td><td class="n">179%</td></tr>
+<tr><td><a href="../../chasca-optimizer/">チャスカ</a> <small><a href="../../teams/chasca-ineffa-columbina-mavuika/">120,882&nbsp;DPS</a></small></td><td>星鷲の紅き羽 精錬1 <small>または 天空の翼 精錬1、93.7%</small></td><td>4 翠緑の影 <small>攻撃% / 攻撃% / 会心率</small></td><td class="n">100%〜115%</td></tr>
+<tr><td><a href="../../faruzan-optimizer/">ファルザン</a> <small><a href="../../teams/vesna-odette-faruzan-vodyanitsa/">191,982&nbsp;DPS</a></small></td><td>終焉を嘆く詩 精錬1 <small>または 西風猟弓 精錬5、93.8%</small></td><td>4 炉炎溶錬の心 <small>元チャ / 風 / 会心率</small></td><td class="n">187%〜219%</td></tr>
+<tr><td><a href="../../ifa-optimizer/">イファ</a> <small><a href="../../teams/ifa-columbina-ineffa-ororon/">111,847&nbsp;DPS</a></small></td><td>千夜に浮かぶ夢 精錬1 <small>または 白辰の輪 精錬5、98.1%</small></td><td>4 翠緑の影 <small>熟知 / 熟知 / 熟知</small></td><td class="n">150%</td></tr>
+<tr><td><a href="../../jahoda-optimizer/">ヤフォダ</a> <small><a href="../../teams/flins-ineffa-columbina-jahoda/">157,805&nbsp;DPS</a></small></td><td>西風猟弓 精錬5</td><td>4 翠緑の影 <small>攻撃% / 攻撃% / 会心率</small></td><td class="n">185%</td></tr>
+<tr><td><a href="../../jean-optimizer/">ジン</a> <small><a href="../../teams/raiden-shogun-furina-yelan-jean/">77,768&nbsp;DPS</a></small></td><td>西風剣 精錬5</td><td>4 翠緑の影 <small>攻撃% / 風 / 会心率</small></td><td class="n">220%</td></tr>
+<tr><td><a href="../../kaedehara-kazuha-optimizer/">楓原万葉</a> <small><a href="../../teams/neuvillette-columbina-ineffa-kaedehara-kazuha/">130,138&nbsp;DPS</a></small></td><td>サイフォスの月明かり 精錬5 <small>または 西風剣 精錬5、99.2%</small></td><td>4 翠緑の影 <small>熟知 / 熟知 / 熟知</small></td><td class="n">140%〜170%</td></tr>
+<tr><td><a href="../../lan-yan-optimizer/">藍硯</a> <small><a href="../../teams/arlecchino-yelan-bennett-lan-yan/">105,293&nbsp;DPS</a></small></td><td>西風秘典 精錬5</td><td>4 翠緑の影 <small>元チャ / 風 / 会心率</small></td><td class="n">218%</td></tr>
+<tr><td><a href="../../lynette-optimizer/">リネット</a> <small><a href="../../teams/neuvillette-furina-lynette-xilonen/">90,950&nbsp;DPS</a></small></td><td>蒼古なる自由への誓い 精錬1 <small>または 星鋒の剣 精錬1、99.3%</small></td><td>4 翠緑の影 <small>攻撃% / 攻撃% / 会心率</small></td><td class="n">113%</td></tr>
+<tr><td><a href="../../prune-optimizer/">プルーネ</a> <small><a href="../../teams/varka-durin-nicole-prune/">155,393&nbsp;DPS</a></small></td><td>ヴィヴィッド・ハート 精錬1 <small>または 天空の巻 精錬1、99.7%</small></td><td>4 翠緑の影 <small>元チャ / 攻撃% / 会心率</small></td><td class="n">186%〜248%</td></tr>
+<tr><td><a href="../../sayu-optimizer/">早柚</a> <small><a href="../../teams/yae-miko-fischl-nahida-sayu/">74,865&nbsp;DPS</a></small></td><td>マカイラの水色 精錬5 <small>または 森林のレガリア 精錬5、97.7%</small></td><td>4 翠緑の影 <small>熟知 / 熟知 / 熟知</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../shikanoin-heizou-optimizer/">鹿野院平蔵</a> <small><a href="../../teams/shikanoin-heizou-fischl-yae-miko-yelan/">56,338&nbsp;DPS</a></small></td><td>祭礼の断片 精錬5</td><td>4 翠緑の影 <small>攻撃% / 風 / 会心率</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../sucrose-optimizer/">スクロース</a> <small><a href="../../teams/mitya-odette-valeriy-sucrose/">196,406&nbsp;DPS</a></small></td><td>千夜に浮かぶ夢 精錬1 <small>または 烏髄の孤灯 精錬5、95.7%</small></td><td>4 翠緑の影 <small>熟知 / 熟知 / 熟知</small></td><td class="n">147%〜177%</td></tr>
+<tr><td><a href="../../varka-optimizer/">ファルカ</a> <small><a href="../../teams/varka-durin-nicole-prune/">155,393&nbsp;DPS</a></small></td><td>狼の武勲詩 精錬1 <small>または 螭龍の剣 精錬1、87.3%</small></td><td>4 風立ちの日 <small>攻撃% / 攻撃% / 会ダメ</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../venti-optimizer/">ウェンティ</a> <small><a href="../../teams/venti-faruzan-bennett-durin/">110,165&nbsp;DPS</a></small></td><td>暁を告げる歴史 精錬1 <small>または 天空の翼 精錬1、90.7%</small></td><td>4 風立ちの日 <small>攻撃% / 風 / 会心率</small></td><td class="n">128%〜200%</td></tr>
+<tr><td><a href="../../vesna-optimizer/">ヴェスナ</a> <small><a href="../../teams/vesna-tsaritsa-odette-vodyanitsa/">249,176&nbsp;DPS</a></small></td><td>蝶の羽化 精錬1 <small>または 導炎の源 精錬5、86.2%</small></td><td>4 紅血の証 <small>攻撃% / 攻撃% / 会ダメ</small></td><td class="n">100%〜122%</td></tr>
+<tr><td><a href="../../wanderer-optimizer/">放浪者</a> <small><a href="../../teams/wanderer-faruzan-durin-nicole/">107,826&nbsp;DPS</a></small></td><td>秘星の聖典 精錬1 <small>または 四風原典 精錬1、98.5%</small></td><td>4 砂上の楼閣の史話 <small>攻撃% / 風 / 会心率</small></td><td class="n">100%〜110%</td></tr>
+<tr><td><a href="../../xianyun-optimizer/">閑雲</a> <small><a href="../../teams/hu-tao-furina-yelan-xianyun/">109,604&nbsp;DPS</a></small></td><td>鶴鳴の余韻 精錬1 <small>または 西風秘典 精錬5、92.4%</small></td><td>4 翠緑の影 <small>元チャ / 攻撃% / 攻撃%</small></td><td class="n">119%〜234%</td></tr>
+<tr><td><a href="../../xiao-optimizer/">魈</a> <small><a href="../../teams/xiao-faruzan-durin-nicole/">113,277&nbsp;DPS</a></small></td><td>護摩の杖 精錬1 <small>または 和璞鳶 精錬1、96.5%</small></td><td>4 長き夜の誓い <small>元チャ / 攻撃% / 会心率</small></td><td class="n">110%〜156%</td></tr>
+<tr><td><a href="../../yumemizuki-mizuki-optimizer/">夢見月瑞希</a> <small><a href="../../teams/yumemizuki-mizuki-furina-fischl-xilonen/">64,146&nbsp;DPS</a></small></td><td>寝正月の初晴 精錬1 <small>または 天光のリュート 精錬5、92%</small></td><td>4 翠緑の影 <small>熟知 / 熟知 / 熟知</small></td><td class="n">162%</td></tr>
+</tbody></table>
+
+<h2>雷元素</h2>
+<table><thead><tr><th>キャラ</th><th>おすすめ武器</th><th>聖遺物</th><th class="n">元素チャージ効率</th></tr></thead><tbody>
+<tr><td><a href="../../alyosha-optimizer/">アリョーシャ</a> <small><a href="../../teams/tsaritsa-alyosha-danica-odette/">265,357&nbsp;DPS</a></small></td><td>香りのシンフォニスト 精錬1 <small>または 氷の吐息 精錬1、95.3%</small></td><td>4 炉炎溶錬の心 <small>攻撃% / 雷 / 会心率</small></td><td class="n">126%〜174%</td></tr>
+<tr><td><a href="../../beidou-optimizer/">北斗</a> <small><a href="../../teams/beidou-fischl-xingqiu-sucrose/">67,411&nbsp;DPS</a></small></td><td>マカイラの水色 精錬5 <small>または 「スーパーアルティメット覇王魔剣」 精錬5、98%</small></td><td>4 灰燼の都に立つ英雄の絵巻 <small>熟知 / 熟知 / 熟知</small></td><td class="n">152%〜206%</td></tr>
+<tr><td><a href="../../clorinde-optimizer/">クロリンデ</a> <small><a href="../../teams/clorinde-columbina-durin-ineffa/">123,591&nbsp;DPS</a></small></td><td>赦罪 精錬1 <small>または 厄水の災い 精錬5、95.9%</small></td><td>4 諧律奇想の断章 <small>攻撃% / 雷 / 会心率</small></td><td class="n">100%〜125%</td></tr>
+<tr><td><a href="../../cyno-optimizer/">セノ</a> <small><a href="../../teams/cyno-odette-danica-yae-miko/">223,405&nbsp;DPS</a></small></td><td>赤砂の杖 精錬1 <small>または 和璞鳶 精錬1、91.1%</small></td><td>4 影に沈む幻 <small>熟知 / 熟知 / 会ダメ</small></td><td class="n">100%〜152%</td></tr>
+<tr><td><a href="../../danica-optimizer/">ダニカ</a> <small><a href="../../teams/tsaritsa-yae-miko-danica-odette/">292,868&nbsp;DPS</a></small></td><td>春の水 精錬1 <small>または 狼の末路 精錬1、92.7%</small></td><td>4 千岩牢固 <small>元チャ / 攻撃% / 攻撃%</small></td><td class="n">142%〜161%</td></tr>
+<tr><td><a href="../../dori-optimizer/">ドリー</a> <small><a href="../../teams/dori-nahida-furina-yelan/">91,148&nbsp;DPS</a></small></td><td>知恵の溶炎 精錬5</td><td>4 楽園の絶花 <small>熟知 / 熟知 / 熟知</small></td><td class="n">119%</td></tr>
+<tr><td><a href="../../electro-traveler-optimizer/">旅人 (雷元素)</a> <small><a href="../../teams/nahida-xingqiu-yelan-electro-traveler/">88,557&nbsp;DPS</a></small></td><td>西風剣 精錬5</td><td>4 楽園の絶花 <small>熟知 / 熟知 / 熟知</small></td><td class="n">194%</td></tr>
+<tr><td><a href="../../fischl-optimizer/">フィッシュル</a> <small><a href="../../teams/flins-fischl-columbina-sucrose/">122,288&nbsp;DPS</a></small></td><td>祭礼の弓 精錬5</td><td>4 月を紡ぐ夜の歌 <small>攻撃% / 雷 / 会心率</small></td><td class="n">106%〜147%</td></tr>
+<tr><td><a href="../../flins-optimizer/">フリンズ</a> <small><a href="../../teams/flins-ineffa-columbina-jahoda/">157,805&nbsp;DPS</a></small></td><td>血染めの荒れ地 精錬1 <small>または 和璞鳶 精錬1、95.3%</small></td><td>4 天穹の顕現せし夜 <small>攻撃% / 攻撃% / 会ダメ</small></td><td class="n">107%〜121%</td></tr>
+<tr><td><a href="../../iansan-optimizer/">イアンサ</a> <small><a href="../../teams/mavuika-citlali-iansan-xilonen/">153,647&nbsp;DPS</a></small></td><td>香りのシンフォニスト 精錬1 <small>または 天空の脊 精錬1、92.1%</small></td><td>4 灰燼の都に立つ英雄の絵巻 <small>攻撃% / 雷 / 会心率</small></td><td class="n">101%〜140%</td></tr>
+<tr><td><a href="../../ineffa-optimizer/">イネファ</a> <small><a href="../../teams/flins-ineffa-columbina-jahoda/">157,805&nbsp;DPS</a></small></td><td>砕け散る光輪 精錬1 <small>または 和璞鳶 精錬1、87.6%</small></td><td>4 暁の星と月の歌 <small>攻撃% / 攻撃% / 会心率</small></td><td class="n">100%〜109%</td></tr>
+<tr><td><a href="../../keqing-optimizer/">刻晴</a> <small><a href="../../teams/keqing-chevreuse-ororon-mavuika/">91,723&nbsp;DPS</a></small></td><td>蝶の羽化 精錬1 <small>または 星鋒の剣 精錬1、95.4%</small></td><td>4 風立ちの日 <small>攻撃% / 雷 / 会心率</small></td><td class="n">100%〜102%</td></tr>
+<tr><td><a href="../../kujou-sara-optimizer/">九条裟羅</a> <small><a href="../../teams/raiden-shogun-chevreuse-bennett-kujou-sara/">71,399&nbsp;DPS</a></small></td><td>天空の翼 精錬1</td><td>4 灰燼の都に立つ英雄の絵巻 <small>攻撃% / 雷 / 会心率</small></td><td class="n">100%〜146%</td></tr>
+<tr><td><a href="../../kuki-shinobu-optimizer/">久岐忍</a> <small><a href="../../teams/alhaitham-nahida-kuki-shinobu-furina/">86,978&nbsp;DPS</a></small></td><td>サイフォスの月明かり 精錬5 <small>または 西風剣 精錬5、98.1%</small></td><td>4 金メッキの夢 <small>元チャ / 熟知 / 熟知</small></td><td class="n">154%〜204%</td></tr>
+<tr><td><a href="../../lisa-optimizer/">リサ</a> <small><a href="../../teams/lisa-bennett-chevreuse-fischl/">62,638&nbsp;DPS</a></small></td><td>秘星の聖典 精錬1 <small>または 流浪楽章 精錬5、99.6%</small></td><td>4 灰燼の都に立つ英雄の絵巻 <small>攻撃% / 雷 / 会心率</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../mitya-optimizer/">ミティヤ</a> <small><a href="../../teams/mitya-odette-yae-miko-valeriy/">211,628&nbsp;DPS</a></small></td><td>秘星の聖典 精錬1 <small>または 祭礼の断片 精錬5、98%</small></td><td>2 大地を流浪する楽団 + 2 金メッキの夢 <small>熟知 / 熟知 / 会心率</small></td><td class="n">100%〜122%</td></tr>
+<tr><td><a href="../../ororon-optimizer/">オロルン</a> <small><a href="../../teams/mavuika-bennett-chevreuse-ororon/">132,801&nbsp;DPS</a></small></td><td>冬極の白星 精錬1 <small>または 天空の翼 精錬1、99.9%</small></td><td>4 灰燼の都に立つ英雄の絵巻 <small>熟知 / 雷 / 会ダメ</small></td><td class="n">101%〜131%</td></tr>
+<tr><td><a href="../../raiden-shogun-optimizer/">雷電将軍</a> <small><a href="../../teams/raiden-shogun-columbina-durin-ineffa/">128,431&nbsp;DPS</a></small></td><td>草薙の稲光 精錬1 <small>または 氷の吐息 精錬1、98.9%</small></td><td>4 月を紡ぐ夜の歌 <small>攻撃% / 雷 / 会心率</small></td><td class="n">155%〜231%</td></tr>
+<tr><td><a href="../../razor-optimizer/">レザー</a> <small><a href="../../teams/razor-chevreuse-durin-nicole/">128,138&nbsp;DPS</a></small></td><td>狼の武勲詩 精錬1 <small>または 螭龍の剣 精錬1、91.5%</small></td><td>4 風立ちの日 <small>攻撃% / 雷 / 会ダメ</small></td><td class="n">100%〜108%</td></tr>
+<tr><td><a href="../../sethos-optimizer/">セトス</a> <small><a href="../../teams/sethos-fischl-nahida-xilonen/">88,543&nbsp;DPS</a></small></td><td>狩人の道 精錬1 <small>または 弾弓 精錬5、96.4%</small></td><td>4 追憶のしめ縄 <small>熟知 / 雷 / 会ダメ</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../valeriy-optimizer/">バレリー</a> <small><a href="../../teams/mitya-odette-yae-miko-valeriy/">211,628&nbsp;DPS</a></small></td><td>黒蝕 精錬1 <small>または 風鷹剣 精錬1、98.5%</small></td><td>4 旧貴族のしつけ <small>攻撃% / 攻撃% / 攻撃%</small></td><td class="n">110%〜162%</td></tr>
+<tr><td><a href="../../varesa-optimizer/">ヴァレサ</a> <small><a href="../../teams/varesa-chevreuse-durin-nicole/">117,806&nbsp;DPS</a></small></td><td>鶴鳴の余韻 精錬1 <small>または 西風秘典 精錬5、94.3%</small></td><td>4 灰燼の都に立つ英雄の絵巻 <small>元チャ / 雷 / 会心率</small></td><td class="n">100%〜128%</td></tr>
+<tr><td><a href="../../yae-miko-optimizer/">八重神子</a> <small><a href="../../teams/tsaritsa-yae-miko-danica-odette/">292,868&nbsp;DPS</a></small></td><td>秘星の聖典 精錬1 <small>または 胸中の谺 精錬5、93.5%</small></td><td>4 影に沈む幻 <small>攻撃% / 攻撃% / 会心率</small></td><td class="n">100%</td></tr>
+</tbody></table>
+
+<h2>草元素</h2>
+<table><thead><tr><th>キャラ</th><th>おすすめ武器</th><th>聖遺物</th><th class="n">元素チャージ効率</th></tr></thead><tbody>
+<tr><td><a href="../../alhaitham-optimizer/">アルハイゼン</a> <small><a href="../../teams/alhaitham-nahida-kuki-shinobu-furina/">86,978&nbsp;DPS</a></small></td><td>萃光の裁葉 精錬1 <small>または 黎明の神剣 精錬5、94%</small></td><td>4 ファントムハンター <small>熟知 / 草 / 会心率</small></td><td class="n">100%〜141%</td></tr>
+<tr><td><a href="../../baizhu-optimizer/">白朮</a> <small><a href="../../teams/neuvillette-furina-baizhu-kaedehara-kazuha/">87,490&nbsp;DPS</a></small></td><td>塵と光の七つの誓約 精錬1 <small>または 金珀·試作 精錬5、95.8%</small></td><td>2 絶縁の旗印 + 2 天からの贈り物 <small>元チャ / 攻撃% / 攻撃%</small></td><td class="n">146%〜252%</td></tr>
+<tr><td><a href="../../collei-optimizer/">コレイ</a> <small><a href="../../teams/nilou-nahida-barbara-collei/">55,089&nbsp;DPS</a></small></td><td>終焉を嘆く詩 精錬1 <small>または 西風猟弓 精錬5、97.6%</small></td><td>4 深林の記憶 <small>元チャ / 草 / 会心率</small></td><td class="n">196%</td></tr>
+<tr><td><a href="../../dendro-traveler-optimizer/">旅人 (草元素)</a> <small><a href="../../teams/nilou-nahida-sangonomiya-kokomi-dendro-traveler/">64,155&nbsp;DPS</a></small></td><td>サイフォスの月明かり 精錬5 <small>または 西風剣 精錬5、99.8%</small></td><td>4 深林の記憶 <small>熟知 / 熟知 / 熟知</small></td><td class="n">194%</td></tr>
+<tr><td><a href="../../emilie-optimizer/">エミリエ</a> <small><a href="../../teams/kinich-emilie-nicole-durin/">144,682&nbsp;DPS</a></small></td><td>ルミドゥースの挽歌 精錬1 <small>または 和璞鳶 精錬1、93.4%</small></td><td>4 遂げられなかった想い <small>攻撃% / 草 / 会心率</small></td><td class="n">100%〜111%</td></tr>
+<tr><td><a href="../../kaveh-optimizer/">カーヴェ</a> <small><a href="../../teams/kaveh-nahida-xingqiu-kuki-shinobu/">69,837&nbsp;DPS</a></small></td><td>西風大剣 精錬5</td><td>4 教官 <small>元チャ / 草 / 会心率</small></td><td class="n">203%</td></tr>
+<tr><td><a href="../../kinich-optimizer/">キィニチ</a> <small><a href="../../teams/kinich-emilie-nicole-durin/">144,682&nbsp;DPS</a></small></td><td>狼の武勲詩 精錬1 <small>または 螭龍の剣 精錬1、91.6%</small></td><td>4 黒曜の秘典 <small>攻撃% / 草 / 会ダメ</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../kirara-optimizer/">綺良々</a> <small><a href="../../teams/clorinde-fischl-kaedehara-kazuha-kirara/">91,959&nbsp;DPS</a></small></td><td>西風剣 精錬5</td><td>4 教官 <small>熟知 / 草 / 会心率</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../lauma-optimizer/">ラウマ</a> <small><a href="../../teams/lauma-nilou-columbina-nahida/">129,343&nbsp;DPS</a></small></td><td>夜を紡ぐ天鏡 精錬1 <small>または 天光のリュート 精錬5、91.7%</small></td><td>4 天穹の顕現せし夜 <small>熟知 / 熟知 / 熟知</small></td><td class="n">162%〜181%</td></tr>
+<tr><td><a href="../../nahida-optimizer/">ナヒーダ</a> <small><a href="../../teams/nefer-columbina-nahida-lauma/">162,228&nbsp;DPS</a></small></td><td>西風秘典 精錬5</td><td>4 深林の記憶 <small>熟知 / 熟知 / 熟知</small></td><td class="n">100%〜140%</td></tr>
+<tr><td><a href="../../nefer-optimizer/">ネフェル</a> <small><a href="../../teams/nefer-columbina-nahida-lauma/">162,228&nbsp;DPS</a></small></td><td>西風秘典 精錬5</td><td>4 天穹の顕現せし夜 <small>熟知 / 熟知 / 会ダメ</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../tighnari-optimizer/">ティナリ</a> <small><a href="../../teams/tighnari-furina-kuki-shinobu-nahida/">85,978&nbsp;DPS</a></small></td><td>狩人の道 精錬1 <small>または 天空の翼 精錬1、93.2%</small></td><td>4 金メッキの夢 <small>熟知 / 草 / 会ダメ</small></td><td class="n">100%〜129%</td></tr>
+<tr><td><a href="../../yaoyao-optimizer/">ヨォーヨ</a> <small><a href="../../teams/alhaitham-raiden-shogun-xingqiu-yaoyao/">84,926&nbsp;DPS</a></small></td><td>氷の吐息 精錬1</td><td>4 灰燼の都に立つ英雄の絵巻 <small>攻撃% / 草 / 会心率</small></td><td class="n">100%</td></tr>
+</tbody></table>
+
+<h2>氷元素</h2>
+<table><thead><tr><th>キャラ</th><th>おすすめ武器</th><th>聖遺物</th><th class="n">元素チャージ効率</th></tr></thead><tbody>
+<tr><td><a href="../../aloy-optimizer/">アーロイ</a> <small><a href="../../teams/aloy-escoffier-furina-shenhe/">74,912&nbsp;DPS</a></small></td><td>始まりの大魔術 精錬1 <small>または 西風猟弓 精錬5、97%</small></td><td>4 氷風を彷徨う勇士 <small>攻撃% / 氷 / 会ダメ</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../charlotte-optimizer/">シャルロット</a> <small><a href="../../teams/wriothesley-escoffier-furina-charlotte/">83,859&nbsp;DPS</a></small></td><td>西風秘典 精錬5</td><td>4 旧貴族のしつけ <small>攻撃% / 氷 / 会心率</small></td><td class="n">194%</td></tr>
+<tr><td><a href="../../chongyun-optimizer/">重雲</a> <small><a href="../../teams/chongyun-escoffier-furina-shenhe/">72,631&nbsp;DPS</a></small></td><td>西風大剣 精錬5</td><td>4 ファントムハンター <small>熟知 / 熟知 / 会ダメ</small></td><td class="n">100%〜118%</td></tr>
+<tr><td><a href="../../citlali-optimizer/">シトラリ</a> <small><a href="../../teams/mavuika-citlali-iansan-xilonen/">153,647&nbsp;DPS</a></small></td><td>塵と光の七つの誓約 精錬1 <small>または 龍殺しの英傑譚 精錬5、96.8%</small></td><td>4 千岩牢固 <small>攻撃% / 氷 / 攻撃%</small></td><td class="n">149%〜195%</td></tr>
+<tr><td><a href="../../cryo-traveler-optimizer/">旅人 (氷元素)</a> <small><a href="../../teams/vesna-qiqi-cryo-traveler-faruzan/">147,903&nbsp;DPS</a></small></td><td>西風剣 精錬5</td><td>4 旧貴族のしつけ <small>攻撃% / 熟知 / 会ダメ</small></td><td class="n">105%〜160%</td></tr>
+<tr><td><a href="../../diona-optimizer/">ディオナ</a> <small><a href="../../teams/alyosha-cryo-traveler-beidou-diona/">65,862&nbsp;DPS</a></small></td><td>西風猟弓 精錬5</td><td>2 絶縁の旗印 + 2 天からの贈り物 <small>元チャ / 氷 / 会心率</small></td><td class="n">150%〜296%</td></tr>
+<tr><td><a href="../../escoffier-optimizer/">エスコフィエ</a> <small><a href="../../teams/sandrone-yae-miko-odette-escoffier/">217,820&nbsp;DPS</a></small></td><td>西風長槍 精錬5</td><td>4 千岩牢固 <small>攻撃% / 氷 / 会心率</small></td><td class="n">100%〜130%</td></tr>
+<tr><td><a href="../../eula-optimizer/">エウルア</a> <small><a href="../../teams/eula-furina-shenhe-escoffier/">89,924&nbsp;DPS</a></small></td><td>狼の武勲詩 精錬1 <small>または 狼の末路 精錬1、97.8%</small></td><td>4 ファントムハンター <small>攻撃% / 物理 / 会ダメ</small></td><td class="n">122%〜147%</td></tr>
+<tr><td><a href="../../freminet-optimizer/">フレミネ</a> <small><a href="../../teams/freminet-furina-shenhe-escoffier/">84,847&nbsp;DPS</a></small></td><td>超越の鍵 精錬1 <small>または 狼の末路 精錬1、97.1%</small></td><td>4 ファントムハンター <small>攻撃% / 氷 / 会ダメ</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../ganyu-optimizer/">甘雨</a> <small><a href="../../teams/ganyu-durin-emilie-nicole/">120,487&nbsp;DPS</a></small></td><td>星鷲の紅き羽 精錬1 <small>または アモスの弓 精錬1、95.8%</small></td><td>4 遂げられなかった想い <small>熟知 / 氷 / 会心率</small></td><td class="n">100%〜110%</td></tr>
+<tr><td><a href="../../kaeya-optimizer/">ガイア</a> <small><a href="../../teams/kaeya-escoffier-furina-shenhe/">87,508&nbsp;DPS</a></small></td><td>蝶の羽化 精錬1 <small>または 海淵のフィナーレ 精錬5、94.4%</small></td><td>4 氷風を彷徨う勇士 <small>攻撃% / 氷 / 会ダメ</small></td><td class="n">100%〜210%</td></tr>
+<tr><td><a href="../../kamisato-ayaka-optimizer/">神里綾華</a> <small><a href="../../teams/kamisato-ayaka-furina-shenhe-escoffier/">112,401&nbsp;DPS</a></small></td><td>蝶の羽化 精錬1 <small>または 海淵のフィナーレ 精錬5、93.8%</small></td><td>4 氷風を彷徨う勇士 <small>攻撃% / 氷 / 会ダメ</small></td><td class="n">105%〜111%</td></tr>
+<tr><td><a href="../../layla-optimizer/">レイラ</a> <small><a href="../../teams/layla-escoffier-furina-shenhe/">75,327&nbsp;DPS</a></small></td><td>静水流転の輝き 精錬1 <small>または 黎明の神剣 精錬5、96%</small></td><td>4 氷風を彷徨う勇士 <small>HP% / 氷 / 会ダメ</small></td><td class="n">100%〜116%</td></tr>
+<tr><td><a href="../../lohen-optimizer/">ローエン</a> <small><a href="../../teams/lohen-nicole-durin-prune/">147,071&nbsp;DPS</a></small></td><td>災憾 精錬1 <small>または 和璞鳶 精錬1、92.7%</small></td><td>4 風立ちの日 <small>攻撃% / 氷 / 会ダメ</small></td><td class="n">100%〜110%</td></tr>
+<tr><td><a href="../../mika-optimizer/">ミカ</a> <small><a href="../../teams/eula-furina-raiden-shogun-mika/">64,365&nbsp;DPS</a></small></td><td>香りのシンフォニスト 精錬1 <small>または 氷の吐息 精錬1、96.9%</small></td><td>4 海染硨磲 <small>熟知 / 熟知 / 治療効果</small></td><td class="n">100%〜142%</td></tr>
+<tr><td><a href="../../odette-optimizer/">オデット</a> <small><a href="../../teams/tsaritsa-yae-miko-danica-odette/">292,868&nbsp;DPS</a></small></td><td>白銀の湖を舞う翼 精錬1 <small>または 導炎の源 精錬5、96.3%</small></td><td>4 炉炎溶錬の心 <small>攻撃% / 熟知 / 会心率</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../qiqi-optimizer/">七七</a> <small><a href="../../teams/vesna-qiqi-cryo-traveler-faruzan/">147,903&nbsp;DPS</a></small></td><td>聖顕の鍵 精錬1 <small>または 西風剣 精錬5、97.9%</small></td><td>4 千岩牢固 <small>HP% / HP% / HP%</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../rosaria-optimizer/">ロサリア</a> <small><a href="../../teams/mavuika-bennett-citlali-rosaria/">136,759&nbsp;DPS</a></small></td><td>西風長槍 精錬5</td><td>4 旧貴族のしつけ <small>攻撃% / 氷 / 会心率</small></td><td class="n">121%〜179%</td></tr>
+<tr><td><a href="../../sandrone-optimizer/">サンドローネ</a> <small><a href="../../teams/sandrone-yae-miko-odette-tsaritsa/">257,726&nbsp;DPS</a></small></td><td>超越の鍵 精錬1 <small>または 狼の末路 精錬1、91.6%</small></td><td>4 創始の遺物 <small>攻撃% / 攻撃% / 会ダメ</small></td><td class="n">111%〜137%</td></tr>
+<tr><td><a href="../../shenhe-optimizer/">申鶴</a> <small><a href="../../teams/skirk-furina-shenhe-escoffier/">141,389&nbsp;DPS</a></small></td><td>息災 精錬1 <small>または 氷の吐息 精錬1、99.6%</small></td><td>4 旧貴族のしつけ <small>元チャ / 攻撃% / 攻撃%</small></td><td class="n">155%〜164%</td></tr>
+<tr><td><a href="../../skirk-optimizer/">スカーク</a> <small><a href="../../teams/skirk-escoffier-furina-vodyanitsa/">169,359&nbsp;DPS</a></small></td><td>蒼耀 精錬1 <small>または 星鋒の剣 精錬1、83.8%</small></td><td>4 深廊の終曲 <small>攻撃% / 氷 / 会心率</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../tsaritsa-optimizer/">アナスターシャ</a> <small><a href="../../teams/tsaritsa-yae-miko-danica-odette/">292,868&nbsp;DPS</a></small></td><td>銀昼 精錬1 <small>または 天空の翼 精錬1、89.4%</small></td><td>4 影に沈む幻 <small>攻撃% / 攻撃% / 会心率</small></td><td class="n">118%〜160%</td></tr>
+<tr><td><a href="../../wriothesley-optimizer/">リオセスリ</a> <small><a href="../../teams/wriothesley-furina-shenhe-escoffier/">105,234&nbsp;DPS</a></small></td><td>ヴィヴィッド・ハート 精錬1 <small>または 天空の巻 精錬1、97.8%</small></td><td>4 氷風を彷徨う勇士 <small>攻撃% / 氷 / 会ダメ</small></td><td class="n">100%〜121%</td></tr>
+</tbody></table>
+<ul class="chips"><li><a href="../../qingping-optimizer/">青枰</a></li></ul>
+<h2>岩元素</h2>
+<table><thead><tr><th>キャラ</th><th>おすすめ武器</th><th>聖遺物</th><th class="n">元素チャージ効率</th></tr></thead><tbody>
+<tr><td><a href="../../albedo-optimizer/">アルベド</a> <small><a href="../../teams/arataki-itto-gorou-albedo-zhongli/">60,014&nbsp;DPS</a></small></td><td>有楽御簾切 精錬1 <small>または シナバースピンドル 精錬5、99.3%</small></td><td>4 黄金の劇団 <small>防御% / 岩 / 会心率</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../arataki-itto-optimizer/">荒瀧一斗</a> <small><a href="../../teams/arataki-itto-xilonen-furina-mavuika/">82,732&nbsp;DPS</a></small></td><td>赤角石塵滅砕 精錬1 <small>または 螭龍の剣 精錬1、90.4%</small></td><td>4 ファントムハンター <small>防御% / 岩 / 会ダメ</small></td><td class="n">106%〜119%</td></tr>
+<tr><td><a href="../../chiori-optimizer/">千織</a> <small><a href="../../teams/navia-furina-chiori-xilonen/">68,061&nbsp;DPS</a></small></td><td>有楽御簾切 精錬1 <small>または 狼牙 精錬1、91.4%</small></td><td>4 華館夢醒形骸記 <small>防御% / 岩 / 会心率</small></td><td class="n">100%〜105%</td></tr>
+<tr><td><a href="../../geo-traveler-optimizer/">旅人 (岩元素)</a> <small><a href="../../teams/arataki-itto-gorou-zhongli-geo-traveler/">64,510&nbsp;DPS</a></small></td><td>蝶の羽化 精錬1 <small>または 星鋒の剣 精錬1、97.9%</small></td><td>4 黄金の劇団 <small>攻撃% / 岩 / 会心率</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../gorou-optimizer/">ゴロー</a> <small><a href="../../teams/zibai-gorou-linnea-columbina/">184,838&nbsp;DPS</a></small></td><td>霜契の金枝 精錬1 <small>または 霜雪の契 精錬5、97.4%</small></td><td>4 教官 <small>防御% / 防御% / 防御%</small></td><td class="n">114%〜231%</td></tr>
+<tr><td><a href="../../illuga-optimizer/">イルーガ</a> <small><a href="../../teams/zibai-illuga-linnea-columbina/">192,634&nbsp;DPS</a></small></td><td>匣中滅龍 精錬5</td><td>4 教官 <small>熟知 / 熟知 / 熟知</small></td><td class="n">137%〜169%</td></tr>
+<tr><td><a href="../../kachina-optimizer/">カチーナ</a> <small><a href="../../teams/mavuika-citlali-bennett-kachina/">120,225&nbsp;DPS</a></small></td><td>赤砂の杖 精錬1 <small>または 虹の行方 精錬5、100%</small></td><td>4 灰燼の都に立つ英雄の絵巻 <small>防御% / 岩 / 防御%</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../linnea-optimizer/">リンネア</a> <small><a href="../../teams/zibai-illuga-linnea-columbina/">192,634&nbsp;DPS</a></small></td><td>霜契の金枝 精錬1 <small>または 千鈞懸黎 精錬1、89.6%</small></td><td>4 暁の星と月の歌 <small>防御% / 防御% / 会心率</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../navia-optimizer/">ナヴィア</a> <small><a href="../../teams/navia-xilonen-bennett-furina/">92,817&nbsp;DPS</a></small></td><td>裁断 精錬1 <small>または 螭龍の剣 精錬1、93%</small></td><td>4 ファントムハンター <small>攻撃% / 岩 / 会ダメ</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../ningguang-optimizer/">凝光</a> <small><a href="../../teams/ningguang-bennett-furina-xilonen/">71,448&nbsp;DPS</a></small></td><td>凛流の監視者 精錬1 <small>または 四風原典 精錬1、91.8%</small></td><td>4 ファントムハンター <small>攻撃% / 岩 / 会ダメ</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../noelle-optimizer/">ノエル</a> <small><a href="../../teams/noelle-furina-gorou-xilonen/">58,416&nbsp;DPS</a></small></td><td>赤角石塵滅砕 精錬1 <small>または 螭龍の剣 精錬1、93%</small></td><td>4 ファントムハンター <small>防御% / 岩 / 会心率</small></td><td class="n">102%</td></tr>
+<tr><td><a href="../../xilonen-optimizer/">シロネン</a> <small><a href="../../teams/mavuika-citlali-iansan-xilonen/">153,647&nbsp;DPS</a></small></td><td>西風剣 精錬5</td><td>4 悠久の磐岩 <small>防御% / 岩 / 会心率</small></td><td class="n">100%〜114%</td></tr>
+<tr><td><a href="../../yun-jin-optimizer/">雲菫</a> <small><a href="../../teams/arlecchino-yelan-bennett-yun-jin/">93,333&nbsp;DPS</a></small></td><td>西風長槍 精錬5</td><td>4 灰燼の都に立つ英雄の絵巻 <small>元チャ / 防御% / 防御%</small></td><td class="n">162%〜264%</td></tr>
+<tr><td><a href="../../zhongli-optimizer/">鍾離</a> <small><a href="../../teams/zibai-illuga-zhongli-columbina/">164,510&nbsp;DPS</a></small></td><td>氷の吐息 精錬1</td><td>4 月を紡ぐ夜の歌 <small>防御% / 防御% / 防御%</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../zibai-optimizer/">兹白</a> <small><a href="../../teams/zibai-illuga-linnea-columbina/">192,634&nbsp;DPS</a></small></td><td>三日月の含光 精錬1 <small>または 黎明の神剣 精錬5、89.5%</small></td><td>4 天穹の顕現せし夜 <small>防御% / 防御% / 会心率</small></td><td class="n">107%〜113%</td></tr>
+</tbody></table>
+
+<p class="note">DPSは最適なチームのものです。2つ目の武器は限定祈願以外で最適なもので、そのDPSの何%を出せるかを書いています。メインステは時計、杯、冠の順。元素チャージ効率は、全チームを通して普段必要な量です。</p>
+<h2>ほかの数字</h2>
+<ul>
+<li><a href="../../ja/genshin-dps-ranking/">キャラ別DPSランキング</a>: 無凸・2凸・完凸、モチーフ武器あり</li>
+<li><a href="../../ja/teams/">192チームのDPS</a>: ローテとビルドつき</li>
+<li><a href="../../ja/genshin-energy-recharge/">元素チャージ効率計算機</a>: 各キャラに普段必要な量つき</li>
+<li><a href="../../ja/genshin-weapons/">武器ごとのおすすめキャラ</a></li>
+<li><a href="../../ja/genshin-artifact-sets/">聖遺物セットごとのおすすめキャラ</a></li>
+</ul>
+</main>
+<footer>
+<p><a href="../../ja/optimizers/">全キャラのビルド</a> · <a href="../../ja/teams/">チームDPS</a> · <a href="../../ja/genshin-dps-ranking/">DPSランキング</a> · <a href="../../ja/genshin-weapons/">武器</a> · <a href="../../ja/genshin-artifact-sets/">聖遺物セット</a> · <a href="../../ja/genshin-energy-recharge/">元素チャージ効率</a> · <a href="../../ja/genshin-dps-calculator/">DPS計算機</a> · <a href="../../mcp/">MCP</a> · <a href="../../faq/">よくある質問</a> · <a href="../../privacy/">プライバシー</a> · <a href="../../terms/">利用規約</a> · <a href="../../ja/">Stellar Optimizerを開く</a></p>
+<p><a href="../../optimizers/" lang="en" hreflang="en">English</a> · <a href="../../de/optimizers/" lang="de" hreflang="de">Deutsch</a> · <a href="../../es/optimizers/" lang="es" hreflang="es">Español</a> · <a href="../../fr/optimizers/" lang="fr" hreflang="fr">Français</a> · <a href="../../id/optimizers/" lang="id" hreflang="id">Bahasa Indonesia</a> · <a href="../../it/optimizers/" lang="it" hreflang="it">Italiano</a> · 日本語 · <a href="../../ko/optimizers/" lang="ko" hreflang="ko">한국어</a> · <a href="../../pt/optimizers/" lang="pt" hreflang="pt">Português</a> · <a href="../../ru/optimizers/" lang="ru" hreflang="ru">Русский</a> · <a href="../../th/optimizers/" lang="th" hreflang="th">ภาษาไทย</a> · <a href="../../tr/optimizers/" lang="tr" hreflang="tr">Türkçe</a> · <a href="../../vi/optimizers/" lang="vi" hreflang="vi">Tiếng Việt</a> · <a href="../../zh-hans/optimizers/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-hant/optimizers/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></p>
+<p>Stellar OptimizerはHoYoverseと提携しておらず、公認も受けていません。原神およびそのキャラクターは各権利者の商標です。</p>
+</footer>
+<script>(() => {
+  try {
+    const q = new URLSearchParams(location.search)
+    if (q.get('notrack') === 'off') localStorage.removeItem('stellar-notrack')
+    else if (q.has('notrack')) localStorage.setItem('stellar-notrack', '1')
+    if (localStorage.getItem('stellar-notrack')) return
+  } catch {}
+  if (location.hostname.replace(/^www[.]/, '') !== "gi-beta73.github.io") return
+  const s = document.createElement('script')
+  s.type = 'module'
+  s.src = 'https://static.cloudflareinsights.com/beacon.min.js'
+  s.dataset.cfBeacon = JSON.stringify({ token: "ec971696b247424ca782ce28157bc5af" })
+  document.head.appendChild(s)
+})()</script>
+</body>
+</html>

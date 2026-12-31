@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Sayu Optimizer: Build Calculator for Your Own Artifacts | Stellar Optimizer</title>
-<meta name="description" content="Optimize Sayu's Genshin Impact build from your own artifacts: it tries the combinations you own and calculates the damage. Free, in your browser." />
+<title>Sayu Build: Best Teams, Weapons &amp; Artifacts by DPS | Stellar Optimizer</title>
+<meta name="description" content="Sayu's best team does 74,865 DPS. Best teams, weapons and artifacts, Energy Recharge needs, and what constellations add, calculated hit by hit." />
 <meta name="robots" content="noindex, follow" />
 <link rel="canonical" href="https://gi-beta73.github.io/sayu-optimizer/" />
 <meta name="theme-color" content="#08080a" />
 <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Stellar Optimizer" />
-<meta property="og:title" content="Sayu Optimizer: Build Calculator for Your Own Artifacts | Stellar Optimizer" />
-<meta property="og:description" content="Optimize Sayu's Genshin Impact build from your own artifacts: it tries the combinations you own and calculates the damage. Free, in your browser." />
+<meta property="og:title" content="Sayu Build: Best Teams, Weapons &amp; Artifacts by DPS | Stellar Optimizer" />
+<meta property="og:description" content="Sayu's best team does 74,865 DPS. Best teams, weapons and artifacts, Energy Recharge needs, and what constellations add, calculated hit by hit." />
 <meta property="og:url" content="https://gi-beta73.github.io/sayu-optimizer/" />
 <meta property="og:image" content="https://gi-beta73.github.io/og-image.png?v=2" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Sayu Optimizer: Build Calculator for Your Own Artifacts | Stellar Optimizer" />
-<meta name="twitter:description" content="Optimize Sayu's Genshin Impact build from your own artifacts: it tries the combinations you own and calculates the damage. Free, in your browser." />
+<meta name="twitter:title" content="Sayu Build: Best Teams, Weapons &amp; Artifacts by DPS | Stellar Optimizer" />
+<meta name="twitter:description" content="Sayu's best team does 74,865 DPS. Best teams, weapons and artifacts, Energy Recharge needs, and what constellations add, calculated hit by hit." />
 <meta name="twitter:image" content="https://gi-beta73.github.io/og-image.png?v=2" />
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gi-beta73.github.io/sayu-optimizer/","url":"https://gi-beta73.github.io/sayu-optimizer/","name":"Sayu Optimizer: Build Calculator for Your Own Artifacts | Stellar Optimizer","description":"Optimize Sayu's Genshin Impact build from your own artifacts: it tries the combinations you own and calculates the damage. Free, in your browser.","isPartOf":{"@id":"https://gi-beta73.github.io/#website"},"breadcrumb":{"@id":"https://gi-beta73.github.io/sayu-optimizer/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://gi-beta73.github.io/sayu-optimizer/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Stellar Optimizer","item":"https://gi-beta73.github.io/"},{"@type":"ListItem","position":2,"name":"Character optimizers","item":"https://gi-beta73.github.io/optimizers/"},{"@type":"ListItem","position":3,"name":"Sayu Optimizer","item":"https://gi-beta73.github.io/sayu-optimizer/"}]},{"@type":"WebSite","@id":"https://gi-beta73.github.io/#website","url":"https://gi-beta73.github.io/","name":"Stellar Optimizer"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gi-beta73.github.io/sayu-optimizer/","url":"https://gi-beta73.github.io/sayu-optimizer/","name":"Sayu Build: Best Teams, Weapons & Artifacts by DPS | Stellar Optimizer","description":"Sayu's best team does 74,865 DPS. Best teams, weapons and artifacts, Energy Recharge needs, and what constellations add, calculated hit by hit.","dateModified":"2026-12-31","isPartOf":{"@id":"https://gi-beta73.github.io/#website"},"breadcrumb":{"@id":"https://gi-beta73.github.io/sayu-optimizer/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://gi-beta73.github.io/sayu-optimizer/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Stellar Optimizer","item":"https://gi-beta73.github.io/"},{"@type":"ListItem","position":2,"name":"Character optimizers","item":"https://gi-beta73.github.io/optimizers/"},{"@type":"ListItem","position":3,"name":"Sayu Optimizer","item":"https://gi-beta73.github.io/sayu-optimizer/"}]},{"@type":"WebSite","@id":"https://gi-beta73.github.io/#website","url":"https://gi-beta73.github.io/","name":"Stellar Optimizer"}]}</script>
 <style>*{box-sizing:border-box}
 body{margin:0;background:#08080a;color:#ece5d8;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:#ece5d8;text-decoration-color:rgba(236,229,216,.35);text-underline-offset:3px}
@@ -41,7 +41,7 @@ ul{padding-left:20px}
 .chips a{display:inline-block;padding:4px 12px;border:1px solid #2c2c36;border-radius:999px;text-decoration:none;color:#ece5d8}
 .summary{margin:20px 0 4px;padding:6px 20px 10px;border:1px solid #2c2c36;border-radius:12px;background:#101014}
 .summary h2{margin:12px 0 4px}
-.summary dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:10px 0}
+.summary dl{display:grid;grid-template-columns:fit-content(45%) 1fr;gap:6px 18px;margin:10px 0}
 .summary dt{color:#8f8a80}
 .summary dd{margin:0}
 table{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:.95rem}
@@ -49,21 +49,83 @@ th,td{text-align:left;padding:7px 10px;border-bottom:1px solid #1d1d24;vertical-
 th{color:#8f8a80;font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
 th.n,td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 td.r{width:2.2em;color:#8f8a80}
-td small{display:block;color:#8f8a80}
-.bar{display:inline-block;height:6px;margin-right:8px;border-radius:3px;background:#ece5d8;vertical-align:middle;opacity:.6}
+td small{display:block;margin-top:4px;color:#8f8a80}
+th[scope=row]{color:inherit;font-size:inherit;text-transform:none;letter-spacing:0}
+.bar{display:inline-block;height:6px;border-radius:3px;background:#ece5d8;vertical-align:middle;opacity:.6}
+.of{display:inline-block;min-width:3.9em}
+.gear td:first-child{width:32%}
+.gear td:nth-child(2):not(:last-child){width:27%}
 dl.faq dt{margin-top:22px;font-weight:700}
 dl.faq dd{margin:6px 0 0;color:#cfc8bb}
 footer{margin-top:48px;padding:24px 20px 40px;border-top:1px solid #22222a;color:#8f8a80;font-size:.85rem}
-@media(max-width:600px){table{font-size:.9rem}th,td{padding:7px 5px}th{letter-spacing:0}.bar{display:none}}</style>
+@media(max-width:600px){main{padding:0 16px}table{font-size:.88rem}table:has(th:nth-child(4)){font-size:clamp(.76rem,3.4vw,.88rem)}table:has(th:nth-child(5)){font-size:clamp(.74rem,3.25vw,.88rem)}th,td{padding:7px 3px}th{font-size:.72rem;letter-spacing:0}th.n,td.n{white-space:normal}td.r{width:1.4em}.bar{display:none}.of{min-width:0}html:not([lang=en]) :is(th,td){-webkit-hyphens:auto;hyphens:auto}}
+@media(max-width:380px){th{font-size:.68rem}th,td{padding:7px 2px}}
+@media(max-width:340px){th,td{-webkit-hyphens:auto;hyphens:auto}td{overflow-wrap:anywhere}}</style>
 </head>
 <body>
 <header><a href="../"><img src="../favicon.svg" alt="Logo" />Stellar Optimizer</a></header>
 <main>
-<h1>Sayu Optimizer</h1>
-<p class="lead">Build, artifact and weapon optimizer for Sayu, the 4★ Anemo character who fights with a claymore in Genshin Impact.</p>
-<a class="cta" href="../#/characters/Sayu">Optimize Sayu</a>
+<h1>Sayu: best teams, weapons and artifacts by DPS</h1>
+<p class="lead">Sayu's best team here is Yae Miko, Fischl, Nahida and Sayu, with <strong>74,865 DPS</strong> in version 7.3. Build, artifact and weapon optimizer for Sayu, the 4★ Anemo character who fights with a claymore in Genshin Impact.</p>
+<section class="summary">
+<h2>Sayu at a glance</h2>
+<dl>
+<dt>Best team</dt><dd><a href="../teams/yae-miko-fischl-nahida-sayu/">Yae Miko, Fischl, Nahida, Sayu</a>: 74,865 DPS</dd>
+<dt>Weapon</dt><dd>Makhaira Aquamarine R5<br />Not from a limited banner: Forest Regalia R5 (97.7% of its team DPS)</dd>
+<dt>Artifacts</dt><dd>4 Viridescent Venerer<br />EM / EM / EM</dd>
+<dt>Energy Recharge</dt><dd>100%: no more than everyone has</dd>
+<dt>Constellations</dt><dd>C1 ±0%, C2 ±0%, C6 ±0% team DPS</dd>
+</dl>
+<p class="note">Of the team with Sayu calculated here, hit by hit, with KQM-standard artifacts. Weapon, artifacts and constellations are for the best team.</p>
+</section><a class="cta" href="../#/characters/Sayu">Optimize Sayu with your artifacts</a>
+<h2>Best teams with Sayu</h2>
+<table><thead><tr><th>Team</th><th>Sayu's build</th><th class="n">Team DPS</th></tr></thead><tbody>
+<tr><td><a href="../teams/yae-miko-fischl-nahida-sayu/">Yae Miko Aggravate <small>Yae Miko, Fischl, Nahida, Sayu</small></a> <small>Sayu: 2.7% of the damage</small></td><td>Forest Regalia R5, 4 Viridescent Venerer <small>ATK% / Anemo DMG Bonus / CRIT Rate</small> <small>141.6% Energy Recharge</small></td><td class="n">74,865</td></tr>
+</tbody></table>
+
+
+<p class="note">Without weapons from limited banners. Each team's page has its rotation and the best weapons for every member.</p>
+<h2>Best weapons for Sayu</h2>
+<table><thead><tr><th></th><th>Weapon</th><th>From</th><th class="n">Team DPS</th></tr></thead><tbody>
+<tr><td class="r">1</td><td>Makhaira Aquamarine R5</td><td>4★, limited banner</td><td class="n"><span class="bar" style="width:64px"></span><span class="of">100%</span></td></tr>
+<tr><td class="r">2</td><td>Forest Regalia R5</td><td>4★, craftable</td><td class="n"><span class="bar" style="width:60px"></span><span class="of">97.7%</span></td></tr>
+<tr><td class="r">3</td><td>Portable Power Saw R5</td><td>4★, limited banner</td><td class="n"><span class="bar" style="width:58px"></span><span class="of">96.5%</span></td></tr>
+<tr><td class="r">4</td><td>Rainslasher R5</td><td>4★, standard wishes</td><td class="n"><span class="bar" style="width:58px"></span><span class="of">96.4%</span></td></tr>
+<tr><td class="r">5</td><td>Flame-Forged Insight R5</td><td>4★, past event</td><td class="n"><span class="bar" style="width:58px"></span><span class="of">96.1%</span></td></tr>
+<tr><td class="r">6</td><td>Forged by the Golden Melody R1</td><td>4★, Battle Pass</td><td class="n"><span class="bar" style="width:57px"></span><span class="of">95.9%</span></td></tr>
+<tr><td class="r">7</td><td>Mailed Flower R5</td><td>4★, past event</td><td class="n"><span class="bar" style="width:57px"></span><span class="of">95.9%</span></td></tr>
+<tr><td class="r">8</td><td>Gest of the Mighty Wolf R1</td><td>5★, limited banner</td><td class="n"><span class="bar" style="width:57px"></span><span class="of">95.9%</span></td></tr>
+</tbody></table>
+<h2>Best artifact sets for Sayu</h2>
+<p class="note">With Makhaira Aquamarine.</p>
+<table><thead><tr><th></th><th>Set</th><th class="n">Team DPS</th></tr></thead><tbody>
+<tr><td class="r">1</td><td>4 Viridescent Venerer <small>EM / EM / EM</small></td><td class="n"><span class="bar" style="width:64px"></span><span class="of">100%</span></td></tr>
+<tr><td class="r">2</td><td>4 Instructor <small>EM / EM / EM</small></td><td class="n"><span class="bar" style="width:42px"></span><span class="of">86.4%</span></td></tr>
+<tr><td class="r">3</td><td>4 Deepwood Memories <small>EM / EM / EM</small></td><td class="n"><span class="bar" style="width:37px"></span><span class="of">83.2%</span></td></tr>
+<tr><td class="r">4</td><td>2 Wanderer's Troupe + 2 Gilded Dreams <small>EM / EM / EM</small></td><td class="n"><span class="bar" style="width:36px"></span><span class="of">82.6%</span></td></tr>
+<tr><td class="r">5</td><td>4 Gilded Dreams <small>EM / EM / EM</small></td><td class="n"><span class="bar" style="width:36px"></span><span class="of">82.6%</span></td></tr>
+</tbody></table>
+<p class="note">Shares of the team's DPS, in the team of Yae Miko, Fischl, Nahida and Sayu. Less than about 2% apart is a tie.</p>
+<h2>Sayu: C1 or Makhaira Aquamarine?</h2>
+<p>C1 adds nothing to the team's DPS, Makhaira Aquamarine R5, 2.6%: the weapon comes first. C2 adds nothing, C6 nothing.</p>
+<table><thead><tr><th></th><th class="n">Best free weapon</th><th class="n">Makhaira Aquamarine R5</th></tr></thead><tbody>
+<tr><th scope="row">C0</th><td class="n">74,703</td><td class="n">76,645 <small>+2.6%</small></td></tr>
+<tr><th scope="row">C1</th><td class="n">74,703 <small>±0%</small></td><td class="n">76,645 <small>+2.6%</small></td></tr>
+<tr><th scope="row">C2</th><td class="n">74,718 <small>±0%</small></td><td class="n">76,665 <small>+2.6%</small></td></tr>
+<tr><th scope="row">C3</th><td class="n">74,718 <small>±0%</small></td><td class="n">76,665 <small>+2.6%</small></td></tr>
+<tr><th scope="row">C4</th><td class="n">74,718 <small>±0%</small></td><td class="n">76,665 <small>+2.6%</small></td></tr>
+<tr><th scope="row">C5</th><td class="n">74,865 <small>±0%</small></td><td class="n">76,761 <small>+2.8%</small></td></tr>
+<tr><th scope="row">C6</th><td class="n">74,865 <small>±0%</small></td><td class="n">76,761 <small>+2.8%</small></td></tr>
+</tbody></table>
+<p class="note">The team's DPS with Yae Miko, Fischl and Nahida, everyone's builds made anew each time. Free: not from a limited banner. The rotation stays the same, so a constellation that allows a better one is worth more than this.</p>
+<h2>Sayu's rotation in this team</h2>
+<pre><code>Fischl N2 -&gt; Nahida E N1 Q -&gt; Yae Miko N2 J -&gt; Fischl N2 Q -&gt; Sayu E -&gt; Yae Miko E 2[D N1] Q N2 E 2[N2 CA D] N3 -&gt; Fischl N1 E -&gt; Sayu hE -&gt; Yae Miko E N1 -&gt; Fischl</code></pre>
+<p>The first time:</p>
+<pre><code>Yae Miko E</code></pre>
+<p class="note">E: Elemental Skill. hE: Skill held. Q: Elemental Burst. N3: three Normal Attacks. CA or C: Charged Attack. D: dash. J: jump. 3[…]: three times.</p>
 <h2>What you can do for Sayu</h2>
 <ul>
+<li>Calculate another team with Sayu in the <a href="../genshin-dps-calculator/?team=Sayu">team DPS calculator</a>.</li>
 <li>Find the best artifact set and main stats for Sayu from the artifacts you own.</li>
 <li>Try other weapons and compare how each build changes Sayu's damage, healing or shields.</li>
 <li>Build teams with buffs, resonances and reactions, and read every talent's damage number.</li>
@@ -81,7 +143,7 @@ footer{margin-top:48px;padding:24px 20px 40px;border-top:1px solid #22222a;color
 <ul class="chips"><li><a href="../anemo-traveler-optimizer/">Anemo Traveler</a></li><li><a href="../chasca-optimizer/">Chasca</a></li><li><a href="../faruzan-optimizer/">Faruzan</a></li><li><a href="../ifa-optimizer/">Ifa</a></li><li><a href="../jahoda-optimizer/">Jahoda</a></li><li><a href="../jean-optimizer/">Jean</a></li><li><a href="../kaedehara-kazuha-optimizer/">Kaedehara Kazuha</a></li><li><a href="../lan-yan-optimizer/">Lan Yan</a></li><li><a href="../lynette-optimizer/">Lynette</a></li><li><a href="../prune-optimizer/">Prune</a></li><li><a href="../shikanoin-heizou-optimizer/">Shikanoin Heizou</a></li><li><a href="../sucrose-optimizer/">Sucrose</a></li><li><a href="../varka-optimizer/">Varka</a></li><li><a href="../venti-optimizer/">Venti</a></li><li><a href="../vesna-optimizer/">Vesna</a></li><li><a href="../wanderer-optimizer/">Wanderer</a></li><li><a href="../xianyun-optimizer/">Xianyun</a></li><li><a href="../xiao-optimizer/">Xiao</a></li><li><a href="../yumemizuki-mizuki-optimizer/">Yumemizuki Mizuki</a></li></ul>
 </main>
 <footer>
-<p><a href="../optimizers/">All character optimizers</a> · <a href="../teams/">Team DPS</a> · <a href="../mcp/">MCP</a> · <a href="../faq/">FAQ</a> · <a href="../privacy/">Privacy</a> · <a href="../">Open Stellar Optimizer</a></p>
+<p><a href="../optimizers/">Builds for every character</a> · <a href="../teams/">Team DPS</a> · <a href="../genshin-dps-ranking/">DPS ranking</a> · <a href="../genshin-weapons/">Weapons</a> · <a href="../genshin-artifact-sets/">Artifact sets</a> · <a href="../genshin-energy-recharge/">Energy Recharge</a> · <a href="../genshin-dps-calculator/">DPS calculator</a> · <a href="../mcp/">MCP</a> · <a href="../faq/">FAQ</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../">Open Stellar Optimizer</a></p>
 <p>Stellar Optimizer is not affiliated with or endorsed by HoYoverse. Genshin Impact and its characters are trademarks of their owners.</p>
 </footer>
 <script>(() => {

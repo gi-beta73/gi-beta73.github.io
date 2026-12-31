@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Iansan Optimizer: Build Calculator for Your Own Artifacts | Stellar Optimizer</title>
-<meta name="description" content="Optimize Iansan's Genshin Impact build from your own artifacts: it tries the combinations you own and calculates the damage. Free, in your browser." />
+<title>Iansan Build: Best Teams, Weapons &amp; Artifacts by DPS | Stellar Optimizer</title>
+<meta name="description" content="Iansan's best team does 153,647 DPS. Best teams, weapons and artifacts, Energy Recharge needs, and what constellations add, calculated hit by hit." />
 <meta name="robots" content="noindex, follow" />
 <link rel="canonical" href="https://gi-beta73.github.io/iansan-optimizer/" />
 <meta name="theme-color" content="#08080a" />
 <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Stellar Optimizer" />
-<meta property="og:title" content="Iansan Optimizer: Build Calculator for Your Own Artifacts | Stellar Optimizer" />
-<meta property="og:description" content="Optimize Iansan's Genshin Impact build from your own artifacts: it tries the combinations you own and calculates the damage. Free, in your browser." />
+<meta property="og:title" content="Iansan Build: Best Teams, Weapons &amp; Artifacts by DPS | Stellar Optimizer" />
+<meta property="og:description" content="Iansan's best team does 153,647 DPS. Best teams, weapons and artifacts, Energy Recharge needs, and what constellations add, calculated hit by hit." />
 <meta property="og:url" content="https://gi-beta73.github.io/iansan-optimizer/" />
 <meta property="og:image" content="https://gi-beta73.github.io/og-image.png?v=2" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Iansan Optimizer: Build Calculator for Your Own Artifacts | Stellar Optimizer" />
-<meta name="twitter:description" content="Optimize Iansan's Genshin Impact build from your own artifacts: it tries the combinations you own and calculates the damage. Free, in your browser." />
+<meta name="twitter:title" content="Iansan Build: Best Teams, Weapons &amp; Artifacts by DPS | Stellar Optimizer" />
+<meta name="twitter:description" content="Iansan's best team does 153,647 DPS. Best teams, weapons and artifacts, Energy Recharge needs, and what constellations add, calculated hit by hit." />
 <meta name="twitter:image" content="https://gi-beta73.github.io/og-image.png?v=2" />
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gi-beta73.github.io/iansan-optimizer/","url":"https://gi-beta73.github.io/iansan-optimizer/","name":"Iansan Optimizer: Build Calculator for Your Own Artifacts | Stellar Optimizer","description":"Optimize Iansan's Genshin Impact build from your own artifacts: it tries the combinations you own and calculates the damage. Free, in your browser.","isPartOf":{"@id":"https://gi-beta73.github.io/#website"},"breadcrumb":{"@id":"https://gi-beta73.github.io/iansan-optimizer/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://gi-beta73.github.io/iansan-optimizer/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Stellar Optimizer","item":"https://gi-beta73.github.io/"},{"@type":"ListItem","position":2,"name":"Character optimizers","item":"https://gi-beta73.github.io/optimizers/"},{"@type":"ListItem","position":3,"name":"Iansan Optimizer","item":"https://gi-beta73.github.io/iansan-optimizer/"}]},{"@type":"WebSite","@id":"https://gi-beta73.github.io/#website","url":"https://gi-beta73.github.io/","name":"Stellar Optimizer"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gi-beta73.github.io/iansan-optimizer/","url":"https://gi-beta73.github.io/iansan-optimizer/","name":"Iansan Build: Best Teams, Weapons & Artifacts by DPS | Stellar Optimizer","description":"Iansan's best team does 153,647 DPS. Best teams, weapons and artifacts, Energy Recharge needs, and what constellations add, calculated hit by hit.","dateModified":"2026-12-31","isPartOf":{"@id":"https://gi-beta73.github.io/#website"},"breadcrumb":{"@id":"https://gi-beta73.github.io/iansan-optimizer/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://gi-beta73.github.io/iansan-optimizer/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Stellar Optimizer","item":"https://gi-beta73.github.io/"},{"@type":"ListItem","position":2,"name":"Character optimizers","item":"https://gi-beta73.github.io/optimizers/"},{"@type":"ListItem","position":3,"name":"Iansan Optimizer","item":"https://gi-beta73.github.io/iansan-optimizer/"}]},{"@type":"WebSite","@id":"https://gi-beta73.github.io/#website","url":"https://gi-beta73.github.io/","name":"Stellar Optimizer"}]}</script>
 <style>*{box-sizing:border-box}
 body{margin:0;background:#08080a;color:#ece5d8;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:#ece5d8;text-decoration-color:rgba(236,229,216,.35);text-underline-offset:3px}
@@ -41,7 +41,7 @@ ul{padding-left:20px}
 .chips a{display:inline-block;padding:4px 12px;border:1px solid #2c2c36;border-radius:999px;text-decoration:none;color:#ece5d8}
 .summary{margin:20px 0 4px;padding:6px 20px 10px;border:1px solid #2c2c36;border-radius:12px;background:#101014}
 .summary h2{margin:12px 0 4px}
-.summary dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:10px 0}
+.summary dl{display:grid;grid-template-columns:fit-content(45%) 1fr;gap:6px 18px;margin:10px 0}
 .summary dt{color:#8f8a80}
 .summary dd{margin:0}
 table{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:.95rem}
@@ -49,21 +49,86 @@ th,td{text-align:left;padding:7px 10px;border-bottom:1px solid #1d1d24;vertical-
 th{color:#8f8a80;font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
 th.n,td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 td.r{width:2.2em;color:#8f8a80}
-td small{display:block;color:#8f8a80}
-.bar{display:inline-block;height:6px;margin-right:8px;border-radius:3px;background:#ece5d8;vertical-align:middle;opacity:.6}
+td small{display:block;margin-top:4px;color:#8f8a80}
+th[scope=row]{color:inherit;font-size:inherit;text-transform:none;letter-spacing:0}
+.bar{display:inline-block;height:6px;border-radius:3px;background:#ece5d8;vertical-align:middle;opacity:.6}
+.of{display:inline-block;min-width:3.9em}
+.gear td:first-child{width:32%}
+.gear td:nth-child(2):not(:last-child){width:27%}
 dl.faq dt{margin-top:22px;font-weight:700}
 dl.faq dd{margin:6px 0 0;color:#cfc8bb}
 footer{margin-top:48px;padding:24px 20px 40px;border-top:1px solid #22222a;color:#8f8a80;font-size:.85rem}
-@media(max-width:600px){table{font-size:.9rem}th,td{padding:7px 5px}th{letter-spacing:0}.bar{display:none}}</style>
+@media(max-width:600px){main{padding:0 16px}table{font-size:.88rem}table:has(th:nth-child(4)){font-size:clamp(.76rem,3.4vw,.88rem)}table:has(th:nth-child(5)){font-size:clamp(.74rem,3.25vw,.88rem)}th,td{padding:7px 3px}th{font-size:.72rem;letter-spacing:0}th.n,td.n{white-space:normal}td.r{width:1.4em}.bar{display:none}.of{min-width:0}html:not([lang=en]) :is(th,td){-webkit-hyphens:auto;hyphens:auto}}
+@media(max-width:380px){th{font-size:.68rem}th,td{padding:7px 2px}}
+@media(max-width:340px){th,td{-webkit-hyphens:auto;hyphens:auto}td{overflow-wrap:anywhere}}</style>
 </head>
 <body>
 <header><a href="../"><img src="../favicon.svg" alt="Logo" />Stellar Optimizer</a></header>
 <main>
-<h1>Iansan Optimizer</h1>
-<p class="lead">Build, artifact and weapon optimizer for Iansan, the 4★ Electro character who fights with a polearm in Genshin Impact.</p>
-<a class="cta" href="../#/characters/Iansan">Optimize Iansan</a>
+<h1>Iansan: best teams, weapons and artifacts by DPS</h1>
+<p class="lead">Iansan's best team here is Mavuika, Citlali, Iansan and Xilonen, with <strong>153,647 DPS</strong> in version 7.3. Build, artifact and weapon optimizer for Iansan, the 4★ Electro character who fights with a polearm in Genshin Impact.</p>
+<section class="summary">
+<h2>Iansan at a glance</h2>
+<dl>
+<dt>Best team</dt><dd><a href="../teams/mavuika-citlali-iansan-xilonen/">Mavuika, Citlali, Iansan, Xilonen</a>: 153,647 DPS</dd>
+<dt>Weapon</dt><dd>Symphonist of Scents R1<br />Not from a limited banner: Skyward Spine R1 (92.1% of its team DPS)</dd>
+<dt>Artifacts</dt><dd>4 Scroll of the Hero of Cinder City<br />ATK% / Electro / CRIT Rate</dd>
+<dt>Energy Recharge</dt><dd>101% to 140%, depending on the team</dd>
+<dt>Constellations</dt><dd>C1 +0.7%, C2 +11.5%, C6 +30.4% team DPS</dd>
+</dl>
+<p class="note">Of the 3 teams with Iansan calculated here, hit by hit, with KQM-standard artifacts. Weapon, artifacts and constellations are for the best team.</p>
+</section><a class="cta" href="../#/characters/Iansan">Optimize Iansan with your artifacts</a>
+<h2>Best teams with Iansan</h2>
+<table><thead><tr><th>Team</th><th>Iansan's build</th><th class="n">Team DPS</th></tr></thead><tbody>
+<tr><td><a href="../teams/mavuika-citlali-iansan-xilonen/">Mavuika Melt <small>Mavuika, Citlali, Iansan, Xilonen</small></a> <small>Iansan: 2.8% of the damage</small></td><td>Kitain Cross Spear R5, 4 Scroll of the Hero of Cinder City <small>ATK% / ATK% / ATK%</small> <small>111% Energy Recharge, needs 100.8%</small></td><td class="n">153,647</td></tr>
+<tr><td><a href="../teams/varesa-chevreuse-iansan-bennett/">Varesa Overloaded <small>Varesa, Chevreuse, Iansan, Bennett</small></a> <small>Iansan: 5.3% of the damage</small></td><td>Favonius Lance R5, 4 Scroll of the Hero of Cinder City <small>ATK% / Electro DMG Bonus / ATK%</small> <small>141.6% Energy Recharge, needs 140%</small></td><td class="n">103,065</td></tr>
+<tr><td><a href="../teams/varesa-chevreuse-iansan-mavuika/">Varesa Overloaded <small>Varesa, Chevreuse, Iansan, Mavuika</small></a> <small>Iansan: 7.9% of the damage</small></td><td>Missive Windspear R5, 4 Scroll of the Hero of Cinder City <small>ATK% / Electro DMG Bonus / CRIT Rate</small> <small>122% Energy Recharge, needs 120.3%</small></td><td class="n">90,589</td></tr>
+</tbody></table>
+
+
+<p class="note">Without weapons from limited banners. Each team's page has its rotation and the best weapons for every member.</p>
+<h2>Best weapons for Iansan</h2>
+<table><thead><tr><th></th><th>Weapon</th><th>From</th><th class="n">Team DPS</th></tr></thead><tbody>
+<tr><td class="r">1</td><td>Symphonist of Scents R1</td><td>5★, limited banner</td><td class="n"><span class="bar" style="width:64px"></span><span class="of">100%</span></td></tr>
+<tr><td class="r">2</td><td>Calamity Queller R1</td><td>5★, limited banner</td><td class="n"><span class="bar" style="width:52px"></span><span class="of">92.6%</span></td></tr>
+<tr><td class="r">3</td><td>Disaster and Remorse R1</td><td>5★, limited banner</td><td class="n"><span class="bar" style="width:52px"></span><span class="of">92.3%</span></td></tr>
+<tr><td class="r">4</td><td>Fractured Halo R1</td><td>5★, limited banner</td><td class="n"><span class="bar" style="width:52px"></span><span class="of">92.2%</span></td></tr>
+<tr><td class="r">5</td><td>Prospector's Drill R5</td><td>4★, limited banner</td><td class="n"><span class="bar" style="width:52px"></span><span class="of">92.2%</span></td></tr>
+<tr><td class="r">6</td><td>Lumidouce Elegy R1</td><td>5★, limited banner</td><td class="n"><span class="bar" style="width:51px"></span><span class="of">92.1%</span></td></tr>
+<tr><td class="r">7</td><td>Skyward Spine R1</td><td>5★, standard wishes</td><td class="n"><span class="bar" style="width:51px"></span><span class="of">92.1%</span></td></tr>
+<tr><td class="r">8</td><td>Engulfing Lightning R1</td><td>5★, limited banner</td><td class="n"><span class="bar" style="width:51px"></span><span class="of">92%</span></td></tr>
+<tr><td class="r">9</td><td>Primordial Jade Winged-Spear R1</td><td>5★, standard wishes</td><td class="n"><span class="bar" style="width:51px"></span><span class="of">92%</span></td></tr>
+<tr><td class="r">16</td><td>Royal Spear R5</td><td>4★, Starglitter shop</td><td class="n"><span class="bar" style="width:51px"></span><span class="of">91.8%</span></td></tr>
+<tr><td class="r">18</td><td>Kitain Cross Spear R5</td><td>4★, craftable</td><td class="n"><span class="bar" style="width:51px"></span><span class="of">91.7%</span></td></tr>
+</tbody></table>
+<h2>Best artifact sets for Iansan</h2>
+<p class="note">With Symphonist of Scents.</p>
+<table><thead><tr><th></th><th>Set</th><th class="n">Team DPS</th></tr></thead><tbody>
+<tr><td class="r">1</td><td>4 Scroll of the Hero of Cinder City <small>ATK% / Electro / CRIT Rate</small></td><td class="n"><span class="bar" style="width:64px"></span><span class="of">100%</span></td></tr>
+<tr><td class="r">2</td><td>4 Emblem of Severed Fate <small>ER / Electro / ATK%</small></td><td class="n"><span class="bar" style="width:43px"></span><span class="of">87.1%</span></td></tr>
+<tr><td class="r">3</td><td>4 Empyrean Sojourn <small>ER / Electro / ATK%</small></td><td class="n"><span class="bar" style="width:43px"></span><span class="of">86.9%</span></td></tr>
+<tr><td class="r">4</td><td>2 Emblem of Severed Fate + 2 Celestial Gift <small>ER / Electro / ATK%</small></td><td class="n"><span class="bar" style="width:43px"></span><span class="of">86.9%</span></td></tr>
+<tr><td class="r">5</td><td>2 Gladiator's Finale + 2 Emblem of Severed Fate <small>ER / Electro / ATK%</small></td><td class="n"><span class="bar" style="width:43px"></span><span class="of">86.9%</span></td></tr>
+</tbody></table>
+<p class="note">Shares of the team's DPS, in the team of Mavuika, Citlali, Iansan and Xilonen. Less than about 2% apart is a tie.</p>
+<h2>Iansan: C1 or Symphonist of Scents?</h2>
+<p>C1 adds 0.7% to the team's DPS, Symphonist of Scents R1, 4%: the weapon comes first. C2 adds 11.5%, C6 30.4%.</p>
+<table><thead><tr><th></th><th class="n">Best free weapon</th><th class="n">Symphonist of Scents R1</th></tr></thead><tbody>
+<tr><th scope="row">C0</th><td class="n">117,814</td><td class="n">122,580 <small>+4%</small></td></tr>
+<tr><th scope="row">C1</th><td class="n">118,677 <small>+0.7%</small></td><td class="n">130,270 <small>+10.6%</small></td></tr>
+<tr><th scope="row">C2</th><td class="n">131,364 <small>+11.5%</small></td><td class="n">142,392 <small>+20.9%</small></td></tr>
+<tr><th scope="row">C3</th><td class="n">131,591 <small>+11.7%</small></td><td class="n">142,646 <small>+21.1%</small></td></tr>
+<tr><th scope="row">C4</th><td class="n">132,399 <small>+12.4%</small></td><td class="n">143,235 <small>+21.6%</small></td></tr>
+<tr><th scope="row">C5</th><td class="n">136,448 <small>+15.8%</small></td><td class="n">147,750 <small>+25.4%</small></td></tr>
+<tr><th scope="row">C6</th><td class="n">153,647 <small>+30.4%</small></td><td class="n">167,342 <small>+42%</small></td></tr>
+</tbody></table>
+<p class="note">The team's DPS with Mavuika, Citlali and Xilonen, everyone's builds made anew each time. Free: not from a limited banner. The rotation stays the same, so a constellation that allows a better one is worth more than this.</p>
+<h2>Iansan's rotation in this team</h2>
+<pre><code>Mavuika E -&gt; Xilonen E N2 -&gt; Iansan E Q -&gt; Citlali E Q N1 -&gt; Mavuika E C Q C D C3F D 2[CF D] C1F D C D -&gt; Mavuika</code></pre>
+<p class="note">E: Elemental Skill. Q: Elemental Burst. N3: three Normal Attacks. CA or C: Charged Attack. CF: Charged Attack with its finisher, C3F after three spins. D: dash. 3[…]: three times.</p>
 <h2>What you can do for Iansan</h2>
 <ul>
+<li>Calculate another team with Iansan in the <a href="../genshin-dps-calculator/?team=Iansan">team DPS calculator</a>.</li>
 <li>Find the best artifact set and main stats for Iansan from the artifacts you own.</li>
 <li>Try other weapons and compare how each build changes Iansan's damage, healing or shields.</li>
 <li>Build teams with buffs, resonances and reactions, and read every talent's damage number.</li>
@@ -81,7 +146,7 @@ footer{margin-top:48px;padding:24px 20px 40px;border-top:1px solid #22222a;color
 <ul class="chips"><li><a href="../alyosha-optimizer/">Alyosha</a></li><li><a href="../beidou-optimizer/">Beidou</a></li><li><a href="../clorinde-optimizer/">Clorinde</a></li><li><a href="../cyno-optimizer/">Cyno</a></li><li><a href="../danica-optimizer/">Danica</a></li><li><a href="../dori-optimizer/">Dori</a></li><li><a href="../electro-traveler-optimizer/">Electro Traveler</a></li><li><a href="../fischl-optimizer/">Fischl</a></li><li><a href="../flins-optimizer/">Flins</a></li><li><a href="../ineffa-optimizer/">Ineffa</a></li><li><a href="../keqing-optimizer/">Keqing</a></li><li><a href="../kujou-sara-optimizer/">Kujou Sara</a></li><li><a href="../kuki-shinobu-optimizer/">Kuki Shinobu</a></li><li><a href="../lisa-optimizer/">Lisa</a></li><li><a href="../mitya-optimizer/">Mitya</a></li><li><a href="../ororon-optimizer/">Ororon</a></li><li><a href="../raiden-shogun-optimizer/">Raiden Shogun</a></li><li><a href="../razor-optimizer/">Razor</a></li><li><a href="../sethos-optimizer/">Sethos</a></li><li><a href="../valeriy-optimizer/">Valeriy</a></li><li><a href="../varesa-optimizer/">Varesa</a></li><li><a href="../yae-miko-optimizer/">Yae Miko</a></li></ul>
 </main>
 <footer>
-<p><a href="../optimizers/">All character optimizers</a> · <a href="../teams/">Team DPS</a> · <a href="../mcp/">MCP</a> · <a href="../faq/">FAQ</a> · <a href="../privacy/">Privacy</a> · <a href="../">Open Stellar Optimizer</a></p>
+<p><a href="../optimizers/">Builds for every character</a> · <a href="../teams/">Team DPS</a> · <a href="../genshin-dps-ranking/">DPS ranking</a> · <a href="../genshin-weapons/">Weapons</a> · <a href="../genshin-artifact-sets/">Artifact sets</a> · <a href="../genshin-energy-recharge/">Energy Recharge</a> · <a href="../genshin-dps-calculator/">DPS calculator</a> · <a href="../mcp/">MCP</a> · <a href="../faq/">FAQ</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../">Open Stellar Optimizer</a></p>
 <p>Stellar Optimizer is not affiliated with or endorsed by HoYoverse. Genshin Impact and its characters are trademarks of their owners.</p>
 </footer>
 <script>(() => {

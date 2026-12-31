@@ -41,7 +41,7 @@ ul{padding-left:20px}
 .chips a{display:inline-block;padding:4px 12px;border:1px solid #2c2c36;border-radius:999px;text-decoration:none;color:#ece5d8}
 .summary{margin:20px 0 4px;padding:6px 20px 10px;border:1px solid #2c2c36;border-radius:12px;background:#101014}
 .summary h2{margin:12px 0 4px}
-.summary dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:10px 0}
+.summary dl{display:grid;grid-template-columns:fit-content(45%) 1fr;gap:6px 18px;margin:10px 0}
 .summary dt{color:#8f8a80}
 .summary dd{margin:0}
 table{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:.95rem}
@@ -49,12 +49,18 @@ th,td{text-align:left;padding:7px 10px;border-bottom:1px solid #1d1d24;vertical-
 th{color:#8f8a80;font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
 th.n,td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 td.r{width:2.2em;color:#8f8a80}
-td small{display:block;color:#8f8a80}
-.bar{display:inline-block;height:6px;margin-right:8px;border-radius:3px;background:#ece5d8;vertical-align:middle;opacity:.6}
+td small{display:block;margin-top:4px;color:#8f8a80}
+th[scope=row]{color:inherit;font-size:inherit;text-transform:none;letter-spacing:0}
+.bar{display:inline-block;height:6px;border-radius:3px;background:#ece5d8;vertical-align:middle;opacity:.6}
+.of{display:inline-block;min-width:3.9em}
+.gear td:first-child{width:32%}
+.gear td:nth-child(2):not(:last-child){width:27%}
 dl.faq dt{margin-top:22px;font-weight:700}
 dl.faq dd{margin:6px 0 0;color:#cfc8bb}
 footer{margin-top:48px;padding:24px 20px 40px;border-top:1px solid #22222a;color:#8f8a80;font-size:.85rem}
-@media(max-width:600px){table{font-size:.9rem}th,td{padding:7px 5px}th{letter-spacing:0}.bar{display:none}}</style>
+@media(max-width:600px){main{padding:0 16px}table{font-size:.88rem}table:has(th:nth-child(4)){font-size:clamp(.76rem,3.4vw,.88rem)}table:has(th:nth-child(5)){font-size:clamp(.74rem,3.25vw,.88rem)}th,td{padding:7px 3px}th{font-size:.72rem;letter-spacing:0}th.n,td.n{white-space:normal}td.r{width:1.4em}.bar{display:none}.of{min-width:0}html:not([lang=en]) :is(th,td){-webkit-hyphens:auto;hyphens:auto}}
+@media(max-width:380px){th{font-size:.68rem}th,td{padding:7px 2px}}
+@media(max-width:340px){th,td{-webkit-hyphens:auto;hyphens:auto}td{overflow-wrap:anywhere}}</style>
 </head>
 <body>
 <header><a href="../"><img src="../favicon.svg" alt="Logo" />Stellar Optimizer</a></header>
@@ -82,13 +88,19 @@ footer{margin-top:48px;padding:24px 20px 40px;border-top:1px solid #22222a;color
 <h2>Messages you send</h2>
 <p>The Feedback button sends what you write, your screenshots and, unless you untick it, a copy of your data with details of the page and your device, so that a problem can be found. Only the site's owner can read them. The copy of your data is deleted after 180 days.</p>
 <h2>Imports</h2>
-<p>Import from Enka.Network sends the UID you enter to <a href="https://enka.network/">Enka.Network</a>, and importing a shared simulation sends its link to the site it is from, through our server. Neither is logged. The <a href="../mcp/">program for AI agents</a> imports a UID the same way. All else it does stays on the computer it runs on.</p>
+<p>Import from Enka.Network sends the UID you enter to <a href="https://enka.network/">Enka.Network</a>, and importing a shared simulation sends its link to the site it is from, through our server. Neither is logged.</p>
+<h2>ChatGPT, Claude and other AI agents</h2>
+<ul>
+<li><strong>The connector.</strong> When you ask about a team, the chat sends our server, at Cloudflare, what the answer is looked up by: the names of the characters and, if you gave them, their constellations, weapons and rotation. No account and nothing else of your chat comes with it. The server keeps none of it. A team it has no numbers for is calculated on your device, by the card in the chat, which loads what it needs from this site.</li>
+<li><strong>The program.</strong> What you ask is calculated on the computer it runs on and stays there. Only a UID you give it goes to Enka.Network, the same way as above.</li>
+</ul>
+<p>What the chat itself keeps is up to the company that makes it.</p>
 <h2>Questions</h2>
 <p>Use the Feedback button in the app, or <a href="https://github.com/s-naveen/stellar-optimizer/issues">open an issue on GitHub</a>.</p>
 <a class="cta" href="../">Open Stellar Optimizer</a>
 </main>
 <footer>
-<p><a href="../optimizers/">All character optimizers</a> · <a href="../teams/">Team DPS</a> · <a href="../mcp/">MCP</a> · <a href="../faq/">FAQ</a> · <a href="../privacy/">Privacy</a> · <a href="../">Open Stellar Optimizer</a></p>
+<p><a href="../optimizers/">Builds for every character</a> · <a href="../teams/">Team DPS</a> · <a href="../genshin-dps-ranking/">DPS ranking</a> · <a href="../genshin-weapons/">Weapons</a> · <a href="../genshin-artifact-sets/">Artifact sets</a> · <a href="../genshin-energy-recharge/">Energy Recharge</a> · <a href="../genshin-dps-calculator/">DPS calculator</a> · <a href="../mcp/">MCP</a> · <a href="../faq/">FAQ</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../">Open Stellar Optimizer</a></p>
 <p>Stellar Optimizer is not affiliated with or endorsed by HoYoverse. Genshin Impact and its characters are trademarks of their owners.</p>
 </footer>
 <script>(() => {

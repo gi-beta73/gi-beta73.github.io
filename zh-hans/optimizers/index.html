@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>原神全角色配装：武器、圣遗物、充能（7.3）</title>
+<meta name="description" content="原神7.3版本每名角色的最佳武器、圣遗物套装、主词条和元素充能效率，按其最佳队伍的DPS得出。" />
+<meta name="robots" content="noindex, follow" />
+<link rel="canonical" href="https://gi-beta73.github.io/zh-hans/optimizers/" />
+<meta name="theme-color" content="#08080a" />
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Stellar Optimizer" />
+<meta property="og:title" content="原神全角色配装：武器、圣遗物、充能（7.3）" />
+<meta property="og:description" content="原神7.3版本每名角色的最佳武器、圣遗物套装、主词条和元素充能效率，按其最佳队伍的DPS得出。" />
+<meta property="og:url" content="https://gi-beta73.github.io/zh-hans/optimizers/" />
+<meta property="og:image" content="https://gi-beta73.github.io/og-image.png?v=2" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="原神全角色配装：武器、圣遗物、充能（7.3）" />
+<meta name="twitter:description" content="原神7.3版本每名角色的最佳武器、圣遗物套装、主词条和元素充能效率，按其最佳队伍的DPS得出。" />
+<meta name="twitter:image" content="https://gi-beta73.github.io/og-image.png?v=2" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gi-beta73.github.io/zh-hans/optimizers/","url":"https://gi-beta73.github.io/zh-hans/optimizers/","name":"原神全角色配装：武器、圣遗物、充能（7.3）","description":"原神7.3版本每名角色的最佳武器、圣遗物套装、主词条和元素充能效率，按其最佳队伍的DPS得出。","dateModified":"2026-12-31","inLanguage":"zh-Hans","isPartOf":{"@id":"https://gi-beta73.github.io/#website"},"breadcrumb":{"@id":"https://gi-beta73.github.io/zh-hans/optimizers/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://gi-beta73.github.io/zh-hans/optimizers/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Stellar Optimizer","item":"https://gi-beta73.github.io/zh-hans/"},{"@type":"ListItem","position":2,"name":"角色配装","item":"https://gi-beta73.github.io/zh-hans/optimizers/"}]},{"@type":"WebSite","@id":"https://gi-beta73.github.io/#website","url":"https://gi-beta73.github.io/","name":"Stellar Optimizer"}]}</script>
+<style>*{box-sizing:border-box}
+body{margin:0;background:#08080a;color:#ece5d8;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:#ece5d8;text-decoration-color:rgba(236,229,216,.35);text-underline-offset:3px}
+header,main,footer{max-width:780px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:10px;height:64px;border-bottom:1px solid #22222a}
+header a{display:flex;align-items:center;gap:10px;color:#ece5d8;text-decoration:none;font-weight:700}
+header img{width:26px;height:26px}
+h1{font-size:2rem;line-height:1.2;margin:32px 0 8px}
+h2{font-size:1.15rem;margin:32px 0 8px}
+h3{font-size:1rem;margin:22px 0 4px}
+code{font:.88em/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+pre{margin:8px 0;padding:10px 14px;border:1px solid #2c2c36;border-radius:10px;background:#101014;white-space:pre-wrap}
+.lead{color:#b8b2a7;font-size:1.05rem}
+.note{color:#8f8a80;font-size:.9rem}
+.badge{display:inline-block;padding:2px 10px;border-radius:999px;background:rgba(236,229,216,.1);color:#ece5d8;font-size:.8rem;font-weight:600}
+.cta{display:inline-block;margin:16px 0;padding:12px 22px;border-radius:10px;background:#ece5d8;color:#121214;font-weight:700;text-decoration:none}
+ul{padding-left:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.chips a{display:inline-block;padding:4px 12px;border:1px solid #2c2c36;border-radius:999px;text-decoration:none;color:#ece5d8}
+.summary{margin:20px 0 4px;padding:6px 20px 10px;border:1px solid #2c2c36;border-radius:12px;background:#101014}
+.summary h2{margin:12px 0 4px}
+.summary dl{display:grid;grid-template-columns:fit-content(45%) 1fr;gap:6px 18px;margin:10px 0}
+.summary dt{color:#8f8a80}
+.summary dd{margin:0}
+table{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:.95rem}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid #1d1d24;vertical-align:top}
+th{color:#8f8a80;font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
+th.n,td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.r{width:2.2em;color:#8f8a80}
+td small{display:block;margin-top:4px;color:#8f8a80}
+th[scope=row]{color:inherit;font-size:inherit;text-transform:none;letter-spacing:0}
+.bar{display:inline-block;height:6px;border-radius:3px;background:#ece5d8;vertical-align:middle;opacity:.6}
+.of{display:inline-block;min-width:3.9em}
+.gear td:first-child{width:32%}
+.gear td:nth-child(2):not(:last-child){width:27%}
+dl.faq dt{margin-top:22px;font-weight:700}
+dl.faq dd{margin:6px 0 0;color:#cfc8bb}
+footer{margin-top:48px;padding:24px 20px 40px;border-top:1px solid #22222a;color:#8f8a80;font-size:.85rem}
+@media(max-width:600px){main{padding:0 16px}table{font-size:.88rem}table:has(th:nth-child(4)){font-size:clamp(.76rem,3.4vw,.88rem)}table:has(th:nth-child(5)){font-size:clamp(.74rem,3.25vw,.88rem)}th,td{padding:7px 3px}th{font-size:.72rem;letter-spacing:0}th.n,td.n{white-space:normal}td.r{width:1.4em}.bar{display:none}.of{min-width:0}html:not([lang=en]) :is(th,td){-webkit-hyphens:auto;hyphens:auto}}
+@media(max-width:380px){th{font-size:.68rem}th,td{padding:7px 2px}}
+@media(max-width:340px){th,td{-webkit-hyphens:auto;hyphens:auto}td{overflow-wrap:anywhere}}</style>
+</head>
+<body>
+<header><a href="../../zh-hans/"><img src="../../favicon.svg" alt="Logo" />Stellar Optimizer</a></header>
+<main>
+<h1>原神全角色配装</h1>
+<p class="lead">7.3版本每名角色的最佳武器、圣遗物和元素充能效率，按其最佳队伍的DPS逐段命中计算得出。角色页面还有更多队伍、武器和套装，以及各命之座的提升。</p>
+<a class="cta" href="../../zh-hans/">用你自己的圣遗物找出最佳配装</a>
+<h2>新角色与即将推出</h2>
+<ul class="chips"><li><a href="../../pingmo-optimizer/">萍末</a></li><li><a href="../../qingping-optimizer/">青枰</a></li></ul>
+<h2>火元素</h2>
+<table><thead><tr><th>角色</th><th>最佳武器</th><th>圣遗物</th><th class="n">元素充能效率</th></tr></thead><tbody>
+<tr><td><a href="../../amber-optimizer/">安柏</a> <small><a href="../../teams/amber-bennett-rosaria-zhongli/">46,095&nbsp;DPS</a></small></td><td>黎明破晓之史 精1 <small>或天空之翼 精1，98.3%</small></td><td>4 昔日宗室之仪 <small>攻击% / 火 / 暴击</small></td><td class="n">138%</td></tr>
+<tr><td><a href="../../arlecchino-optimizer/">阿蕾奇诺</a> <small><a href="../../teams/arlecchino-yelan-xilonen-bennett/">121,873&nbsp;DPS</a></small></td><td>赤月之形 精1 <small>或和璞鸢 精1，93%</small></td><td>4 谐律异想断章 <small>攻击% / 精通 / 暴击</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../bennett-optimizer/">班尼特</a> <small><a href="../../teams/mavuika-citlali-xilonen-bennett/">152,424&nbsp;DPS</a></small></td><td>蝶变 精1 <small>或风鹰剑 精1，99.4%</small></td><td>4 昔日宗室之仪 <small>充能 / 火 / 暴击</small></td><td class="n">179%至218%</td></tr>
+<tr><td><a href="../../chevreuse-optimizer/">夏沃蕾</a> <small><a href="../../teams/mavuika-bennett-chevreuse-ororon/">132,801&nbsp;DPS</a></small></td><td>西风长枪 精5</td><td>4 昔时之歌 <small>生命% / 生命% / 生命%</small></td><td class="n">124%至181%</td></tr>
+<tr><td><a href="../../dehya-optimizer/">迪希雅</a> <small><a href="../../teams/dehya-furina-bennett-kaedehara-kazuha/">62,862&nbsp;DPS</a></small></td><td>西风大剑 精5</td><td>4 逐影猎人 <small>精通 / 火 / 爆伤</small></td><td class="n">155%</td></tr>
+<tr><td><a href="../../diluc-optimizer/">迪卢克</a> <small><a href="../../teams/diluc-bennett-furina-xianyun/">87,655&nbsp;DPS</a></small></td><td>硕果钩 精5 <small>或螭骨剑 精1，92.6%</small></td><td>4 长夜之誓 <small>精通 / 火 / 爆伤</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../durin-optimizer/">杜林</a> <small><a href="../../teams/varka-durin-nicole-prune/">155,393&nbsp;DPS</a></small></td><td>黑蚀 精1 <small>或星锋剑 精1，92.5%</small></td><td>4 风起之日 <small>攻击% / 火 / 爆伤</small></td><td class="n">106%至134%</td></tr>
+<tr><td><a href="../../gaming-optimizer/">嘉明</a> <small><a href="../../teams/gaming-bennett-furina-xianyun/">97,400&nbsp;DPS</a></small></td><td>硕果钩 精5 <small>或螭骨剑 精1，94.1%</small></td><td>4 炽烈的炎之魔女 <small>精通 / 火 / 爆伤</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../hu-tao-optimizer/">胡桃</a> <small><a href="../../teams/hu-tao-yelan-columbina-ineffa/">131,063&nbsp;DPS</a></small></td><td>护摩之杖 精1 <small>或匣里灭辰 精5，92.7%</small></td><td>4 穹境示现之夜 <small>生命% / 火 / 暴击</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../klee-optimizer/">可莉</a> <small><a href="../../teams/klee-durin-nicole-fischl/">119,356&nbsp;DPS</a></small></td><td>秘星典谕 精1 <small>或四风原典 精1，96.6%</small></td><td>4 风起之日 <small>攻击% / 火 / 暴击</small></td><td class="n">100%至113%</td></tr>
+<tr><td><a href="../../lyney-optimizer/">林尼</a> <small><a href="../../teams/lyney-bennett-chevreuse-fischl/">107,737&nbsp;DPS</a></small></td><td>最初的大魔术 精1 <small>或天空之翼 精1，88.2%</small></td><td>4 逐影猎人 <small>攻击% / 火 / 爆伤</small></td><td class="n">100%至109%</td></tr>
+<tr><td><a href="../../mavuika-optimizer/">玛薇卡</a> <small><a href="../../teams/mavuika-citlali-iansan-xilonen/">153,647&nbsp;DPS</a></small></td><td>焚曜千阳 精1 <small>或螭骨剑 精1，81.4%</small></td><td>4 黑曜秘典 <small>精通 / 火 / 爆伤</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../nicole-optimizer/">尼可</a> <small><a href="../../teams/varka-durin-nicole-prune/">155,393&nbsp;DPS</a></small></td><td>尘光七谕 精1 <small>或天空之卷 精1，91.8%</small></td><td>4 天之美赐 <small>攻击% / 攻击% / 攻击%</small></td><td class="n">100%至156%</td></tr>
+<tr><td><a href="../../pyro-traveler-optimizer/">旅行者 (火元素)</a> <small><a href="../../teams/mualani-pyro-traveler-mona-sucrose/">123,980&nbsp;DPS</a></small></td><td>星锋剑 精1</td><td>4 烬城勇者绘卷 <small>充能 / 攻击% / 爆伤</small></td><td class="n">183%至190%</td></tr>
+<tr><td><a href="../../thoma-optimizer/">托马</a> <small><a href="../../teams/wriothesley-thoma-bennett-kaedehara-kazuha/">62,118&nbsp;DPS</a></small></td><td>西风长枪 精5</td><td>4 烬城勇者绘卷 <small>充能 / 火 / 暴击</small></td><td class="n">133%至183%</td></tr>
+<tr><td><a href="../../xiangling-optimizer/">香菱</a> <small><a href="../../teams/xiangling-xingqiu-bennett-kaedehara-kazuha/">65,614&nbsp;DPS</a></small></td><td>西风长枪 精5</td><td>4 饰金之梦 <small>攻击% / 火 / 暴击</small></td><td class="n">157%至204%</td></tr>
+<tr><td><a href="../../xinyan-optimizer/">辛焱</a> <small><a href="../../teams/xinyan-bennett-chevreuse-fischl/">57,788&nbsp;DPS</a></small></td><td>玛海菈的水色 精5 <small>或雨裁 精5，97.8%</small></td><td>4 烬城勇者绘卷 <small>精通 / 精通 / 精通</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../yanfei-optimizer/">烟绯</a> <small><a href="../../teams/yanfei-bennett-furina-yelan/">73,160&nbsp;DPS</a></small></td><td>秘星典谕 精1 <small>或流浪乐章 精5，95.7%</small></td><td>4 逐影猎人 <small>精通 / 火 / 暴击</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../yoimiya-optimizer/">宵宫</a> <small><a href="../../teams/yoimiya-furina-xilonen-yun-jin/">87,519&nbsp;DPS</a></small></td><td>飞雷之弦振 精1 <small>或弓藏 精5，97.6%</small></td><td>4 逐影猎人 <small>精通 / 火 / 爆伤</small></td><td class="n">100%至128%</td></tr>
+</tbody></table>
+
+<h2>水元素</h2>
+<table><thead><tr><th>角色</th><th>最佳武器</th><th>圣遗物</th><th class="n">元素充能效率</th></tr></thead><tbody>
+<tr><td><a href="../../aino-optimizer/">爱诺</a> <small><a href="../../teams/nefer-aino-nahida-lauma/">132,321&nbsp;DPS</a></small></td><td>森林王器 精5</td><td>4 教官 <small>充能 / 水 / 攻击%</small></td><td class="n">137%至196%</td></tr>
+<tr><td><a href="../../barbara-optimizer/">芭芭拉</a> <small><a href="../../teams/nilou-nahida-barbara-collei/">55,089&nbsp;DPS</a></small></td><td>乌髓孑灯 精5</td><td>4 教官 <small>精通 / 精通 / 精通</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../candace-optimizer/">坎蒂丝</a> <small><a href="../../teams/mualani-candace-mavuika-xilonen/">100,378&nbsp;DPS</a></small></td><td>西风长枪 精5</td><td>4 悠古的磐岩 <small>生命% / 水 / 暴击</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../columbina-optimizer/">哥伦比娅</a> <small><a href="../../teams/zibai-illuga-linnea-columbina/">192,634&nbsp;DPS</a></small></td><td>帷间夜曲 精1 <small>或试作金珀 精5，96%</small></td><td>4 纺月的夜歌 <small>充能 / 生命% / 暴击</small></td><td class="n">107%至179%</td></tr>
+<tr><td><a href="../../dahlia-optimizer/">塔利雅</a> <small><a href="../../teams/skirk-escoffier-furina-dahlia/">138,891&nbsp;DPS</a></small></td><td>西风剑 精5</td><td>4 昔日宗室之仪 <small>攻击% / 水 / 暴击</small></td><td class="n">187%</td></tr>
+<tr><td><a href="../../furina-optimizer/">芙宁娜</a> <small><a href="../../teams/skirk-escoffier-furina-vodyanitsa/">169,359&nbsp;DPS</a></small></td><td>西风剑 精5</td><td>4 烬城勇者绘卷 <small>生命% / 水 / 暴击</small></td><td class="n">138%至188%</td></tr>
+<tr><td><a href="../../hydro-traveler-optimizer/">旅行者 (水元素)</a> <small><a href="../../teams/hydro-traveler-furina-yelan-xilonen/">69,471&nbsp;DPS</a></small></td><td>蝶变 精1 <small>或星锋剑 精1，99.4%</small></td><td>4 悠古的磐岩 <small>攻击% / 攻击% / 暴击</small></td><td class="n">137%</td></tr>
+<tr><td><a href="../../kamisato-ayato-optimizer/">神里绫人</a> <small><a href="../../teams/kamisato-ayato-furina-kaedehara-kazuha-xilonen/">67,984&nbsp;DPS</a></small></td><td>磐岩结绿 精1 <small>或海渊终曲 精5，93.9%</small></td><td>4 逐影猎人 <small>攻击% / 水 / 爆伤</small></td><td class="n">100%至145%</td></tr>
+<tr><td><a href="../../mona-optimizer/">莫娜</a> <small><a href="../../teams/mualani-mona-sucrose-mavuika/">152,552&nbsp;DPS</a></small></td><td>西风秘典 精5</td><td>4 天之美赐 <small>攻击% / 攻击% / 暴击</small></td><td class="n">207%至230%</td></tr>
+<tr><td><a href="../../mualani-optimizer/">玛拉妮</a> <small><a href="../../teams/mualani-mona-sucrose-mavuika/">152,552&nbsp;DPS</a></small></td><td>冲浪时光 精1 <small>或流浪乐章 精5，88.6%</small></td><td>4 黑曜秘典 <small>生命% / 生命% / 爆伤</small></td><td class="n">100%至117%</td></tr>
+<tr><td><a href="../../neuvillette-optimizer/">那维莱特</a> <small><a href="../../teams/neuvillette-columbina-ineffa-lauma/">132,280&nbsp;DPS</a></small></td><td>万世流涌大典 精1 <small>或遗祀玉珑 精1，94%</small></td><td>4 逐影猎人 <small>生命% / 水 / 暴击</small></td><td class="n">100%至107%</td></tr>
+<tr><td><a href="../../nilou-optimizer/">妮露</a> <small><a href="../../teams/lauma-nilou-columbina-nahida/">129,343&nbsp;DPS</a></small></td><td>圣显之钥 精1 <small>或原木刀 精5，90.2%</small></td><td>4 纺月的夜歌 <small>生命% / 生命% / 生命%</small></td><td class="n">133%至181%</td></tr>
+<tr><td><a href="../../sangonomiya-kokomi-optimizer/">珊瑚宫心海</a> <small><a href="../../teams/sangonomiya-kokomi-furina-yelan-kaedehara-kazuha/">80,726&nbsp;DPS</a></small></td><td>漩流颂歌 精1 <small>或苍纹角杯 精5，97.1%</small></td><td>4 海染砗磲 <small>生命% / 水 / 治疗</small></td><td class="n">137%至166%</td></tr>
+<tr><td><a href="../../sigewinne-optimizer/">希格雯</a> <small><a href="../../teams/sigewinne-furina-yelan-xilonen/">82,245&nbsp;DPS</a></small></td><td>白雨心弦 精1 <small>或冷寂迸音 精5，97.9%</small></td><td>4 海染砗磲 <small>生命% / 生命% / 生命%</small></td><td class="n">100%至107%</td></tr>
+<tr><td><a href="../../tartaglia-optimizer/">达达利亚</a> <small><a href="../../teams/tartaglia-xiangling-furina-bennett/">63,912&nbsp;DPS</a></small></td><td>最初的大魔术 精1 <small>或天空之翼 精1，99%</small></td><td>4 逐影猎人 <small>攻击% / 水 / 暴击</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../vodyanitsa-optimizer/">沃雅妮莎</a> <small><a href="../../teams/vesna-tsaritsa-odette-vodyanitsa/">249,176&nbsp;DPS</a></small></td><td>漩流颂歌 精1 <small>或讨龙英杰谭 精5，91.8%</small></td><td>4 千岩牢固 <small>生命% / 生命% / 生命%</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../xingqiu-optimizer/">行秋</a> <small><a href="../../teams/nahida-xingqiu-yelan-electro-traveler/">88,557&nbsp;DPS</a></small></td><td>磐岩结绿 精1 <small>或匣里龙吟 精5，97.6%</small></td><td>4 绝缘之旗印 <small>攻击% / 水 / 爆伤</small></td><td class="n">153%至182%</td></tr>
+<tr><td><a href="../../yelan-optimizer/">夜兰</a> <small><a href="../../teams/skirk-escoffier-furina-yelan/">156,482&nbsp;DPS</a></small></td><td>西风猎弓 精5</td><td>4 昔日宗室之仪 <small>生命% / 水 / 爆伤</small></td><td class="n">157%至209%</td></tr>
+</tbody></table>
+<ul class="chips"><li><a href="../../pingmo-optimizer/">萍末</a></li></ul>
+<h2>风元素</h2>
+<table><thead><tr><th>角色</th><th>最佳武器</th><th>圣遗物</th><th class="n">元素充能效率</th></tr></thead><tbody>
+<tr><td><a href="../../anemo-traveler-optimizer/">旅行者 (风元素)</a> <small><a href="../../teams/kamisato-ayaka-sangonomiya-kokomi-shenhe-anemo-traveler/">60,320&nbsp;DPS</a></small></td><td>西风剑 精5</td><td>4 翠绿之影 <small>攻击% / 风 / 暴击</small></td><td class="n">179%</td></tr>
+<tr><td><a href="../../chasca-optimizer/">恰斯卡</a> <small><a href="../../teams/chasca-ineffa-columbina-mavuika/">120,882&nbsp;DPS</a></small></td><td>星鹫赤羽 精1 <small>或天空之翼 精1，93.7%</small></td><td>4 翠绿之影 <small>攻击% / 攻击% / 暴击</small></td><td class="n">100%至115%</td></tr>
+<tr><td><a href="../../faruzan-optimizer/">珐露珊</a> <small><a href="../../teams/vesna-odette-faruzan-vodyanitsa/">191,982&nbsp;DPS</a></small></td><td>终末嗟叹之诗 精1 <small>或西风猎弓 精5，93.8%</small></td><td>4 炉火融炼之心 <small>充能 / 风 / 暴击</small></td><td class="n">187%至219%</td></tr>
+<tr><td><a href="../../ifa-optimizer/">伊法</a> <small><a href="../../teams/ifa-columbina-ineffa-ororon/">111,847&nbsp;DPS</a></small></td><td>千夜浮梦 精1 <small>或白辰之环 精5，98.1%</small></td><td>4 翠绿之影 <small>精通 / 精通 / 精通</small></td><td class="n">150%</td></tr>
+<tr><td><a href="../../jahoda-optimizer/">雅珂达</a> <small><a href="../../teams/flins-ineffa-columbina-jahoda/">157,805&nbsp;DPS</a></small></td><td>西风猎弓 精5</td><td>4 翠绿之影 <small>攻击% / 攻击% / 暴击</small></td><td class="n">185%</td></tr>
+<tr><td><a href="../../jean-optimizer/">琴</a> <small><a href="../../teams/raiden-shogun-furina-yelan-jean/">77,768&nbsp;DPS</a></small></td><td>西风剑 精5</td><td>4 翠绿之影 <small>攻击% / 风 / 暴击</small></td><td class="n">220%</td></tr>
+<tr><td><a href="../../kaedehara-kazuha-optimizer/">枫原万叶</a> <small><a href="../../teams/neuvillette-columbina-ineffa-kaedehara-kazuha/">130,138&nbsp;DPS</a></small></td><td>西福斯的月光 精5 <small>或西风剑 精5，99.2%</small></td><td>4 翠绿之影 <small>精通 / 精通 / 精通</small></td><td class="n">140%至170%</td></tr>
+<tr><td><a href="../../lan-yan-optimizer/">蓝砚</a> <small><a href="../../teams/arlecchino-yelan-bennett-lan-yan/">105,293&nbsp;DPS</a></small></td><td>西风秘典 精5</td><td>4 翠绿之影 <small>充能 / 风 / 暴击</small></td><td class="n">218%</td></tr>
+<tr><td><a href="../../lynette-optimizer/">琳妮特</a> <small><a href="../../teams/neuvillette-furina-lynette-xilonen/">90,950&nbsp;DPS</a></small></td><td>苍古自由之誓 精1 <small>或星锋剑 精1，99.3%</small></td><td>4 翠绿之影 <small>攻击% / 攻击% / 暴击</small></td><td class="n">113%</td></tr>
+<tr><td><a href="../../prune-optimizer/">布伦妮</a> <small><a href="../../teams/varka-durin-nicole-prune/">155,393&nbsp;DPS</a></small></td><td>溢彩心念 精1 <small>或天空之卷 精1，99.7%</small></td><td>4 翠绿之影 <small>充能 / 攻击% / 暴击</small></td><td class="n">186%至248%</td></tr>
+<tr><td><a href="../../sayu-optimizer/">早柚</a> <small><a href="../../teams/yae-miko-fischl-nahida-sayu/">74,865&nbsp;DPS</a></small></td><td>玛海菈的水色 精5 <small>或森林王器 精5，97.7%</small></td><td>4 翠绿之影 <small>精通 / 精通 / 精通</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../shikanoin-heizou-optimizer/">鹿野院平藏</a> <small><a href="../../teams/shikanoin-heizou-fischl-yae-miko-yelan/">56,338&nbsp;DPS</a></small></td><td>祭礼残章 精5</td><td>4 翠绿之影 <small>攻击% / 风 / 暴击</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../sucrose-optimizer/">砂糖</a> <small><a href="../../teams/mitya-odette-valeriy-sucrose/">196,406&nbsp;DPS</a></small></td><td>千夜浮梦 精1 <small>或乌髓孑灯 精5，95.7%</small></td><td>4 翠绿之影 <small>精通 / 精通 / 精通</small></td><td class="n">147%至177%</td></tr>
+<tr><td><a href="../../varka-optimizer/">法尔伽</a> <small><a href="../../teams/varka-durin-nicole-prune/">155,393&nbsp;DPS</a></small></td><td>狼的武功歌 精1 <small>或螭骨剑 精1，87.3%</small></td><td>4 风起之日 <small>攻击% / 攻击% / 爆伤</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../venti-optimizer/">温迪</a> <small><a href="../../teams/venti-faruzan-bennett-durin/">110,165&nbsp;DPS</a></small></td><td>黎明破晓之史 精1 <small>或天空之翼 精1，90.7%</small></td><td>4 风起之日 <small>攻击% / 风 / 暴击</small></td><td class="n">128%至200%</td></tr>
+<tr><td><a href="../../vesna-optimizer/">薇斯纳</a> <small><a href="../../teams/vesna-tsaritsa-odette-vodyanitsa/">249,176&nbsp;DPS</a></small></td><td>蝶变 精1 <small>或引火之源 精5，86.2%</small></td><td>4 血红之证 <small>攻击% / 攻击% / 爆伤</small></td><td class="n">100%至122%</td></tr>
+<tr><td><a href="../../wanderer-optimizer/">流浪者</a> <small><a href="../../teams/wanderer-faruzan-durin-nicole/">107,826&nbsp;DPS</a></small></td><td>秘星典谕 精1 <small>或四风原典 精1，98.5%</small></td><td>4 沙上楼阁史话 <small>攻击% / 风 / 暴击</small></td><td class="n">100%至110%</td></tr>
+<tr><td><a href="../../xianyun-optimizer/">闲云</a> <small><a href="../../teams/hu-tao-furina-yelan-xianyun/">109,604&nbsp;DPS</a></small></td><td>鹤鸣余音 精1 <small>或西风秘典 精5，92.4%</small></td><td>4 翠绿之影 <small>充能 / 攻击% / 攻击%</small></td><td class="n">119%至234%</td></tr>
+<tr><td><a href="../../xiao-optimizer/">魈</a> <small><a href="../../teams/xiao-faruzan-durin-nicole/">113,277&nbsp;DPS</a></small></td><td>护摩之杖 精1 <small>或和璞鸢 精1，96.5%</small></td><td>4 长夜之誓 <small>充能 / 攻击% / 暴击</small></td><td class="n">110%至156%</td></tr>
+<tr><td><a href="../../yumemizuki-mizuki-optimizer/">梦见月瑞希</a> <small><a href="../../teams/yumemizuki-mizuki-furina-fischl-xilonen/">64,146&nbsp;DPS</a></small></td><td>寝正月初晴 精1 <small>或天光的纺琴 精5，92%</small></td><td>4 翠绿之影 <small>精通 / 精通 / 精通</small></td><td class="n">162%</td></tr>
+</tbody></table>
+
+<h2>雷元素</h2>
+<table><thead><tr><th>角色</th><th>最佳武器</th><th>圣遗物</th><th class="n">元素充能效率</th></tr></thead><tbody>
+<tr><td><a href="../../alyosha-optimizer/">阿罗夏</a> <small><a href="../../teams/tsaritsa-alyosha-danica-odette/">265,357&nbsp;DPS</a></small></td><td>香韵奏者 精1 <small>或寒息 精1，95.3%</small></td><td>4 炉火融炼之心 <small>攻击% / 雷 / 暴击</small></td><td class="n">126%至174%</td></tr>
+<tr><td><a href="../../beidou-optimizer/">北斗</a> <small><a href="../../teams/beidou-fischl-xingqiu-sucrose/">67,411&nbsp;DPS</a></small></td><td>玛海菈的水色 精5 <small>或「究极霸王超级魔剑」 精5，98%</small></td><td>4 烬城勇者绘卷 <small>精通 / 精通 / 精通</small></td><td class="n">152%至206%</td></tr>
+<tr><td><a href="../../clorinde-optimizer/">克洛琳德</a> <small><a href="../../teams/clorinde-columbina-durin-ineffa/">123,591&nbsp;DPS</a></small></td><td>赦罪 精1 <small>或厄水之祸 精5，95.9%</small></td><td>4 谐律异想断章 <small>攻击% / 雷 / 暴击</small></td><td class="n">100%至125%</td></tr>
+<tr><td><a href="../../cyno-optimizer/">赛诺</a> <small><a href="../../teams/cyno-odette-danica-yae-miko/">223,405&nbsp;DPS</a></small></td><td>赤沙之杖 精1 <small>或和璞鸢 精1，91.1%</small></td><td>4 影中沉凝的幻灭 <small>精通 / 精通 / 爆伤</small></td><td class="n">100%至152%</td></tr>
+<tr><td><a href="../../danica-optimizer/">达妮卡</a> <small><a href="../../teams/tsaritsa-yae-miko-danica-odette/">292,868&nbsp;DPS</a></small></td><td>春潮 精1 <small>或狼的末路 精1，92.7%</small></td><td>4 千岩牢固 <small>充能 / 攻击% / 攻击%</small></td><td class="n">142%至161%</td></tr>
+<tr><td><a href="../../dori-optimizer/">多莉</a> <small><a href="../../teams/dori-nahida-furina-yelan/">91,148&nbsp;DPS</a></small></td><td>拾慧铸熔 精5</td><td>4 乐园遗落之花 <small>精通 / 精通 / 精通</small></td><td class="n">119%</td></tr>
+<tr><td><a href="../../electro-traveler-optimizer/">旅行者 (雷元素)</a> <small><a href="../../teams/nahida-xingqiu-yelan-electro-traveler/">88,557&nbsp;DPS</a></small></td><td>西风剑 精5</td><td>4 乐园遗落之花 <small>精通 / 精通 / 精通</small></td><td class="n">194%</td></tr>
+<tr><td><a href="../../fischl-optimizer/">菲谢尔</a> <small><a href="../../teams/flins-fischl-columbina-sucrose/">122,288&nbsp;DPS</a></small></td><td>祭礼弓 精5</td><td>4 纺月的夜歌 <small>攻击% / 雷 / 暴击</small></td><td class="n">106%至147%</td></tr>
+<tr><td><a href="../../flins-optimizer/">菲林斯</a> <small><a href="../../teams/flins-ineffa-columbina-jahoda/">157,805&nbsp;DPS</a></small></td><td>血染荒城 精1 <small>或和璞鸢 精1，95.3%</small></td><td>4 穹境示现之夜 <small>攻击% / 攻击% / 爆伤</small></td><td class="n">107%至121%</td></tr>
+<tr><td><a href="../../iansan-optimizer/">伊安珊</a> <small><a href="../../teams/mavuika-citlali-iansan-xilonen/">153,647&nbsp;DPS</a></small></td><td>香韵奏者 精1 <small>或天空之脊 精1，92.1%</small></td><td>4 烬城勇者绘卷 <small>攻击% / 雷 / 暴击</small></td><td class="n">101%至140%</td></tr>
+<tr><td><a href="../../ineffa-optimizer/">伊涅芙</a> <small><a href="../../teams/flins-ineffa-columbina-jahoda/">157,805&nbsp;DPS</a></small></td><td>支离轮光 精1 <small>或和璞鸢 精1，87.6%</small></td><td>4 晨星与月的晓歌 <small>攻击% / 攻击% / 暴击</small></td><td class="n">100%至109%</td></tr>
+<tr><td><a href="../../keqing-optimizer/">刻晴</a> <small><a href="../../teams/keqing-chevreuse-ororon-mavuika/">91,723&nbsp;DPS</a></small></td><td>蝶变 精1 <small>或星锋剑 精1，95.4%</small></td><td>4 风起之日 <small>攻击% / 雷 / 暴击</small></td><td class="n">100%至102%</td></tr>
+<tr><td><a href="../../kujou-sara-optimizer/">九条裟罗</a> <small><a href="../../teams/raiden-shogun-chevreuse-bennett-kujou-sara/">71,399&nbsp;DPS</a></small></td><td>天空之翼 精1</td><td>4 烬城勇者绘卷 <small>攻击% / 雷 / 暴击</small></td><td class="n">100%至146%</td></tr>
+<tr><td><a href="../../kuki-shinobu-optimizer/">久岐忍</a> <small><a href="../../teams/alhaitham-nahida-kuki-shinobu-furina/">86,978&nbsp;DPS</a></small></td><td>西福斯的月光 精5 <small>或西风剑 精5，98.1%</small></td><td>4 饰金之梦 <small>充能 / 精通 / 精通</small></td><td class="n">154%至204%</td></tr>
+<tr><td><a href="../../lisa-optimizer/">丽莎</a> <small><a href="../../teams/lisa-bennett-chevreuse-fischl/">62,638&nbsp;DPS</a></small></td><td>秘星典谕 精1 <small>或流浪乐章 精5，99.6%</small></td><td>4 烬城勇者绘卷 <small>攻击% / 雷 / 暴击</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../mitya-optimizer/">米提亚</a> <small><a href="../../teams/mitya-odette-yae-miko-valeriy/">211,628&nbsp;DPS</a></small></td><td>秘星典谕 精1 <small>或祭礼残章 精5，98%</small></td><td>2 流浪大地的乐团 + 2 饰金之梦 <small>精通 / 精通 / 暴击</small></td><td class="n">100%至122%</td></tr>
+<tr><td><a href="../../ororon-optimizer/">欧洛伦</a> <small><a href="../../teams/mavuika-bennett-chevreuse-ororon/">132,801&nbsp;DPS</a></small></td><td>冬极白星 精1 <small>或天空之翼 精1，99.9%</small></td><td>4 烬城勇者绘卷 <small>精通 / 雷 / 爆伤</small></td><td class="n">101%至131%</td></tr>
+<tr><td><a href="../../raiden-shogun-optimizer/">雷电将军</a> <small><a href="../../teams/raiden-shogun-columbina-durin-ineffa/">128,431&nbsp;DPS</a></small></td><td>薙草之稻光 精1 <small>或寒息 精1，98.9%</small></td><td>4 纺月的夜歌 <small>攻击% / 雷 / 暴击</small></td><td class="n">155%至231%</td></tr>
+<tr><td><a href="../../razor-optimizer/">雷泽</a> <small><a href="../../teams/razor-chevreuse-durin-nicole/">128,138&nbsp;DPS</a></small></td><td>狼的武功歌 精1 <small>或螭骨剑 精1，91.5%</small></td><td>4 风起之日 <small>攻击% / 雷 / 爆伤</small></td><td class="n">100%至108%</td></tr>
+<tr><td><a href="../../sethos-optimizer/">赛索斯</a> <small><a href="../../teams/sethos-fischl-nahida-xilonen/">88,543&nbsp;DPS</a></small></td><td>猎人之径 精1 <small>或弹弓 精5，96.4%</small></td><td>4 追忆之注连 <small>精通 / 雷 / 爆伤</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../valeriy-optimizer/">瓦列里</a> <small><a href="../../teams/mitya-odette-yae-miko-valeriy/">211,628&nbsp;DPS</a></small></td><td>黑蚀 精1 <small>或风鹰剑 精1，98.5%</small></td><td>4 昔日宗室之仪 <small>攻击% / 攻击% / 攻击%</small></td><td class="n">110%至162%</td></tr>
+<tr><td><a href="../../varesa-optimizer/">瓦雷莎</a> <small><a href="../../teams/varesa-chevreuse-durin-nicole/">117,806&nbsp;DPS</a></small></td><td>鹤鸣余音 精1 <small>或西风秘典 精5，94.3%</small></td><td>4 烬城勇者绘卷 <small>充能 / 雷 / 暴击</small></td><td class="n">100%至128%</td></tr>
+<tr><td><a href="../../yae-miko-optimizer/">八重神子</a> <small><a href="../../teams/tsaritsa-yae-miko-danica-odette/">292,868&nbsp;DPS</a></small></td><td>秘星典谕 精1 <small>或寸心余响 精5，93.5%</small></td><td>4 影中沉凝的幻灭 <small>攻击% / 攻击% / 暴击</small></td><td class="n">100%</td></tr>
+</tbody></table>
+
+<h2>草元素</h2>
+<table><thead><tr><th>角色</th><th>最佳武器</th><th>圣遗物</th><th class="n">元素充能效率</th></tr></thead><tbody>
+<tr><td><a href="../../alhaitham-optimizer/">艾尔海森</a> <small><a href="../../teams/alhaitham-nahida-kuki-shinobu-furina/">86,978&nbsp;DPS</a></small></td><td>裁叶萃光 精1 <small>或黎明神剑 精5，94%</small></td><td>4 逐影猎人 <small>精通 / 草 / 暴击</small></td><td class="n">100%至141%</td></tr>
+<tr><td><a href="../../baizhu-optimizer/">白术</a> <small><a href="../../teams/neuvillette-furina-baizhu-kaedehara-kazuha/">87,490&nbsp;DPS</a></small></td><td>尘光七谕 精1 <small>或试作金珀 精5，95.8%</small></td><td>2 绝缘之旗印 + 2 天之美赐 <small>充能 / 攻击% / 攻击%</small></td><td class="n">146%至252%</td></tr>
+<tr><td><a href="../../collei-optimizer/">柯莱</a> <small><a href="../../teams/nilou-nahida-barbara-collei/">55,089&nbsp;DPS</a></small></td><td>终末嗟叹之诗 精1 <small>或西风猎弓 精5，97.6%</small></td><td>4 深林的记忆 <small>充能 / 草 / 暴击</small></td><td class="n">196%</td></tr>
+<tr><td><a href="../../dendro-traveler-optimizer/">旅行者 (草元素)</a> <small><a href="../../teams/nilou-nahida-sangonomiya-kokomi-dendro-traveler/">64,155&nbsp;DPS</a></small></td><td>西福斯的月光 精5 <small>或西风剑 精5，99.8%</small></td><td>4 深林的记忆 <small>精通 / 精通 / 精通</small></td><td class="n">194%</td></tr>
+<tr><td><a href="../../emilie-optimizer/">艾梅莉埃</a> <small><a href="../../teams/kinich-emilie-nicole-durin/">144,682&nbsp;DPS</a></small></td><td>柔灯挽歌 精1 <small>或和璞鸢 精1，93.4%</small></td><td>4 未竟的遐思 <small>攻击% / 草 / 暴击</small></td><td class="n">100%至111%</td></tr>
+<tr><td><a href="../../kaveh-optimizer/">卡维</a> <small><a href="../../teams/kaveh-nahida-xingqiu-kuki-shinobu/">69,837&nbsp;DPS</a></small></td><td>西风大剑 精5</td><td>4 教官 <small>充能 / 草 / 暴击</small></td><td class="n">203%</td></tr>
+<tr><td><a href="../../kinich-optimizer/">基尼奇</a> <small><a href="../../teams/kinich-emilie-nicole-durin/">144,682&nbsp;DPS</a></small></td><td>狼的武功歌 精1 <small>或螭骨剑 精1，91.6%</small></td><td>4 黑曜秘典 <small>攻击% / 草 / 爆伤</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../kirara-optimizer/">绮良良</a> <small><a href="../../teams/clorinde-fischl-kaedehara-kazuha-kirara/">91,959&nbsp;DPS</a></small></td><td>西风剑 精5</td><td>4 教官 <small>精通 / 草 / 暴击</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../lauma-optimizer/">菈乌玛</a> <small><a href="../../teams/lauma-nilou-columbina-nahida/">129,343&nbsp;DPS</a></small></td><td>纺夜天镜 精1 <small>或天光的纺琴 精5，91.7%</small></td><td>4 穹境示现之夜 <small>精通 / 精通 / 精通</small></td><td class="n">162%至181%</td></tr>
+<tr><td><a href="../../nahida-optimizer/">纳西妲</a> <small><a href="../../teams/nefer-columbina-nahida-lauma/">162,228&nbsp;DPS</a></small></td><td>西风秘典 精5</td><td>4 深林的记忆 <small>精通 / 精通 / 精通</small></td><td class="n">100%至140%</td></tr>
+<tr><td><a href="../../nefer-optimizer/">奈芙尔</a> <small><a href="../../teams/nefer-columbina-nahida-lauma/">162,228&nbsp;DPS</a></small></td><td>西风秘典 精5</td><td>4 穹境示现之夜 <small>精通 / 精通 / 爆伤</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../tighnari-optimizer/">提纳里</a> <small><a href="../../teams/tighnari-furina-kuki-shinobu-nahida/">85,978&nbsp;DPS</a></small></td><td>猎人之径 精1 <small>或天空之翼 精1，93.2%</small></td><td>4 饰金之梦 <small>精通 / 草 / 爆伤</small></td><td class="n">100%至129%</td></tr>
+<tr><td><a href="../../yaoyao-optimizer/">瑶瑶</a> <small><a href="../../teams/alhaitham-raiden-shogun-xingqiu-yaoyao/">84,926&nbsp;DPS</a></small></td><td>寒息 精1</td><td>4 烬城勇者绘卷 <small>攻击% / 草 / 暴击</small></td><td class="n">100%</td></tr>
+</tbody></table>
+
+<h2>冰元素</h2>
+<table><thead><tr><th>角色</th><th>最佳武器</th><th>圣遗物</th><th class="n">元素充能效率</th></tr></thead><tbody>
+<tr><td><a href="../../aloy-optimizer/">埃洛伊</a> <small><a href="../../teams/aloy-escoffier-furina-shenhe/">74,912&nbsp;DPS</a></small></td><td>最初的大魔术 精1 <small>或西风猎弓 精5，97%</small></td><td>4 冰风迷途的勇士 <small>攻击% / 冰 / 爆伤</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../charlotte-optimizer/">夏洛蒂</a> <small><a href="../../teams/wriothesley-escoffier-furina-charlotte/">83,859&nbsp;DPS</a></small></td><td>西风秘典 精5</td><td>4 昔日宗室之仪 <small>攻击% / 冰 / 暴击</small></td><td class="n">194%</td></tr>
+<tr><td><a href="../../chongyun-optimizer/">重云</a> <small><a href="../../teams/chongyun-escoffier-furina-shenhe/">72,631&nbsp;DPS</a></small></td><td>西风大剑 精5</td><td>4 逐影猎人 <small>精通 / 精通 / 爆伤</small></td><td class="n">100%至118%</td></tr>
+<tr><td><a href="../../citlali-optimizer/">茜特菈莉</a> <small><a href="../../teams/mavuika-citlali-iansan-xilonen/">153,647&nbsp;DPS</a></small></td><td>尘光七谕 精1 <small>或讨龙英杰谭 精5，96.8%</small></td><td>4 千岩牢固 <small>攻击% / 冰 / 攻击%</small></td><td class="n">149%至195%</td></tr>
+<tr><td><a href="../../cryo-traveler-optimizer/">旅行者 (冰元素)</a> <small><a href="../../teams/vesna-qiqi-cryo-traveler-faruzan/">147,903&nbsp;DPS</a></small></td><td>西风剑 精5</td><td>4 昔日宗室之仪 <small>攻击% / 精通 / 爆伤</small></td><td class="n">105%至160%</td></tr>
+<tr><td><a href="../../diona-optimizer/">迪奥娜</a> <small><a href="../../teams/alyosha-cryo-traveler-beidou-diona/">65,862&nbsp;DPS</a></small></td><td>西风猎弓 精5</td><td>2 绝缘之旗印 + 2 天之美赐 <small>充能 / 冰 / 暴击</small></td><td class="n">150%至296%</td></tr>
+<tr><td><a href="../../escoffier-optimizer/">爱可菲</a> <small><a href="../../teams/sandrone-yae-miko-odette-escoffier/">217,820&nbsp;DPS</a></small></td><td>西风长枪 精5</td><td>4 千岩牢固 <small>攻击% / 冰 / 暴击</small></td><td class="n">100%至130%</td></tr>
+<tr><td><a href="../../eula-optimizer/">优菈</a> <small><a href="../../teams/eula-furina-shenhe-escoffier/">89,924&nbsp;DPS</a></small></td><td>狼的武功歌 精1 <small>或狼的末路 精1，97.8%</small></td><td>4 逐影猎人 <small>攻击% / 物理 / 爆伤</small></td><td class="n">122%至147%</td></tr>
+<tr><td><a href="../../freminet-optimizer/">菲米尼</a> <small><a href="../../teams/freminet-furina-shenhe-escoffier/">84,847&nbsp;DPS</a></small></td><td>超越之匙 精1 <small>或狼的末路 精1，97.1%</small></td><td>4 逐影猎人 <small>攻击% / 冰 / 爆伤</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../ganyu-optimizer/">甘雨</a> <small><a href="../../teams/ganyu-durin-emilie-nicole/">120,487&nbsp;DPS</a></small></td><td>星鹫赤羽 精1 <small>或阿莫斯之弓 精1，95.8%</small></td><td>4 未竟的遐思 <small>精通 / 冰 / 暴击</small></td><td class="n">100%至110%</td></tr>
+<tr><td><a href="../../kaeya-optimizer/">凯亚</a> <small><a href="../../teams/kaeya-escoffier-furina-shenhe/">87,508&nbsp;DPS</a></small></td><td>蝶变 精1 <small>或海渊终曲 精5，94.4%</small></td><td>4 冰风迷途的勇士 <small>攻击% / 冰 / 爆伤</small></td><td class="n">100%至210%</td></tr>
+<tr><td><a href="../../kamisato-ayaka-optimizer/">神里绫华</a> <small><a href="../../teams/kamisato-ayaka-furina-shenhe-escoffier/">112,401&nbsp;DPS</a></small></td><td>蝶变 精1 <small>或海渊终曲 精5，93.8%</small></td><td>4 冰风迷途的勇士 <small>攻击% / 冰 / 爆伤</small></td><td class="n">105%至111%</td></tr>
+<tr><td><a href="../../layla-optimizer/">莱依拉</a> <small><a href="../../teams/layla-escoffier-furina-shenhe/">75,327&nbsp;DPS</a></small></td><td>静水流涌之辉 精1 <small>或黎明神剑 精5，96%</small></td><td>4 冰风迷途的勇士 <small>生命% / 冰 / 爆伤</small></td><td class="n">100%至116%</td></tr>
+<tr><td><a href="../../lohen-optimizer/">洛恩</a> <small><a href="../../teams/lohen-nicole-durin-prune/">147,071&nbsp;DPS</a></small></td><td>灾悔 精1 <small>或和璞鸢 精1，92.7%</small></td><td>4 风起之日 <small>攻击% / 冰 / 爆伤</small></td><td class="n">100%至110%</td></tr>
+<tr><td><a href="../../mika-optimizer/">米卡</a> <small><a href="../../teams/eula-furina-raiden-shogun-mika/">64,365&nbsp;DPS</a></small></td><td>香韵奏者 精1 <small>或寒息 精1，96.9%</small></td><td>4 海染砗磲 <small>精通 / 精通 / 治疗</small></td><td class="n">100%至142%</td></tr>
+<tr><td><a href="../../odette-optimizer/">奥黛塔</a> <small><a href="../../teams/tsaritsa-yae-miko-danica-odette/">292,868&nbsp;DPS</a></small></td><td>白湖冬羽 精1 <small>或引火之源 精5，96.3%</small></td><td>4 炉火融炼之心 <small>攻击% / 精通 / 暴击</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../qiqi-optimizer/">七七</a> <small><a href="../../teams/vesna-qiqi-cryo-traveler-faruzan/">147,903&nbsp;DPS</a></small></td><td>圣显之钥 精1 <small>或西风剑 精5，97.9%</small></td><td>4 千岩牢固 <small>生命% / 生命% / 生命%</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../rosaria-optimizer/">罗莎莉亚</a> <small><a href="../../teams/mavuika-bennett-citlali-rosaria/">136,759&nbsp;DPS</a></small></td><td>西风长枪 精5</td><td>4 昔日宗室之仪 <small>攻击% / 冰 / 暴击</small></td><td class="n">121%至179%</td></tr>
+<tr><td><a href="../../sandrone-optimizer/">桑多涅</a> <small><a href="../../teams/sandrone-yae-miko-odette-tsaritsa/">257,726&nbsp;DPS</a></small></td><td>超越之匙 精1 <small>或狼的末路 精1，91.6%</small></td><td>4 肇史之遗 <small>攻击% / 攻击% / 爆伤</small></td><td class="n">111%至137%</td></tr>
+<tr><td><a href="../../shenhe-optimizer/">申鹤</a> <small><a href="../../teams/skirk-furina-shenhe-escoffier/">141,389&nbsp;DPS</a></small></td><td>息灾 精1 <small>或寒息 精1，99.6%</small></td><td>4 昔日宗室之仪 <small>充能 / 攻击% / 攻击%</small></td><td class="n">155%至164%</td></tr>
+<tr><td><a href="../../skirk-optimizer/">丝柯克</a> <small><a href="../../teams/skirk-escoffier-furina-vodyanitsa/">169,359&nbsp;DPS</a></small></td><td>苍耀 精1 <small>或星锋剑 精1，83.8%</small></td><td>4 深廊终曲 <small>攻击% / 冰 / 暴击</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../tsaritsa-optimizer/">安娜丝塔夏</a> <small><a href="../../teams/tsaritsa-yae-miko-danica-odette/">292,868&nbsp;DPS</a></small></td><td>银昼 精1 <small>或天空之翼 精1，89.4%</small></td><td>4 影中沉凝的幻灭 <small>攻击% / 攻击% / 暴击</small></td><td class="n">118%至160%</td></tr>
+<tr><td><a href="../../wriothesley-optimizer/">莱欧斯利</a> <small><a href="../../teams/wriothesley-furina-shenhe-escoffier/">105,234&nbsp;DPS</a></small></td><td>溢彩心念 精1 <small>或天空之卷 精1，97.8%</small></td><td>4 冰风迷途的勇士 <small>攻击% / 冰 / 爆伤</small></td><td class="n">100%至121%</td></tr>
+</tbody></table>
+<ul class="chips"><li><a href="../../qingping-optimizer/">青枰</a></li></ul>
+<h2>岩元素</h2>
+<table><thead><tr><th>角色</th><th>最佳武器</th><th>圣遗物</th><th class="n">元素充能效率</th></tr></thead><tbody>
+<tr><td><a href="../../albedo-optimizer/">阿贝多</a> <small><a href="../../teams/arataki-itto-gorou-albedo-zhongli/">60,014&nbsp;DPS</a></small></td><td>有乐御簾切 精1 <small>或辰砂之纺锤 精5，99.3%</small></td><td>4 黄金剧团 <small>防御% / 岩 / 暴击</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../arataki-itto-optimizer/">荒泷一斗</a> <small><a href="../../teams/arataki-itto-xilonen-furina-mavuika/">82,732&nbsp;DPS</a></small></td><td>赤角石溃杵 精1 <small>或螭骨剑 精1，90.4%</small></td><td>4 逐影猎人 <small>防御% / 岩 / 爆伤</small></td><td class="n">106%至119%</td></tr>
+<tr><td><a href="../../chiori-optimizer/">千织</a> <small><a href="../../teams/navia-furina-chiori-xilonen/">68,061&nbsp;DPS</a></small></td><td>有乐御簾切 精1 <small>或狼牙 精1，91.4%</small></td><td>4 华馆梦醒形骸记 <small>防御% / 岩 / 暴击</small></td><td class="n">100%至105%</td></tr>
+<tr><td><a href="../../geo-traveler-optimizer/">旅行者 (岩元素)</a> <small><a href="../../teams/arataki-itto-gorou-zhongli-geo-traveler/">64,510&nbsp;DPS</a></small></td><td>蝶变 精1 <small>或星锋剑 精1，97.9%</small></td><td>4 黄金剧团 <small>攻击% / 岩 / 暴击</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../gorou-optimizer/">五郎</a> <small><a href="../../teams/zibai-gorou-linnea-columbina/">184,838&nbsp;DPS</a></small></td><td>霜结的誓金枝 精1 <small>或霜雪誓约 精5，97.4%</small></td><td>4 教官 <small>防御% / 防御% / 防御%</small></td><td class="n">114%至231%</td></tr>
+<tr><td><a href="../../illuga-optimizer/">叶洛亚</a> <small><a href="../../teams/zibai-illuga-linnea-columbina/">192,634&nbsp;DPS</a></small></td><td>匣里灭辰 精5</td><td>4 教官 <small>精通 / 精通 / 精通</small></td><td class="n">137%至169%</td></tr>
+<tr><td><a href="../../kachina-optimizer/">卡齐娜</a> <small><a href="../../teams/mavuika-citlali-bennett-kachina/">120,225&nbsp;DPS</a></small></td><td>赤沙之杖 精1 <small>或虹的行迹 精5，100%</small></td><td>4 烬城勇者绘卷 <small>防御% / 岩 / 防御%</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../linnea-optimizer/">莉奈娅</a> <small><a href="../../teams/zibai-illuga-linnea-columbina/">192,634&nbsp;DPS</a></small></td><td>霜结的誓金枝 精1 <small>或悬黎千钧 精1，89.6%</small></td><td>4 晨星与月的晓歌 <small>防御% / 防御% / 暴击</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../navia-optimizer/">娜维娅</a> <small><a href="../../teams/navia-xilonen-bennett-furina/">92,817&nbsp;DPS</a></small></td><td>裁断 精1 <small>或螭骨剑 精1，93%</small></td><td>4 逐影猎人 <small>攻击% / 岩 / 爆伤</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../ningguang-optimizer/">凝光</a> <small><a href="../../teams/ningguang-bennett-furina-xilonen/">71,448&nbsp;DPS</a></small></td><td>金流监督 精1 <small>或四风原典 精1，91.8%</small></td><td>4 逐影猎人 <small>攻击% / 岩 / 爆伤</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../noelle-optimizer/">诺艾尔</a> <small><a href="../../teams/noelle-furina-gorou-xilonen/">58,416&nbsp;DPS</a></small></td><td>赤角石溃杵 精1 <small>或螭骨剑 精1，93%</small></td><td>4 逐影猎人 <small>防御% / 岩 / 暴击</small></td><td class="n">102%</td></tr>
+<tr><td><a href="../../xilonen-optimizer/">希诺宁</a> <small><a href="../../teams/mavuika-citlali-iansan-xilonen/">153,647&nbsp;DPS</a></small></td><td>西风剑 精5</td><td>4 悠古的磐岩 <small>防御% / 岩 / 暴击</small></td><td class="n">100%至114%</td></tr>
+<tr><td><a href="../../yun-jin-optimizer/">云堇</a> <small><a href="../../teams/arlecchino-yelan-bennett-yun-jin/">93,333&nbsp;DPS</a></small></td><td>西风长枪 精5</td><td>4 烬城勇者绘卷 <small>充能 / 防御% / 防御%</small></td><td class="n">162%至264%</td></tr>
+<tr><td><a href="../../zhongli-optimizer/">钟离</a> <small><a href="../../teams/zibai-illuga-zhongli-columbina/">164,510&nbsp;DPS</a></small></td><td>寒息 精1</td><td>4 纺月的夜歌 <small>防御% / 防御% / 防御%</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../zibai-optimizer/">兹白</a> <small><a href="../../teams/zibai-illuga-linnea-columbina/">192,634&nbsp;DPS</a></small></td><td>朏魄含光 精1 <small>或黎明神剑 精5，89.5%</small></td><td>4 穹境示现之夜 <small>防御% / 防御% / 暴击</small></td><td class="n">107%至113%</td></tr>
+</tbody></table>
+
+<p class="note">DPS是其最佳队伍的数值。第二把武器是限定祈愿以外最好的，并注明能保留多少DPS。主词条依次为沙、杯、头。元素充能效率是在其所有队伍中通常需要的数值。</p>
+<h2>更多数据</h2>
+<ul>
+<li><a href="../../zh-hans/genshin-dps-ranking/">角色DPS排行</a>：0命、2命、6命以及专武</li>
+<li><a href="../../zh-hans/teams/">192支队伍的DPS</a>：附循环和配装</li>
+<li><a href="../../zh-hans/genshin-energy-recharge/">元素充能效率计算器</a>：附每名角色通常需要的数值</li>
+<li><a href="../../zh-hans/genshin-weapons/">每把武器最适合哪些角色</a></li>
+<li><a href="../../zh-hans/genshin-artifact-sets/">每套圣遗物最适合哪些角色</a></li>
+</ul>
+</main>
+<footer>
+<p><a href="../../zh-hans/optimizers/">全角色配装</a> · <a href="../../zh-hans/teams/">队伍DPS</a> · <a href="../../zh-hans/genshin-dps-ranking/">DPS排行</a> · <a href="../../zh-hans/genshin-weapons/">武器</a> · <a href="../../zh-hans/genshin-artifact-sets/">圣遗物套装</a> · <a href="../../zh-hans/genshin-energy-recharge/">元素充能效率</a> · <a href="../../zh-hans/genshin-dps-calculator/">DPS计算器</a> · <a href="../../mcp/">MCP</a> · <a href="../../faq/">常见问题</a> · <a href="../../privacy/">隐私</a> · <a href="../../terms/">条款</a> · <a href="../../zh-hans/">打开Stellar Optimizer</a></p>
+<p><a href="../../optimizers/" lang="en" hreflang="en">English</a> · <a href="../../de/optimizers/" lang="de" hreflang="de">Deutsch</a> · <a href="../../es/optimizers/" lang="es" hreflang="es">Español</a> · <a href="../../fr/optimizers/" lang="fr" hreflang="fr">Français</a> · <a href="../../id/optimizers/" lang="id" hreflang="id">Bahasa Indonesia</a> · <a href="../../it/optimizers/" lang="it" hreflang="it">Italiano</a> · <a href="../../ja/optimizers/" lang="ja" hreflang="ja">日本語</a> · <a href="../../ko/optimizers/" lang="ko" hreflang="ko">한국어</a> · <a href="../../pt/optimizers/" lang="pt" hreflang="pt">Português</a> · <a href="../../ru/optimizers/" lang="ru" hreflang="ru">Русский</a> · <a href="../../th/optimizers/" lang="th" hreflang="th">ภาษาไทย</a> · <a href="../../tr/optimizers/" lang="tr" hreflang="tr">Türkçe</a> · <a href="../../vi/optimizers/" lang="vi" hreflang="vi">Tiếng Việt</a> · 简体中文 · <a href="../../zh-hant/optimizers/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></p>
+<p>Stellar Optimizer与HoYoverse没有关联，也未获其认可。《原神》及其角色是各自所有者的商标。</p>
+</footer>
+<script>(() => {
+  try {
+    const q = new URLSearchParams(location.search)
+    if (q.get('notrack') === 'off') localStorage.removeItem('stellar-notrack')
+    else if (q.has('notrack')) localStorage.setItem('stellar-notrack', '1')
+    if (localStorage.getItem('stellar-notrack')) return
+  } catch {}
+  if (location.hostname.replace(/^www[.]/, '') !== "gi-beta73.github.io") return
+  const s = document.createElement('script')
+  s.type = 'module'
+  s.src = 'https://static.cloudflareinsights.com/beacon.min.js'
+  s.dataset.cfBeacon = JSON.stringify({ token: "ec971696b247424ca782ce28157bc5af" })
+  document.head.appendChild(s)
+})()</script>
+</body>
+</html>

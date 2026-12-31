@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>원신 전체 캐릭터 빌드: 무기, 성유물, 원충 (7.3)</title>
+<meta name="description" content="원신 7.3 모든 캐릭터의 가장 좋은 무기, 성유물 세트, 주옵션, 원소 충전 효율을 최고 팀의 DPS로 골랐습니다." />
+<meta name="robots" content="noindex, follow" />
+<link rel="canonical" href="https://gi-beta73.github.io/ko/optimizers/" />
+<meta name="theme-color" content="#08080a" />
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Stellar Optimizer" />
+<meta property="og:title" content="원신 전체 캐릭터 빌드: 무기, 성유물, 원충 (7.3)" />
+<meta property="og:description" content="원신 7.3 모든 캐릭터의 가장 좋은 무기, 성유물 세트, 주옵션, 원소 충전 효율을 최고 팀의 DPS로 골랐습니다." />
+<meta property="og:url" content="https://gi-beta73.github.io/ko/optimizers/" />
+<meta property="og:image" content="https://gi-beta73.github.io/og-image.png?v=2" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="원신 전체 캐릭터 빌드: 무기, 성유물, 원충 (7.3)" />
+<meta name="twitter:description" content="원신 7.3 모든 캐릭터의 가장 좋은 무기, 성유물 세트, 주옵션, 원소 충전 효율을 최고 팀의 DPS로 골랐습니다." />
+<meta name="twitter:image" content="https://gi-beta73.github.io/og-image.png?v=2" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gi-beta73.github.io/ko/optimizers/","url":"https://gi-beta73.github.io/ko/optimizers/","name":"원신 전체 캐릭터 빌드: 무기, 성유물, 원충 (7.3)","description":"원신 7.3 모든 캐릭터의 가장 좋은 무기, 성유물 세트, 주옵션, 원소 충전 효율을 최고 팀의 DPS로 골랐습니다.","dateModified":"2026-12-31","inLanguage":"ko","isPartOf":{"@id":"https://gi-beta73.github.io/#website"},"breadcrumb":{"@id":"https://gi-beta73.github.io/ko/optimizers/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://gi-beta73.github.io/ko/optimizers/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Stellar Optimizer","item":"https://gi-beta73.github.io/ko/"},{"@type":"ListItem","position":2,"name":"캐릭터 빌드","item":"https://gi-beta73.github.io/ko/optimizers/"}]},{"@type":"WebSite","@id":"https://gi-beta73.github.io/#website","url":"https://gi-beta73.github.io/","name":"Stellar Optimizer"}]}</script>
+<style>*{box-sizing:border-box}
+body{margin:0;background:#08080a;color:#ece5d8;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:#ece5d8;text-decoration-color:rgba(236,229,216,.35);text-underline-offset:3px}
+header,main,footer{max-width:780px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:10px;height:64px;border-bottom:1px solid #22222a}
+header a{display:flex;align-items:center;gap:10px;color:#ece5d8;text-decoration:none;font-weight:700}
+header img{width:26px;height:26px}
+h1{font-size:2rem;line-height:1.2;margin:32px 0 8px}
+h2{font-size:1.15rem;margin:32px 0 8px}
+h3{font-size:1rem;margin:22px 0 4px}
+code{font:.88em/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+pre{margin:8px 0;padding:10px 14px;border:1px solid #2c2c36;border-radius:10px;background:#101014;white-space:pre-wrap}
+.lead{color:#b8b2a7;font-size:1.05rem}
+.note{color:#8f8a80;font-size:.9rem}
+.badge{display:inline-block;padding:2px 10px;border-radius:999px;background:rgba(236,229,216,.1);color:#ece5d8;font-size:.8rem;font-weight:600}
+.cta{display:inline-block;margin:16px 0;padding:12px 22px;border-radius:10px;background:#ece5d8;color:#121214;font-weight:700;text-decoration:none}
+ul{padding-left:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.chips a{display:inline-block;padding:4px 12px;border:1px solid #2c2c36;border-radius:999px;text-decoration:none;color:#ece5d8}
+.summary{margin:20px 0 4px;padding:6px 20px 10px;border:1px solid #2c2c36;border-radius:12px;background:#101014}
+.summary h2{margin:12px 0 4px}
+.summary dl{display:grid;grid-template-columns:fit-content(45%) 1fr;gap:6px 18px;margin:10px 0}
+.summary dt{color:#8f8a80}
+.summary dd{margin:0}
+table{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:.95rem}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid #1d1d24;vertical-align:top}
+th{color:#8f8a80;font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
+th.n,td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.r{width:2.2em;color:#8f8a80}
+td small{display:block;margin-top:4px;color:#8f8a80}
+th[scope=row]{color:inherit;font-size:inherit;text-transform:none;letter-spacing:0}
+.bar{display:inline-block;height:6px;border-radius:3px;background:#ece5d8;vertical-align:middle;opacity:.6}
+.of{display:inline-block;min-width:3.9em}
+.gear td:first-child{width:32%}
+.gear td:nth-child(2):not(:last-child){width:27%}
+dl.faq dt{margin-top:22px;font-weight:700}
+dl.faq dd{margin:6px 0 0;color:#cfc8bb}
+footer{margin-top:48px;padding:24px 20px 40px;border-top:1px solid #22222a;color:#8f8a80;font-size:.85rem}
+@media(max-width:600px){main{padding:0 16px}table{font-size:.88rem}table:has(th:nth-child(4)){font-size:clamp(.76rem,3.4vw,.88rem)}table:has(th:nth-child(5)){font-size:clamp(.74rem,3.25vw,.88rem)}th,td{padding:7px 3px}th{font-size:.72rem;letter-spacing:0}th.n,td.n{white-space:normal}td.r{width:1.4em}.bar{display:none}.of{min-width:0}html:not([lang=en]) :is(th,td){-webkit-hyphens:auto;hyphens:auto}}
+@media(max-width:380px){th{font-size:.68rem}th,td{padding:7px 2px}}
+@media(max-width:340px){th,td{-webkit-hyphens:auto;hyphens:auto}td{overflow-wrap:anywhere}}</style>
+</head>
+<body>
+<header><a href="../../ko/"><img src="../../favicon.svg" alt="Logo" />Stellar Optimizer</a></header>
+<main>
+<h1>원신 전체 캐릭터 빌드</h1>
+<p class="lead">7.3 버전 캐릭터마다 가장 좋은 무기, 성유물, 원소 충전 효율을 최고 팀의 DPS로 골랐습니다. 한 타씩 계산한 값입니다. 캐릭터 페이지에는 더 많은 팀, 무기, 세트와 운명의 자리 효과가 있습니다.</p>
+<a class="cta" href="../../ko/">내 성유물로 가장 좋은 빌드 찾기</a>
+<h2>신규 및 출시 예정</h2>
+<ul class="chips"><li><a href="../../pingmo-optimizer/">평말</a></li><li><a href="../../qingping-optimizer/">청평</a></li></ul>
+<h2>불 원소</h2>
+<table><thead><tr><th>캐릭터</th><th>추천 무기</th><th>성유물</th><th class="n">원소 충전 효율</th></tr></thead><tbody>
+<tr><td><a href="../../amber-optimizer/">엠버</a> <small><a href="../../teams/amber-bennett-rosaria-zhongli/">46,095&nbsp;DPS</a></small></td><td>여명이 트는 역사 R1 <small>또는 천공의 날개 R1, 98.3%</small></td><td>4 옛 왕실의 의식 <small>공격력% / 불 / 치확</small></td><td class="n">138%</td></tr>
+<tr><td><a href="../../arlecchino-optimizer/">아를레키노</a> <small><a href="../../teams/arlecchino-yelan-xilonen-bennett/">121,873&nbsp;DPS</a></small></td><td>붉은 달의 형상 R1 <small>또는 화박연 R1, 93%</small></td><td>4 조화로운 공상의 단편 <small>공격력% / 원마 / 치확</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../bennett-optimizer/">베넷</a> <small><a href="../../teams/mavuika-citlali-xilonen-bennett/">152,424&nbsp;DPS</a></small></td><td>나비의 우화 R1 <small>또는 매의 검 R1, 99.4%</small></td><td>4 옛 왕실의 의식 <small>원충 / 불 / 치확</small></td><td class="n">179%~218%</td></tr>
+<tr><td><a href="../../chevreuse-optimizer/">슈브르즈</a> <small><a href="../../teams/mavuika-bennett-chevreuse-ororon/">132,801&nbsp;DPS</a></small></td><td>페보니우스 장창 R5</td><td>4 지난날의 노래 <small>HP% / HP% / HP%</small></td><td class="n">124%~181%</td></tr>
+<tr><td><a href="../../dehya-optimizer/">데히야</a> <small><a href="../../teams/dehya-furina-bennett-kaedehara-kazuha/">62,862&nbsp;DPS</a></small></td><td>페보니우스 대검 R5</td><td>4 그림자 사냥꾼 <small>원마 / 불 / 치피</small></td><td class="n">155%</td></tr>
+<tr><td><a href="../../diluc-optimizer/">다이루크</a> <small><a href="../../teams/diluc-bennett-furina-xianyun/">87,655&nbsp;DPS</a></small></td><td>수확의 갈고리 R5 <small>또는 이무기 검 R1, 92.6%</small></td><td>4 긴 밤의 맹세 <small>원마 / 불 / 치피</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../durin-optimizer/">두린</a> <small><a href="../../teams/varka-durin-nicole-prune/">155,393&nbsp;DPS</a></small></td><td>검은 침식 R1 <small>또는 별빛검 R1, 92.5%</small></td><td>4 바람이 시작되는 날 <small>공격력% / 불 / 치피</small></td><td class="n">106%~134%</td></tr>
+<tr><td><a href="../../gaming-optimizer/">가명</a> <small><a href="../../teams/gaming-bennett-furina-xianyun/">97,400&nbsp;DPS</a></small></td><td>수확의 갈고리 R5 <small>또는 이무기 검 R1, 94.1%</small></td><td>4 불타오르는 화염의 마녀 <small>원마 / 불 / 치피</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../hu-tao-optimizer/">호두</a> <small><a href="../../teams/hu-tao-yelan-columbina-ineffa/">131,063&nbsp;DPS</a></small></td><td>호마의 지팡이 R1 <small>또는 용학살창 R5, 92.7%</small></td><td>4 하늘 경계가 드러난 밤 <small>HP% / 불 / 치확</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../klee-optimizer/">클레</a> <small><a href="../../teams/klee-durin-nicole-fischl/">119,356&nbsp;DPS</a></small></td><td>별빛 계시 R1 <small>또는 사풍 원서 R1, 96.6%</small></td><td>4 바람이 시작되는 날 <small>공격력% / 불 / 치확</small></td><td class="n">100%~113%</td></tr>
+<tr><td><a href="../../lyney-optimizer/">리니</a> <small><a href="../../teams/lyney-bennett-chevreuse-fischl/">107,737&nbsp;DPS</a></small></td><td>최초의 대마술 R1 <small>또는 천공의 날개 R1, 88.2%</small></td><td>4 그림자 사냥꾼 <small>공격력% / 불 / 치피</small></td><td class="n">100%~109%</td></tr>
+<tr><td><a href="../../mavuika-optimizer/">마비카</a> <small><a href="../../teams/mavuika-citlali-iansan-xilonen/">153,647&nbsp;DPS</a></small></td><td>타오르는 천 개의 태양 R1 <small>또는 이무기 검 R1, 81.4%</small></td><td>4 흑요석 비전 <small>원마 / 불 / 치피</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../nicole-optimizer/">니콜</a> <small><a href="../../teams/varka-durin-nicole-prune/">155,393&nbsp;DPS</a></small></td><td>일곱빛 계시 R1 <small>또는 천공의 두루마리 R1, 91.8%</small></td><td>4 하늘의 은총 <small>공격력% / 공격력% / 공격력%</small></td><td class="n">100%~156%</td></tr>
+<tr><td><a href="../../pyro-traveler-optimizer/">여행자 (불 원소)</a> <small><a href="../../teams/mualani-pyro-traveler-mona-sucrose/">123,980&nbsp;DPS</a></small></td><td>별빛검 R1</td><td>4 잿더미성 용사의 두루마리 <small>원충 / 공격력% / 치피</small></td><td class="n">183%~190%</td></tr>
+<tr><td><a href="../../thoma-optimizer/">토마</a> <small><a href="../../teams/wriothesley-thoma-bennett-kaedehara-kazuha/">62,118&nbsp;DPS</a></small></td><td>페보니우스 장창 R5</td><td>4 잿더미성 용사의 두루마리 <small>원충 / 불 / 치확</small></td><td class="n">133%~183%</td></tr>
+<tr><td><a href="../../xiangling-optimizer/">향릉</a> <small><a href="../../teams/xiangling-xingqiu-bennett-kaedehara-kazuha/">65,614&nbsp;DPS</a></small></td><td>페보니우스 장창 R5</td><td>4 도금된 꿈 <small>공격력% / 불 / 치확</small></td><td class="n">157%~204%</td></tr>
+<tr><td><a href="../../xinyan-optimizer/">신염</a> <small><a href="../../teams/xinyan-bennett-chevreuse-fischl/">57,788&nbsp;DPS</a></small></td><td>물빛 마카이라 R5 <small>또는 빗물 베기 R5, 97.8%</small></td><td>4 잿더미성 용사의 두루마리 <small>원마 / 원마 / 원마</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../yanfei-optimizer/">연비</a> <small><a href="../../teams/yanfei-bennett-furina-yelan/">73,160&nbsp;DPS</a></small></td><td>별빛 계시 R1 <small>또는 음유시인의 악장 R5, 95.7%</small></td><td>4 그림자 사냥꾼 <small>원마 / 불 / 치확</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../yoimiya-optimizer/">요이미야</a> <small><a href="../../teams/yoimiya-furina-xilonen-yun-jin/">87,519&nbsp;DPS</a></small></td><td>비뢰의 고동 R1 <small>또는 녹슨 활 R5, 97.6%</small></td><td>4 그림자 사냥꾼 <small>원마 / 불 / 치피</small></td><td class="n">100%~128%</td></tr>
+</tbody></table>
+
+<h2>물 원소</h2>
+<table><thead><tr><th>캐릭터</th><th>추천 무기</th><th>성유물</th><th class="n">원소 충전 효율</th></tr></thead><tbody>
+<tr><td><a href="../../aino-optimizer/">아이노</a> <small><a href="../../teams/nefer-aino-nahida-lauma/">132,321&nbsp;DPS</a></small></td><td>숲의 리게일리어 R5</td><td>4 교관 <small>원충 / 물 / 공격력%</small></td><td class="n">137%~196%</td></tr>
+<tr><td><a href="../../barbara-optimizer/">바바라</a> <small><a href="../../teams/nilou-nahida-barbara-collei/">55,089&nbsp;DPS</a></small></td><td>검은 골수의 등불 R5</td><td>4 교관 <small>원마 / 원마 / 원마</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../candace-optimizer/">캔디스</a> <small><a href="../../teams/mualani-candace-mavuika-xilonen/">100,378&nbsp;DPS</a></small></td><td>페보니우스 장창 R5</td><td>4 유구한 반암 <small>HP% / 물 / 치확</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../columbina-optimizer/">콜롬비나</a> <small><a href="../../teams/zibai-illuga-linnea-columbina/">192,634&nbsp;DPS</a></small></td><td>막간의 야상곡 R1 <small>또는 황금 호박 프로토타입 R5, 96%</small></td><td>4 달을 엮는 밤노래 <small>원충 / HP% / 치확</small></td><td class="n">107%~179%</td></tr>
+<tr><td><a href="../../dahlia-optimizer/">달리아</a> <small><a href="../../teams/skirk-escoffier-furina-dahlia/">138,891&nbsp;DPS</a></small></td><td>페보니우스 검 R5</td><td>4 옛 왕실의 의식 <small>공격력% / 물 / 치확</small></td><td class="n">187%</td></tr>
+<tr><td><a href="../../furina-optimizer/">푸리나</a> <small><a href="../../teams/skirk-escoffier-furina-vodyanitsa/">169,359&nbsp;DPS</a></small></td><td>페보니우스 검 R5</td><td>4 잿더미성 용사의 두루마리 <small>HP% / 물 / 치확</small></td><td class="n">138%~188%</td></tr>
+<tr><td><a href="../../hydro-traveler-optimizer/">여행자 (물 원소)</a> <small><a href="../../teams/hydro-traveler-furina-yelan-xilonen/">69,471&nbsp;DPS</a></small></td><td>나비의 우화 R1 <small>또는 별빛검 R1, 99.4%</small></td><td>4 유구한 반암 <small>공격력% / 공격력% / 치확</small></td><td class="n">137%</td></tr>
+<tr><td><a href="../../kamisato-ayato-optimizer/">카미사토 아야토</a> <small><a href="../../teams/kamisato-ayato-furina-kaedehara-kazuha-xilonen/">67,984&nbsp;DPS</a></small></td><td>반암결록 R1 <small>또는 해연의 피날레 R5, 93.9%</small></td><td>4 그림자 사냥꾼 <small>공격력% / 물 / 치피</small></td><td class="n">100%~145%</td></tr>
+<tr><td><a href="../../mona-optimizer/">모나</a> <small><a href="../../teams/mualani-mona-sucrose-mavuika/">152,552&nbsp;DPS</a></small></td><td>페보니우스 비전 R5</td><td>4 하늘의 은총 <small>공격력% / 공격력% / 치확</small></td><td class="n">207%~230%</td></tr>
+<tr><td><a href="../../mualani-optimizer/">말라니</a> <small><a href="../../teams/mualani-mona-sucrose-mavuika/">152,552&nbsp;DPS</a></small></td><td>서핑 타임 R1 <small>또는 음유시인의 악장 R5, 88.6%</small></td><td>4 흑요석 비전 <small>HP% / HP% / 치피</small></td><td class="n">100%~117%</td></tr>
+<tr><td><a href="../../neuvillette-optimizer/">느비예트</a> <small><a href="../../teams/neuvillette-columbina-ineffa-lauma/">132,280&nbsp;DPS</a></small></td><td>영원히 샘솟는 법전 R1 <small>또는 제사의 옥 R1, 94%</small></td><td>4 그림자 사냥꾼 <small>HP% / 물 / 치확</small></td><td class="n">100%~107%</td></tr>
+<tr><td><a href="../../nilou-optimizer/">닐루</a> <small><a href="../../teams/lauma-nilou-columbina-nahida/">129,343&nbsp;DPS</a></small></td><td>성현의 열쇠 R1 <small>또는 원목 검 R5, 90.2%</small></td><td>4 달을 엮는 밤노래 <small>HP% / HP% / HP%</small></td><td class="n">133%~181%</td></tr>
+<tr><td><a href="../../sangonomiya-kokomi-optimizer/">산고노미야 코코미</a> <small><a href="../../teams/sangonomiya-kokomi-furina-yelan-kaedehara-kazuha/">80,726&nbsp;DPS</a></small></td><td>파도의 찬송가 R1 <small>또는 푸른 문양 뿔잔 R5, 97.1%</small></td><td>4 바다에 물든 거대 조개 <small>HP% / 물 / 치유</small></td><td class="n">137%~166%</td></tr>
+<tr><td><a href="../../sigewinne-optimizer/">시그윈</a> <small><a href="../../teams/sigewinne-furina-yelan-xilonen/">82,245&nbsp;DPS</a></small></td><td>심금을 울리는 하얀 비 R1 <small>또는 침묵의 사격 R5, 97.9%</small></td><td>4 바다에 물든 거대 조개 <small>HP% / HP% / HP%</small></td><td class="n">100%~107%</td></tr>
+<tr><td><a href="../../tartaglia-optimizer/">타르탈리아</a> <small><a href="../../teams/tartaglia-xiangling-furina-bennett/">63,912&nbsp;DPS</a></small></td><td>최초의 대마술 R1 <small>또는 천공의 날개 R1, 99%</small></td><td>4 그림자 사냥꾼 <small>공격력% / 물 / 치확</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../vodyanitsa-optimizer/">보댜니차</a> <small><a href="../../teams/vesna-tsaritsa-odette-vodyanitsa/">249,176&nbsp;DPS</a></small></td><td>파도의 찬송가 R1 <small>또는 드래곤 슬레이어 영웅담 R5, 91.8%</small></td><td>4 견고한 천암 <small>HP% / HP% / HP%</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../xingqiu-optimizer/">행추</a> <small><a href="../../teams/nahida-xingqiu-yelan-electro-traveler/">88,557&nbsp;DPS</a></small></td><td>반암결록 R1 <small>또는 용의 포효 R5, 97.6%</small></td><td>4 절연의 기치 <small>공격력% / 물 / 치피</small></td><td class="n">153%~182%</td></tr>
+<tr><td><a href="../../yelan-optimizer/">야란</a> <small><a href="../../teams/skirk-escoffier-furina-yelan/">156,482&nbsp;DPS</a></small></td><td>페보니우스 활 R5</td><td>4 옛 왕실의 의식 <small>HP% / 물 / 치피</small></td><td class="n">157%~209%</td></tr>
+</tbody></table>
+<ul class="chips"><li><a href="../../pingmo-optimizer/">평말</a></li></ul>
+<h2>바람 원소</h2>
+<table><thead><tr><th>캐릭터</th><th>추천 무기</th><th>성유물</th><th class="n">원소 충전 효율</th></tr></thead><tbody>
+<tr><td><a href="../../anemo-traveler-optimizer/">여행자 (바람 원소)</a> <small><a href="../../teams/kamisato-ayaka-sangonomiya-kokomi-shenhe-anemo-traveler/">60,320&nbsp;DPS</a></small></td><td>페보니우스 검 R5</td><td>4 청록색 그림자 <small>공격력% / 바람 / 치확</small></td><td class="n">179%</td></tr>
+<tr><td><a href="../../chasca-optimizer/">차스카</a> <small><a href="../../teams/chasca-ineffa-columbina-mavuika/">120,882&nbsp;DPS</a></small></td><td>붉은 깃 별독수리 R1 <small>또는 천공의 날개 R1, 93.7%</small></td><td>4 청록색 그림자 <small>공격력% / 공격력% / 치확</small></td><td class="n">100%~115%</td></tr>
+<tr><td><a href="../../faruzan-optimizer/">파루잔</a> <small><a href="../../teams/vesna-odette-faruzan-vodyanitsa/">191,982&nbsp;DPS</a></small></td><td>종말 탄식의 노래 R1 <small>또는 페보니우스 활 R5, 93.8%</small></td><td>4 용광로가 빚은 심장 <small>원충 / 바람 / 치확</small></td><td class="n">187%~219%</td></tr>
+<tr><td><a href="../../ifa-optimizer/">이파</a> <small><a href="../../teams/ifa-columbina-ineffa-ororon/">111,847&nbsp;DPS</a></small></td><td>떠오르는 천일 밤의 꿈 R1 <small>또는 하쿠신의 고리 R5, 98.1%</small></td><td>4 청록색 그림자 <small>원마 / 원마 / 원마</small></td><td class="n">150%</td></tr>
+<tr><td><a href="../../jahoda-optimizer/">야호다</a> <small><a href="../../teams/flins-ineffa-columbina-jahoda/">157,805&nbsp;DPS</a></small></td><td>페보니우스 활 R5</td><td>4 청록색 그림자 <small>공격력% / 공격력% / 치확</small></td><td class="n">185%</td></tr>
+<tr><td><a href="../../jean-optimizer/">진</a> <small><a href="../../teams/raiden-shogun-furina-yelan-jean/">77,768&nbsp;DPS</a></small></td><td>페보니우스 검 R5</td><td>4 청록색 그림자 <small>공격력% / 바람 / 치확</small></td><td class="n">220%</td></tr>
+<tr><td><a href="../../kaedehara-kazuha-optimizer/">카에데하라 카즈하</a> <small><a href="../../teams/neuvillette-columbina-ineffa-kaedehara-kazuha/">130,138&nbsp;DPS</a></small></td><td>크시포스의 달빛 R5 <small>또는 페보니우스 검 R5, 99.2%</small></td><td>4 청록색 그림자 <small>원마 / 원마 / 원마</small></td><td class="n">140%~170%</td></tr>
+<tr><td><a href="../../lan-yan-optimizer/">남연</a> <small><a href="../../teams/arlecchino-yelan-bennett-lan-yan/">105,293&nbsp;DPS</a></small></td><td>페보니우스 비전 R5</td><td>4 청록색 그림자 <small>원충 / 바람 / 치확</small></td><td class="n">218%</td></tr>
+<tr><td><a href="../../lynette-optimizer/">리넷</a> <small><a href="../../teams/neuvillette-furina-lynette-xilonen/">90,950&nbsp;DPS</a></small></td><td>오래된 자유의 서약 R1 <small>또는 별빛검 R1, 99.3%</small></td><td>4 청록색 그림자 <small>공격력% / 공격력% / 치확</small></td><td class="n">113%</td></tr>
+<tr><td><a href="../../prune-optimizer/">프루네</a> <small><a href="../../teams/varka-durin-nicole-prune/">155,393&nbsp;DPS</a></small></td><td>빛나는 마음 R1 <small>또는 천공의 두루마리 R1, 99.7%</small></td><td>4 청록색 그림자 <small>원충 / 공격력% / 치확</small></td><td class="n">186%~248%</td></tr>
+<tr><td><a href="../../sayu-optimizer/">사유</a> <small><a href="../../teams/yae-miko-fischl-nahida-sayu/">74,865&nbsp;DPS</a></small></td><td>물빛 마카이라 R5 <small>또는 숲의 리게일리어 R5, 97.7%</small></td><td>4 청록색 그림자 <small>원마 / 원마 / 원마</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../shikanoin-heizou-optimizer/">시카노인 헤이조</a> <small><a href="../../teams/shikanoin-heizou-fischl-yae-miko-yelan/">56,338&nbsp;DPS</a></small></td><td>제례의 악장 R5</td><td>4 청록색 그림자 <small>공격력% / 바람 / 치확</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../sucrose-optimizer/">설탕</a> <small><a href="../../teams/mitya-odette-valeriy-sucrose/">196,406&nbsp;DPS</a></small></td><td>떠오르는 천일 밤의 꿈 R1 <small>또는 검은 골수의 등불 R5, 95.7%</small></td><td>4 청록색 그림자 <small>원마 / 원마 / 원마</small></td><td class="n">147%~177%</td></tr>
+<tr><td><a href="../../varka-optimizer/">바르카</a> <small><a href="../../teams/varka-durin-nicole-prune/">155,393&nbsp;DPS</a></small></td><td>늑대의 무용담 R1 <small>또는 이무기 검 R1, 87.3%</small></td><td>4 바람이 시작되는 날 <small>공격력% / 공격력% / 치피</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../venti-optimizer/">벤티</a> <small><a href="../../teams/venti-faruzan-bennett-durin/">110,165&nbsp;DPS</a></small></td><td>여명이 트는 역사 R1 <small>또는 천공의 날개 R1, 90.7%</small></td><td>4 바람이 시작되는 날 <small>공격력% / 바람 / 치확</small></td><td class="n">128%~200%</td></tr>
+<tr><td><a href="../../vesna-optimizer/">베스나</a> <small><a href="../../teams/vesna-tsaritsa-odette-vodyanitsa/">249,176&nbsp;DPS</a></small></td><td>나비의 우화 R1 <small>또는 불꽃의 인도자 R5, 86.2%</small></td><td>4 핏빛 증표 <small>공격력% / 공격력% / 치피</small></td><td class="n">100%~122%</td></tr>
+<tr><td><a href="../../wanderer-optimizer/">방랑자</a> <small><a href="../../teams/wanderer-faruzan-durin-nicole/">107,826&nbsp;DPS</a></small></td><td>별빛 계시 R1 <small>또는 사풍 원서 R1, 98.5%</small></td><td>4 모래 위 누각의 역사 <small>공격력% / 바람 / 치확</small></td><td class="n">100%~110%</td></tr>
+<tr><td><a href="../../xianyun-optimizer/">한운</a> <small><a href="../../teams/hu-tao-furina-yelan-xianyun/">109,604&nbsp;DPS</a></small></td><td>학의 여음 R1 <small>또는 페보니우스 비전 R5, 92.4%</small></td><td>4 청록색 그림자 <small>원충 / 공격력% / 공격력%</small></td><td class="n">119%~234%</td></tr>
+<tr><td><a href="../../xiao-optimizer/">소</a> <small><a href="../../teams/xiao-faruzan-durin-nicole/">113,277&nbsp;DPS</a></small></td><td>호마의 지팡이 R1 <small>또는 화박연 R1, 96.5%</small></td><td>4 긴 밤의 맹세 <small>원충 / 공격력% / 치확</small></td><td class="n">110%~156%</td></tr>
+<tr><td><a href="../../yumemizuki-mizuki-optimizer/">유메미즈키 미즈키</a> <small><a href="../../teams/yumemizuki-mizuki-furina-fischl-xilonen/">64,146&nbsp;DPS</a></small></td><td>나른한 새해 R1 <small>또는 금빛 류트 R5, 92%</small></td><td>4 청록색 그림자 <small>원마 / 원마 / 원마</small></td><td class="n">162%</td></tr>
+</tbody></table>
+
+<h2>번개 원소</h2>
+<table><thead><tr><th>캐릭터</th><th>추천 무기</th><th>성유물</th><th class="n">원소 충전 효율</th></tr></thead><tbody>
+<tr><td><a href="../../alyosha-optimizer/">알료샤</a> <small><a href="../../teams/tsaritsa-alyosha-danica-odette/">265,357&nbsp;DPS</a></small></td><td>맛의 지휘자 R1 <small>또는 서리 숨결 R1, 95.3%</small></td><td>4 용광로가 빚은 심장 <small>공격력% / 번개 / 치확</small></td><td class="n">126%~174%</td></tr>
+<tr><td><a href="../../beidou-optimizer/">북두</a> <small><a href="../../teams/beidou-fischl-xingqiu-sucrose/">67,411&nbsp;DPS</a></small></td><td>물빛 마카이라 R5 <small>또는 「슈퍼 울트라 패왕 마검」 R5, 98%</small></td><td>4 잿더미성 용사의 두루마리 <small>원마 / 원마 / 원마</small></td><td class="n">152%~206%</td></tr>
+<tr><td><a href="../../clorinde-optimizer/">클로린드</a> <small><a href="../../teams/clorinde-columbina-durin-ineffa/">123,591&nbsp;DPS</a></small></td><td>사면 R1 <small>또는 에슈의 재앙 R5, 95.9%</small></td><td>4 조화로운 공상의 단편 <small>공격력% / 번개 / 치확</small></td><td class="n">100%~125%</td></tr>
+<tr><td><a href="../../cyno-optimizer/">사이노</a> <small><a href="../../teams/cyno-odette-danica-yae-miko/">223,405&nbsp;DPS</a></small></td><td>적색 사막의 지팡이 R1 <small>또는 화박연 R1, 91.1%</small></td><td>4 그림자 속 산산조각 난 꿈 <small>원마 / 원마 / 치피</small></td><td class="n">100%~152%</td></tr>
+<tr><td><a href="../../danica-optimizer/">다니카</a> <small><a href="../../teams/tsaritsa-yae-miko-danica-odette/">292,868&nbsp;DPS</a></small></td><td>봄의 파도 R1 <small>또는 늑대의 말로 R1, 92.7%</small></td><td>4 견고한 천암 <small>원충 / 공격력% / 공격력%</small></td><td class="n">142%~161%</td></tr>
+<tr><td><a href="../../dori-optimizer/">도리</a> <small><a href="../../teams/dori-nahida-furina-yelan/">91,148&nbsp;DPS</a></small></td><td>불로 벼린 지혜 R5</td><td>4 잃어버린 낙원의 꽃 <small>원마 / 원마 / 원마</small></td><td class="n">119%</td></tr>
+<tr><td><a href="../../electro-traveler-optimizer/">여행자 (번개 원소)</a> <small><a href="../../teams/nahida-xingqiu-yelan-electro-traveler/">88,557&nbsp;DPS</a></small></td><td>페보니우스 검 R5</td><td>4 잃어버린 낙원의 꽃 <small>원마 / 원마 / 원마</small></td><td class="n">194%</td></tr>
+<tr><td><a href="../../fischl-optimizer/">피슬</a> <small><a href="../../teams/flins-fischl-columbina-sucrose/">122,288&nbsp;DPS</a></small></td><td>제례활 R5</td><td>4 달을 엮는 밤노래 <small>공격력% / 번개 / 치확</small></td><td class="n">106%~147%</td></tr>
+<tr><td><a href="../../flins-optimizer/">플린스</a> <small><a href="../../teams/flins-ineffa-columbina-jahoda/">157,805&nbsp;DPS</a></small></td><td>피로 물든 성 R1 <small>또는 화박연 R1, 95.3%</small></td><td>4 하늘 경계가 드러난 밤 <small>공격력% / 공격력% / 치피</small></td><td class="n">107%~121%</td></tr>
+<tr><td><a href="../../iansan-optimizer/">얀사</a> <small><a href="../../teams/mavuika-citlali-iansan-xilonen/">153,647&nbsp;DPS</a></small></td><td>맛의 지휘자 R1 <small>또는 천공의 마루 R1, 92.1%</small></td><td>4 잿더미성 용사의 두루마리 <small>공격력% / 번개 / 치확</small></td><td class="n">101%~140%</td></tr>
+<tr><td><a href="../../ineffa-optimizer/">이네파</a> <small><a href="../../teams/flins-ineffa-columbina-jahoda/">157,805&nbsp;DPS</a></small></td><td>파멸의 빛고리 R1 <small>또는 화박연 R1, 87.6%</small></td><td>4 샛별과 달의 여명 <small>공격력% / 공격력% / 치확</small></td><td class="n">100%~109%</td></tr>
+<tr><td><a href="../../keqing-optimizer/">각청</a> <small><a href="../../teams/keqing-chevreuse-ororon-mavuika/">91,723&nbsp;DPS</a></small></td><td>나비의 우화 R1 <small>또는 별빛검 R1, 95.4%</small></td><td>4 바람이 시작되는 날 <small>공격력% / 번개 / 치확</small></td><td class="n">100%~102%</td></tr>
+<tr><td><a href="../../kujou-sara-optimizer/">쿠죠 사라</a> <small><a href="../../teams/raiden-shogun-chevreuse-bennett-kujou-sara/">71,399&nbsp;DPS</a></small></td><td>천공의 날개 R1</td><td>4 잿더미성 용사의 두루마리 <small>공격력% / 번개 / 치확</small></td><td class="n">100%~146%</td></tr>
+<tr><td><a href="../../kuki-shinobu-optimizer/">쿠키 시노부</a> <small><a href="../../teams/alhaitham-nahida-kuki-shinobu-furina/">86,978&nbsp;DPS</a></small></td><td>크시포스의 달빛 R5 <small>또는 페보니우스 검 R5, 98.1%</small></td><td>4 도금된 꿈 <small>원충 / 원마 / 원마</small></td><td class="n">154%~204%</td></tr>
+<tr><td><a href="../../lisa-optimizer/">리사</a> <small><a href="../../teams/lisa-bennett-chevreuse-fischl/">62,638&nbsp;DPS</a></small></td><td>별빛 계시 R1 <small>또는 음유시인의 악장 R5, 99.6%</small></td><td>4 잿더미성 용사의 두루마리 <small>공격력% / 번개 / 치확</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../mitya-optimizer/">미탸</a> <small><a href="../../teams/mitya-odette-yae-miko-valeriy/">211,628&nbsp;DPS</a></small></td><td>별빛 계시 R1 <small>또는 제례의 악장 R5, 98%</small></td><td>2 대지를 유랑하는 악단 + 2 도금된 꿈 <small>원마 / 원마 / 치확</small></td><td class="n">100%~122%</td></tr>
+<tr><td><a href="../../ororon-optimizer/">올로룬</a> <small><a href="../../teams/mavuika-bennett-chevreuse-ororon/">132,801&nbsp;DPS</a></small></td><td>극지의 별 R1 <small>또는 천공의 날개 R1, 99.9%</small></td><td>4 잿더미성 용사의 두루마리 <small>원마 / 번개 / 치피</small></td><td class="n">101%~131%</td></tr>
+<tr><td><a href="../../raiden-shogun-optimizer/">라이덴 쇼군</a> <small><a href="../../teams/raiden-shogun-columbina-durin-ineffa/">128,431&nbsp;DPS</a></small></td><td>예초의 번개 R1 <small>또는 서리 숨결 R1, 98.9%</small></td><td>4 달을 엮는 밤노래 <small>공격력% / 번개 / 치확</small></td><td class="n">155%~231%</td></tr>
+<tr><td><a href="../../razor-optimizer/">레이저</a> <small><a href="../../teams/razor-chevreuse-durin-nicole/">128,138&nbsp;DPS</a></small></td><td>늑대의 무용담 R1 <small>또는 이무기 검 R1, 91.5%</small></td><td>4 바람이 시작되는 날 <small>공격력% / 번개 / 치피</small></td><td class="n">100%~108%</td></tr>
+<tr><td><a href="../../sethos-optimizer/">세토스</a> <small><a href="../../teams/sethos-fischl-nahida-xilonen/">88,543&nbsp;DPS</a></small></td><td>사냥꾼의 길 R1 <small>또는 탄궁 R5, 96.4%</small></td><td>4 추억의 시메나와 <small>원마 / 번개 / 치피</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../valeriy-optimizer/">발레리</a> <small><a href="../../teams/mitya-odette-yae-miko-valeriy/">211,628&nbsp;DPS</a></small></td><td>검은 침식 R1 <small>또는 매의 검 R1, 98.5%</small></td><td>4 옛 왕실의 의식 <small>공격력% / 공격력% / 공격력%</small></td><td class="n">110%~162%</td></tr>
+<tr><td><a href="../../varesa-optimizer/">바레사</a> <small><a href="../../teams/varesa-chevreuse-durin-nicole/">117,806&nbsp;DPS</a></small></td><td>학의 여음 R1 <small>또는 페보니우스 비전 R5, 94.3%</small></td><td>4 잿더미성 용사의 두루마리 <small>원충 / 번개 / 치확</small></td><td class="n">100%~128%</td></tr>
+<tr><td><a href="../../yae-miko-optimizer/">야에 미코</a> <small><a href="../../teams/tsaritsa-yae-miko-danica-odette/">292,868&nbsp;DPS</a></small></td><td>별빛 계시 R1 <small>또는 충성의 메아리 R5, 93.5%</small></td><td>4 그림자 속 산산조각 난 꿈 <small>공격력% / 공격력% / 치확</small></td><td class="n">100%</td></tr>
+</tbody></table>
+
+<h2>풀 원소</h2>
+<table><thead><tr><th>캐릭터</th><th>추천 무기</th><th>성유물</th><th class="n">원소 충전 효율</th></tr></thead><tbody>
+<tr><td><a href="../../alhaitham-optimizer/">알하이탐</a> <small><a href="../../teams/alhaitham-nahida-kuki-shinobu-furina/">86,978&nbsp;DPS</a></small></td><td>잎을 가르는 빛 R1 <small>또는 여명신검 R5, 94%</small></td><td>4 그림자 사냥꾼 <small>원마 / 풀 / 치확</small></td><td class="n">100%~141%</td></tr>
+<tr><td><a href="../../baizhu-optimizer/">백출</a> <small><a href="../../teams/neuvillette-furina-baizhu-kaedehara-kazuha/">87,490&nbsp;DPS</a></small></td><td>일곱빛 계시 R1 <small>또는 황금 호박 프로토타입 R5, 95.8%</small></td><td>2 절연의 기치 + 2 하늘의 은총 <small>원충 / 공격력% / 공격력%</small></td><td class="n">146%~252%</td></tr>
+<tr><td><a href="../../collei-optimizer/">콜레이</a> <small><a href="../../teams/nilou-nahida-barbara-collei/">55,089&nbsp;DPS</a></small></td><td>종말 탄식의 노래 R1 <small>또는 페보니우스 활 R5, 97.6%</small></td><td>4 숲의 기억 <small>원충 / 풀 / 치확</small></td><td class="n">196%</td></tr>
+<tr><td><a href="../../dendro-traveler-optimizer/">여행자 (풀 원소)</a> <small><a href="../../teams/nilou-nahida-sangonomiya-kokomi-dendro-traveler/">64,155&nbsp;DPS</a></small></td><td>크시포스의 달빛 R5 <small>또는 페보니우스 검 R5, 99.8%</small></td><td>4 숲의 기억 <small>원마 / 원마 / 원마</small></td><td class="n">194%</td></tr>
+<tr><td><a href="../../emilie-optimizer/">에밀리</a> <small><a href="../../teams/kinich-emilie-nicole-durin/">144,682&nbsp;DPS</a></small></td><td>등방울꽃의 애가 R1 <small>또는 화박연 R1, 93.4%</small></td><td>4 미완의 몽상 <small>공격력% / 풀 / 치확</small></td><td class="n">100%~111%</td></tr>
+<tr><td><a href="../../kaveh-optimizer/">카베</a> <small><a href="../../teams/kaveh-nahida-xingqiu-kuki-shinobu/">69,837&nbsp;DPS</a></small></td><td>페보니우스 대검 R5</td><td>4 교관 <small>원충 / 풀 / 치확</small></td><td class="n">203%</td></tr>
+<tr><td><a href="../../kinich-optimizer/">키니치</a> <small><a href="../../teams/kinich-emilie-nicole-durin/">144,682&nbsp;DPS</a></small></td><td>늑대의 무용담 R1 <small>또는 이무기 검 R1, 91.6%</small></td><td>4 흑요석 비전 <small>공격력% / 풀 / 치피</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../kirara-optimizer/">키라라</a> <small><a href="../../teams/clorinde-fischl-kaedehara-kazuha-kirara/">91,959&nbsp;DPS</a></small></td><td>페보니우스 검 R5</td><td>4 교관 <small>원마 / 풀 / 치확</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../lauma-optimizer/">라우마</a> <small><a href="../../teams/lauma-nilou-columbina-nahida/">129,343&nbsp;DPS</a></small></td><td>밤을 엮는 거울 R1 <small>또는 금빛 류트 R5, 91.7%</small></td><td>4 하늘 경계가 드러난 밤 <small>원마 / 원마 / 원마</small></td><td class="n">162%~181%</td></tr>
+<tr><td><a href="../../nahida-optimizer/">나히다</a> <small><a href="../../teams/nefer-columbina-nahida-lauma/">162,228&nbsp;DPS</a></small></td><td>페보니우스 비전 R5</td><td>4 숲의 기억 <small>원마 / 원마 / 원마</small></td><td class="n">100%~140%</td></tr>
+<tr><td><a href="../../nefer-optimizer/">네페르</a> <small><a href="../../teams/nefer-columbina-nahida-lauma/">162,228&nbsp;DPS</a></small></td><td>페보니우스 비전 R5</td><td>4 하늘 경계가 드러난 밤 <small>원마 / 원마 / 치피</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../tighnari-optimizer/">타이나리</a> <small><a href="../../teams/tighnari-furina-kuki-shinobu-nahida/">85,978&nbsp;DPS</a></small></td><td>사냥꾼의 길 R1 <small>또는 천공의 날개 R1, 93.2%</small></td><td>4 도금된 꿈 <small>원마 / 풀 / 치피</small></td><td class="n">100%~129%</td></tr>
+<tr><td><a href="../../yaoyao-optimizer/">요요</a> <small><a href="../../teams/alhaitham-raiden-shogun-xingqiu-yaoyao/">84,926&nbsp;DPS</a></small></td><td>서리 숨결 R1</td><td>4 잿더미성 용사의 두루마리 <small>공격력% / 풀 / 치확</small></td><td class="n">100%</td></tr>
+</tbody></table>
+
+<h2>얼음 원소</h2>
+<table><thead><tr><th>캐릭터</th><th>추천 무기</th><th>성유물</th><th class="n">원소 충전 효율</th></tr></thead><tbody>
+<tr><td><a href="../../aloy-optimizer/">에일로이</a> <small><a href="../../teams/aloy-escoffier-furina-shenhe/">74,912&nbsp;DPS</a></small></td><td>최초의 대마술 R1 <small>또는 페보니우스 활 R5, 97%</small></td><td>4 얼음바람 속에서 길잃은 용사 <small>공격력% / 얼음 / 치피</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../charlotte-optimizer/">샤를로트</a> <small><a href="../../teams/wriothesley-escoffier-furina-charlotte/">83,859&nbsp;DPS</a></small></td><td>페보니우스 비전 R5</td><td>4 옛 왕실의 의식 <small>공격력% / 얼음 / 치확</small></td><td class="n">194%</td></tr>
+<tr><td><a href="../../chongyun-optimizer/">중운</a> <small><a href="../../teams/chongyun-escoffier-furina-shenhe/">72,631&nbsp;DPS</a></small></td><td>페보니우스 대검 R5</td><td>4 그림자 사냥꾼 <small>원마 / 원마 / 치피</small></td><td class="n">100%~118%</td></tr>
+<tr><td><a href="../../citlali-optimizer/">시틀라리</a> <small><a href="../../teams/mavuika-citlali-iansan-xilonen/">153,647&nbsp;DPS</a></small></td><td>일곱빛 계시 R1 <small>또는 드래곤 슬레이어 영웅담 R5, 96.8%</small></td><td>4 견고한 천암 <small>공격력% / 얼음 / 공격력%</small></td><td class="n">149%~195%</td></tr>
+<tr><td><a href="../../cryo-traveler-optimizer/">여행자 (얼음 원소)</a> <small><a href="../../teams/vesna-qiqi-cryo-traveler-faruzan/">147,903&nbsp;DPS</a></small></td><td>페보니우스 검 R5</td><td>4 옛 왕실의 의식 <small>공격력% / 원마 / 치피</small></td><td class="n">105%~160%</td></tr>
+<tr><td><a href="../../diona-optimizer/">디오나</a> <small><a href="../../teams/alyosha-cryo-traveler-beidou-diona/">65,862&nbsp;DPS</a></small></td><td>페보니우스 활 R5</td><td>2 절연의 기치 + 2 하늘의 은총 <small>원충 / 얼음 / 치확</small></td><td class="n">150%~296%</td></tr>
+<tr><td><a href="../../escoffier-optimizer/">에스코피에</a> <small><a href="../../teams/sandrone-yae-miko-odette-escoffier/">217,820&nbsp;DPS</a></small></td><td>페보니우스 장창 R5</td><td>4 견고한 천암 <small>공격력% / 얼음 / 치확</small></td><td class="n">100%~130%</td></tr>
+<tr><td><a href="../../eula-optimizer/">유라</a> <small><a href="../../teams/eula-furina-shenhe-escoffier/">89,924&nbsp;DPS</a></small></td><td>늑대의 무용담 R1 <small>또는 늑대의 말로 R1, 97.8%</small></td><td>4 그림자 사냥꾼 <small>공격력% / 물리 / 치피</small></td><td class="n">122%~147%</td></tr>
+<tr><td><a href="../../freminet-optimizer/">프레미네</a> <small><a href="../../teams/freminet-furina-shenhe-escoffier/">84,847&nbsp;DPS</a></small></td><td>초월의 열쇠 R1 <small>또는 늑대의 말로 R1, 97.1%</small></td><td>4 그림자 사냥꾼 <small>공격력% / 얼음 / 치피</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../ganyu-optimizer/">감우</a> <small><a href="../../teams/ganyu-durin-emilie-nicole/">120,487&nbsp;DPS</a></small></td><td>붉은 깃 별독수리 R1 <small>또는 아모스의 활 R1, 95.8%</small></td><td>4 미완의 몽상 <small>원마 / 얼음 / 치확</small></td><td class="n">100%~110%</td></tr>
+<tr><td><a href="../../kaeya-optimizer/">케이아</a> <small><a href="../../teams/kaeya-escoffier-furina-shenhe/">87,508&nbsp;DPS</a></small></td><td>나비의 우화 R1 <small>또는 해연의 피날레 R5, 94.4%</small></td><td>4 얼음바람 속에서 길잃은 용사 <small>공격력% / 얼음 / 치피</small></td><td class="n">100%~210%</td></tr>
+<tr><td><a href="../../kamisato-ayaka-optimizer/">카미사토 아야카</a> <small><a href="../../teams/kamisato-ayaka-furina-shenhe-escoffier/">112,401&nbsp;DPS</a></small></td><td>나비의 우화 R1 <small>또는 해연의 피날레 R5, 93.8%</small></td><td>4 얼음바람 속에서 길잃은 용사 <small>공격력% / 얼음 / 치피</small></td><td class="n">105%~111%</td></tr>
+<tr><td><a href="../../layla-optimizer/">레일라</a> <small><a href="../../teams/layla-escoffier-furina-shenhe/">75,327&nbsp;DPS</a></small></td><td>고요히 샘솟는 빛 R1 <small>또는 여명신검 R5, 96%</small></td><td>4 얼음바람 속에서 길잃은 용사 <small>HP% / 얼음 / 치피</small></td><td class="n">100%~116%</td></tr>
+<tr><td><a href="../../lohen-optimizer/">로엔</a> <small><a href="../../teams/lohen-nicole-durin-prune/">147,071&nbsp;DPS</a></small></td><td>재앙 R1 <small>또는 화박연 R1, 92.7%</small></td><td>4 바람이 시작되는 날 <small>공격력% / 얼음 / 치피</small></td><td class="n">100%~110%</td></tr>
+<tr><td><a href="../../mika-optimizer/">미카</a> <small><a href="../../teams/eula-furina-raiden-shogun-mika/">64,365&nbsp;DPS</a></small></td><td>맛의 지휘자 R1 <small>또는 서리 숨결 R1, 96.9%</small></td><td>4 바다에 물든 거대 조개 <small>원마 / 원마 / 치유</small></td><td class="n">100%~142%</td></tr>
+<tr><td><a href="../../odette-optimizer/">오데트</a> <small><a href="../../teams/tsaritsa-yae-miko-danica-odette/">292,868&nbsp;DPS</a></small></td><td>백조의 호수 R1 <small>또는 불꽃의 인도자 R5, 96.3%</small></td><td>4 용광로가 빚은 심장 <small>공격력% / 원마 / 치확</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../qiqi-optimizer/">치치</a> <small><a href="../../teams/vesna-qiqi-cryo-traveler-faruzan/">147,903&nbsp;DPS</a></small></td><td>성현의 열쇠 R1 <small>또는 페보니우스 검 R5, 97.9%</small></td><td>4 견고한 천암 <small>HP% / HP% / HP%</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../rosaria-optimizer/">로자리아</a> <small><a href="../../teams/mavuika-bennett-citlali-rosaria/">136,759&nbsp;DPS</a></small></td><td>페보니우스 장창 R5</td><td>4 옛 왕실의 의식 <small>공격력% / 얼음 / 치확</small></td><td class="n">121%~179%</td></tr>
+<tr><td><a href="../../sandrone-optimizer/">산드로네</a> <small><a href="../../teams/sandrone-yae-miko-odette-tsaritsa/">257,726&nbsp;DPS</a></small></td><td>초월의 열쇠 R1 <small>또는 늑대의 말로 R1, 91.6%</small></td><td>4 창세의 유물 <small>공격력% / 공격력% / 치피</small></td><td class="n">111%~137%</td></tr>
+<tr><td><a href="../../shenhe-optimizer/">신학</a> <small><a href="../../teams/skirk-furina-shenhe-escoffier/">141,389&nbsp;DPS</a></small></td><td>식재 R1 <small>또는 서리 숨결 R1, 99.6%</small></td><td>4 옛 왕실의 의식 <small>원충 / 공격력% / 공격력%</small></td><td class="n">155%~164%</td></tr>
+<tr><td><a href="../../skirk-optimizer/">스커크</a> <small><a href="../../teams/skirk-escoffier-furina-vodyanitsa/">169,359&nbsp;DPS</a></small></td><td>창백한 섬광 R1 <small>또는 별빛검 R1, 83.8%</small></td><td>4 깊은 회랑의 피날레 <small>공격력% / 얼음 / 치확</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../tsaritsa-optimizer/">아나스타샤</a> <small><a href="../../teams/tsaritsa-yae-miko-danica-odette/">292,868&nbsp;DPS</a></small></td><td>은빛 대낮 R1 <small>또는 천공의 날개 R1, 89.4%</small></td><td>4 그림자 속 산산조각 난 꿈 <small>공격력% / 공격력% / 치확</small></td><td class="n">118%~160%</td></tr>
+<tr><td><a href="../../wriothesley-optimizer/">라이오슬리</a> <small><a href="../../teams/wriothesley-furina-shenhe-escoffier/">105,234&nbsp;DPS</a></small></td><td>빛나는 마음 R1 <small>또는 천공의 두루마리 R1, 97.8%</small></td><td>4 얼음바람 속에서 길잃은 용사 <small>공격력% / 얼음 / 치피</small></td><td class="n">100%~121%</td></tr>
+</tbody></table>
+<ul class="chips"><li><a href="../../qingping-optimizer/">청평</a></li></ul>
+<h2>바위 원소</h2>
+<table><thead><tr><th>캐릭터</th><th>추천 무기</th><th>성유물</th><th class="n">원소 충전 효율</th></tr></thead><tbody>
+<tr><td><a href="../../albedo-optimizer/">알베도</a> <small><a href="../../teams/arataki-itto-gorou-albedo-zhongli/">60,014&nbsp;DPS</a></small></td><td>우라쿠의 미스기리 R1 <small>또는 진사의 방추 R5, 99.3%</small></td><td>4 황금 극단 <small>방어력% / 바위 / 치확</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../arataki-itto-optimizer/">아라타키 이토</a> <small><a href="../../teams/arataki-itto-xilonen-furina-mavuika/">82,732&nbsp;DPS</a></small></td><td>쇄석의 붉은 뿔 R1 <small>또는 이무기 검 R1, 90.4%</small></td><td>4 그림자 사냥꾼 <small>방어력% / 바위 / 치피</small></td><td class="n">106%~119%</td></tr>
+<tr><td><a href="../../chiori-optimizer/">치오리</a> <small><a href="../../teams/navia-furina-chiori-xilonen/">68,061&nbsp;DPS</a></small></td><td>우라쿠의 미스기리 R1 <small>또는 늑대 송곳니 R1, 91.4%</small></td><td>4 풍요로운 꿈의 껍데기 <small>방어력% / 바위 / 치확</small></td><td class="n">100%~105%</td></tr>
+<tr><td><a href="../../geo-traveler-optimizer/">여행자 (바위 원소)</a> <small><a href="../../teams/arataki-itto-gorou-zhongli-geo-traveler/">64,510&nbsp;DPS</a></small></td><td>나비의 우화 R1 <small>또는 별빛검 R1, 97.9%</small></td><td>4 황금 극단 <small>공격력% / 바위 / 치확</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../gorou-optimizer/">고로</a> <small><a href="../../teams/zibai-gorou-linnea-columbina/">184,838&nbsp;DPS</a></small></td><td>서리 맺힌 금빛 가지 R1 <small>또는 서리의 서약 R5, 97.4%</small></td><td>4 교관 <small>방어력% / 방어력% / 방어력%</small></td><td class="n">114%~231%</td></tr>
+<tr><td><a href="../../illuga-optimizer/">일루가</a> <small><a href="../../teams/zibai-illuga-linnea-columbina/">192,634&nbsp;DPS</a></small></td><td>용학살창 R5</td><td>4 교관 <small>원마 / 원마 / 원마</small></td><td class="n">137%~169%</td></tr>
+<tr><td><a href="../../kachina-optimizer/">카치나</a> <small><a href="../../teams/mavuika-citlali-bennett-kachina/">120,225&nbsp;DPS</a></small></td><td>적색 사막의 지팡이 R1 <small>또는 무지개의 행적 R5, 100%</small></td><td>4 잿더미성 용사의 두루마리 <small>방어력% / 바위 / 방어력%</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../linnea-optimizer/">린네아</a> <small><a href="../../teams/zibai-illuga-linnea-columbina/">192,634&nbsp;DPS</a></small></td><td>서리 맺힌 금빛 가지 R1 <small>또는 옥빛 장궁 R1, 89.6%</small></td><td>4 샛별과 달의 여명 <small>방어력% / 방어력% / 치확</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../navia-optimizer/">나비아</a> <small><a href="../../teams/navia-xilonen-bennett-furina/">92,817&nbsp;DPS</a></small></td><td>판정 R1 <small>또는 이무기 검 R1, 93%</small></td><td>4 그림자 사냥꾼 <small>공격력% / 바위 / 치피</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../ningguang-optimizer/">응광</a> <small><a href="../../teams/ningguang-bennett-furina-xilonen/">71,448&nbsp;DPS</a></small></td><td>현금 흐름 감독 R1 <small>또는 사풍 원서 R1, 91.8%</small></td><td>4 그림자 사냥꾼 <small>공격력% / 바위 / 치피</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../noelle-optimizer/">노엘</a> <small><a href="../../teams/noelle-furina-gorou-xilonen/">58,416&nbsp;DPS</a></small></td><td>쇄석의 붉은 뿔 R1 <small>또는 이무기 검 R1, 93%</small></td><td>4 그림자 사냥꾼 <small>방어력% / 바위 / 치확</small></td><td class="n">102%</td></tr>
+<tr><td><a href="../../xilonen-optimizer/">실로닌</a> <small><a href="../../teams/mavuika-citlali-iansan-xilonen/">153,647&nbsp;DPS</a></small></td><td>페보니우스 검 R5</td><td>4 유구한 반암 <small>방어력% / 바위 / 치확</small></td><td class="n">100%~114%</td></tr>
+<tr><td><a href="../../yun-jin-optimizer/">운근</a> <small><a href="../../teams/arlecchino-yelan-bennett-yun-jin/">93,333&nbsp;DPS</a></small></td><td>페보니우스 장창 R5</td><td>4 잿더미성 용사의 두루마리 <small>원충 / 방어력% / 방어력%</small></td><td class="n">162%~264%</td></tr>
+<tr><td><a href="../../zhongli-optimizer/">종려</a> <small><a href="../../teams/zibai-illuga-zhongli-columbina/">164,510&nbsp;DPS</a></small></td><td>서리 숨결 R1</td><td>4 달을 엮는 밤노래 <small>방어력% / 방어력% / 방어력%</small></td><td class="n">100%</td></tr>
+<tr><td><a href="../../zibai-optimizer/">자백</a> <small><a href="../../teams/zibai-illuga-linnea-columbina/">192,634&nbsp;DPS</a></small></td><td>신월의 달빛 R1 <small>또는 여명신검 R5, 89.5%</small></td><td>4 하늘 경계가 드러난 밤 <small>방어력% / 방어력% / 치확</small></td><td class="n">107%~113%</td></tr>
+</tbody></table>
+
+<p class="note">DPS는 최고 팀의 값입니다. 두 번째 무기는 한정 기원이 아닌 무기 중 가장 좋은 것이며, 그 DPS의 몇 %가 나오는지 적었습니다. 주옵션은 모래, 성배, 왕관 순서입니다. 원소 충전 효율은 모든 팀에서 보통 필요한 수치입니다.</p>
+<h2>더 많은 수치</h2>
+<ul>
+<li><a href="../../ko/genshin-dps-ranking/">캐릭터별 DPS 순위</a>: C0, C2, C6 및 전용 무기</li>
+<li><a href="../../ko/teams/">192팀의 DPS</a>: 로테이션과 빌드 포함</li>
+<li><a href="../../ko/genshin-energy-recharge/">원소 충전 효율 계산기</a>: 캐릭터마다 보통 필요한 수치 포함</li>
+<li><a href="../../ko/genshin-weapons/">무기별 추천 캐릭터</a></li>
+<li><a href="../../ko/genshin-artifact-sets/">성유물 세트별 추천 캐릭터</a></li>
+</ul>
+</main>
+<footer>
+<p><a href="../../ko/optimizers/">전체 캐릭터 빌드</a> · <a href="../../ko/teams/">팀 DPS</a> · <a href="../../ko/genshin-dps-ranking/">DPS 순위</a> · <a href="../../ko/genshin-weapons/">무기</a> · <a href="../../ko/genshin-artifact-sets/">성유물 세트</a> · <a href="../../ko/genshin-energy-recharge/">원소 충전 효율</a> · <a href="../../ko/genshin-dps-calculator/">DPS 계산기</a> · <a href="../../mcp/">MCP</a> · <a href="../../faq/">자주 묻는 질문</a> · <a href="../../privacy/">개인정보</a> · <a href="../../terms/">이용약관</a> · <a href="../../ko/">Stellar Optimizer 열기</a></p>
+<p><a href="../../optimizers/" lang="en" hreflang="en">English</a> · <a href="../../de/optimizers/" lang="de" hreflang="de">Deutsch</a> · <a href="../../es/optimizers/" lang="es" hreflang="es">Español</a> · <a href="../../fr/optimizers/" lang="fr" hreflang="fr">Français</a> · <a href="../../id/optimizers/" lang="id" hreflang="id">Bahasa Indonesia</a> · <a href="../../it/optimizers/" lang="it" hreflang="it">Italiano</a> · <a href="../../ja/optimizers/" lang="ja" hreflang="ja">日本語</a> · 한국어 · <a href="../../pt/optimizers/" lang="pt" hreflang="pt">Português</a> · <a href="../../ru/optimizers/" lang="ru" hreflang="ru">Русский</a> · <a href="../../th/optimizers/" lang="th" hreflang="th">ภาษาไทย</a> · <a href="../../tr/optimizers/" lang="tr" hreflang="tr">Türkçe</a> · <a href="../../vi/optimizers/" lang="vi" hreflang="vi">Tiếng Việt</a> · <a href="../../zh-hans/optimizers/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-hant/optimizers/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></p>
+<p>Stellar Optimizer는 HoYoverse와 제휴하지 않았으며 HoYoverse의 승인을 받지 않았습니다. 원신과 원신의 캐릭터는 각 소유자의 상표입니다.</p>
+</footer>
+<script>(() => {
+  try {
+    const q = new URLSearchParams(location.search)
+    if (q.get('notrack') === 'off') localStorage.removeItem('stellar-notrack')
+    else if (q.has('notrack')) localStorage.setItem('stellar-notrack', '1')
+    if (localStorage.getItem('stellar-notrack')) return
+  } catch {}
+  if (location.hostname.replace(/^www[.]/, '') !== "gi-beta73.github.io") return
+  const s = document.createElement('script')
+  s.type = 'module'
+  s.src = 'https://static.cloudflareinsights.com/beacon.min.js'
+  s.dataset.cfBeacon = JSON.stringify({ token: "ec971696b247424ca782ce28157bc5af" })
+  document.head.appendChild(s)
+})()</script>
+</body>
+</html>
