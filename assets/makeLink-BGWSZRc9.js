@@ -1,1 +1,0 @@
-import{i as e,n as t,r as n}from"./src-Dd30h2hn.js";export{t as makeTeamLink,n as ownTeamOf,e as teamToShare};
