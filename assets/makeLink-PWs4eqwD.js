@@ -1,1 +1,0 @@
-import{n as e,r as t,t as n}from"./src-gGEPLfHv.js";export{n as makeTeamLink,e as ownTeamOf,t as teamToShare};
