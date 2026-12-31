@@ -1,1 +1,0 @@
-import{t as e}from"./workers-optimizeTc-3ME-RONI.js";self.onmessage=async t=>{let{nodes:n,valueFilter:r,buildTc:i}=t.data;e(n,r,i,e=>postMessage(e))};
