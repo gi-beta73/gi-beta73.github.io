@@ -27,9 +27,17 @@ Each team played hit by hit against one level 100 enemy with 10% RES, with KQM-s
 - [Tsaritsa Stellar-Conduct: Tsaritsa, Alyosha, Danica, Odette](https://gi-beta73.github.io/teams/tsaritsa-alyosha-danica-odette/): 265,357 DPS
 - [Sandrone Stellar-Conduct: Sandrone, Yae Miko, Odette, Tsaritsa](https://gi-beta73.github.io/teams/sandrone-yae-miko-odette-tsaritsa/): 257,726 DPS
 - [Tsaritsa Stellar-Conduct: Tsaritsa, Mitya, Danica, Odette](https://gi-beta73.github.io/teams/tsaritsa-mitya-danica-odette/): 255,675 DPS
+- [Cryo Traveler Stellar-Conduct: Cryo Traveler, Odette, Yae Miko, Danica](https://gi-beta73.github.io/teams/cryo-traveler-odette-yae-miko-danica/): 253,425 DPS
 - [Vesna Stellar Swirl: Vesna, Tsaritsa, Odette, Vodyanitsa](https://gi-beta73.github.io/teams/vesna-tsaritsa-odette-vodyanitsa/): 249,176 DPS
+- [Tsaritsa Stellar-Conduct: Tsaritsa, Mitya, Odette, Alyosha](https://gi-beta73.github.io/teams/tsaritsa-mitya-odette-alyosha/): 245,990 DPS
 - [Sandrone Stellar-Conduct: Sandrone, Odette, Yae Miko, Mitya](https://gi-beta73.github.io/teams/sandrone-odette-yae-miko-mitya/): 244,905 DPS
+- [Mizuki Stellar Swirl: Yumemizuki Mizuki, Tsaritsa, Odette, Vodyanitsa](https://gi-beta73.github.io/teams/yumemizuki-mizuki-tsaritsa-odette-vodyanitsa/): 243,735 DPS
+- [Tsaritsa Stellar Swirl: Tsaritsa, Odette, Prune, Vodyanitsa](https://gi-beta73.github.io/teams/tsaritsa-odette-prune-vodyanitsa/): 234,131 DPS
+- [Mizuki Stellar Swirl: Yumemizuki Mizuki, Tsaritsa, Odette, Cryo Traveler](https://gi-beta73.github.io/teams/yumemizuki-mizuki-tsaritsa-odette-cryo-traveler/): 232,806 DPS
+- [Sandrone Stellar-Conduct: Sandrone, Odette, Yae Miko, Alyosha](https://gi-beta73.github.io/teams/sandrone-odette-yae-miko-alyosha/): 232,533 DPS
 - [Ganyu Freeze: Ganyu, Pingmo, Shenhe, Escoffier](https://gi-beta73.github.io/teams/ganyu-pingmo-shenhe-escoffier/): 228,849 DPS
+- [Cryo Traveler Stellar-Conduct: Cryo Traveler, Tsaritsa, Odette, Danica](https://gi-beta73.github.io/teams/cryo-traveler-tsaritsa-odette-danica/): 228,110 DPS
+- [Tsaritsa Stellar-Conduct: Tsaritsa, Odette, Yae Miko, Nicole](https://gi-beta73.github.io/teams/tsaritsa-odette-yae-miko-nicole/): 225,761 DPS
 - [Cyno Stellar-Conduct: Cyno, Odette, Danica, Yae Miko](https://gi-beta73.github.io/teams/cyno-odette-danica-yae-miko/): 223,405 DPS
 - [Ganyu Freeze: Ganyu, Pingmo, Qingping, Escoffier](https://gi-beta73.github.io/teams/ganyu-pingmo-qingping-escoffier/): 221,232 DPS
 - [Ganyu Freeze: Ganyu, Pingmo, Qingping, Zhongli](https://gi-beta73.github.io/teams/ganyu-pingmo-qingping-zhongli/): 218,932 DPS
@@ -37,31 +45,61 @@ Each team played hit by hit against one level 100 enemy with 10% RES, with KQM-s
 - [Hu Tao Vaporize: Hu Tao, Pingmo, Yelan, Xilonen](https://gi-beta73.github.io/teams/hu-tao-pingmo-yelan-xilonen/): 216,994 DPS
 - [Ganyu Freeze: Ganyu, Pingmo, Shenhe, Zhongli](https://gi-beta73.github.io/teams/ganyu-pingmo-shenhe-zhongli/): 215,943 DPS
 - [Hu Tao Vaporize: Hu Tao, Pingmo, Furina, Zhongli](https://gi-beta73.github.io/teams/hu-tao-pingmo-furina-zhongli/): 215,167 DPS
+- [Sandrone Stellar-Conduct: Sandrone, Odette, Yae Miko, Sucrose](https://gi-beta73.github.io/teams/sandrone-odette-yae-miko-sucrose/): 211,905 DPS
+- [Mitya Stellar-Conduct: Mitya, Tsaritsa, Odette, Valeriy](https://gi-beta73.github.io/teams/mitya-tsaritsa-odette-valeriy/): 211,016 DPS
 - [Mitya Stellar-Conduct: Mitya, Odette, Yae Miko, Valeriy](https://gi-beta73.github.io/teams/mitya-odette-yae-miko-valeriy/): 209,953 DPS
-- [Sandrone Stellar-Conduct: Sandrone, Alyosha, Odette, Vodyanitsa](https://gi-beta73.github.io/teams/sandrone-alyosha-odette-vodyanitsa/): 208,736 DPS
+- [Mizuki Stellar Swirl: Yumemizuki Mizuki, Odette, Cryo Traveler, Vodyanitsa](https://gi-beta73.github.io/teams/yumemizuki-mizuki-odette-cryo-traveler-vodyanitsa/): 209,632 DPS
+- [Sandrone Stellar-Conduct: Sandrone, Alyosha, Odette, Vodyanitsa](https://gi-beta73.github.io/teams/sandrone-alyosha-odette-vodyanitsa/): 209,556 DPS
+- [Cryo Traveler Stellar-Conduct: Cryo Traveler, Odette, Yae Miko, Sucrose](https://gi-beta73.github.io/teams/cryo-traveler-odette-yae-miko-sucrose/): 209,356 DPS
+- [Sandrone Stellar-Conduct: Sandrone, Odette, Yae Miko, Qiqi](https://gi-beta73.github.io/teams/sandrone-odette-yae-miko-qiqi/): 207,365 DPS
 - [Xiao Hypercarry: Xiao, Faruzan, Pingmo, Xianyun](https://gi-beta73.github.io/teams/xiao-faruzan-pingmo-xianyun/): 207,243 DPS
+- [Vesna Stellar Swirl: Vesna, Tsaritsa, Cryo Traveler, Vodyanitsa](https://gi-beta73.github.io/teams/vesna-tsaritsa-cryo-traveler-vodyanitsa/): 206,000 DPS
+- [Cryo Traveler Stellar-Conduct: Cryo Traveler, Odette, Yae Miko, Vodyanitsa](https://gi-beta73.github.io/teams/cryo-traveler-odette-yae-miko-vodyanitsa/): 205,654 DPS
+- [Tsaritsa Stellar Swirl: Tsaritsa, Odette, Sucrose, Vodyanitsa](https://gi-beta73.github.io/teams/tsaritsa-odette-sucrose-vodyanitsa/): 205,335 DPS
 - [Xiao Hypercarry: Xiao, Faruzan, Pingmo, Zhongli](https://gi-beta73.github.io/teams/xiao-faruzan-pingmo-zhongli/): 204,836 DPS
+- [Sandrone Stellar-Conduct: Sandrone, Odette, Alyosha, Escoffier](https://gi-beta73.github.io/teams/sandrone-odette-alyosha-escoffier/): 202,508 DPS
+- [Cryo Traveler Stellar-Conduct: Cryo Traveler, Odette, Yae Miko, Escoffier](https://gi-beta73.github.io/teams/cryo-traveler-odette-yae-miko-escoffier/): 201,126 DPS
 - [Yanfei Vaporize: Yanfei, Pingmo, Yelan, Zhongli](https://gi-beta73.github.io/teams/yanfei-pingmo-yelan-zhongli/): 197,989 DPS
+- [Cryo Traveler Stellar-Conduct: Cryo Traveler, Odette, Yae Miko, Alyosha](https://gi-beta73.github.io/teams/cryo-traveler-odette-yae-miko-alyosha/): 196,795 DPS
 - [Mitya Stellar-Conduct: Mitya, Odette, Valeriy, Sucrose](https://gi-beta73.github.io/teams/mitya-odette-valeriy-sucrose/): 196,406 DPS
+- [Wriothesley Stellar-Conduct: Wriothesley, Odette, Yae Miko, Escoffier](https://gi-beta73.github.io/teams/wriothesley-odette-yae-miko-escoffier/): 196,132 DPS
+- [Vesna Stellar Swirl: Vesna, Odette, Cryo Traveler, Vodyanitsa](https://gi-beta73.github.io/teams/vesna-odette-cryo-traveler-vodyanitsa/): 195,948 DPS
 - [Hu Tao Vaporize: Hu Tao, Furina, Yelan, Xianyun](https://gi-beta73.github.io/teams/hu-tao-furina-yelan-xianyun/): 195,613 DPS
 - [Zibai Lunar-Crystallize: Zibai, Pingmo, Zhongli, Columbina](https://gi-beta73.github.io/teams/zibai-pingmo-zhongli-columbina/): 194,068 DPS
 - [Zibai Lunar-Crystallize: Zibai, Illuga, Linnea, Columbina](https://gi-beta73.github.io/teams/zibai-illuga-linnea-columbina/): 192,634 DPS
+- [Vesna Stellar Swirl: Vesna, Odette, Cryo Traveler, Faruzan](https://gi-beta73.github.io/teams/vesna-odette-cryo-traveler-faruzan/): 192,044 DPS
+- [Cryo Traveler Stellar-Conduct: Cryo Traveler, Odette, Yae Miko, Qiqi](https://gi-beta73.github.io/teams/cryo-traveler-odette-yae-miko-qiqi/): 192,035 DPS
 - [Vesna Stellar Swirl: Vesna, Odette, Faruzan, Vodyanitsa](https://gi-beta73.github.io/teams/vesna-odette-faruzan-vodyanitsa/): 191,982 DPS
 - [Ganyu Freeze: Ganyu, Qingping, Shenhe, Escoffier](https://gi-beta73.github.io/teams/ganyu-qingping-shenhe-escoffier/): 190,742 DPS
+- [Mizuki Stellar Swirl: Yumemizuki Mizuki, Odette, Cryo Traveler, Sucrose](https://gi-beta73.github.io/teams/yumemizuki-mizuki-odette-cryo-traveler-sucrose/): 189,436 DPS
 - [Qingping Freeze: Qingping, Pingmo, Shenhe, Zhongli](https://gi-beta73.github.io/teams/qingping-pingmo-shenhe-zhongli/): 187,276 DPS
 - [Hu Tao Lunar-Charged: Hu Tao, Yelan, Columbina, Ineffa](https://gi-beta73.github.io/teams/hu-tao-yelan-columbina-ineffa/): 187,192 DPS
 - [Qingping Freeze: Qingping, Pingmo, Shenhe, Escoffier](https://gi-beta73.github.io/teams/qingping-pingmo-shenhe-escoffier/): 186,186 DPS
 - [Xiao Hypercarry: Xiao, Faruzan, Xianyun, Zhongli](https://gi-beta73.github.io/teams/xiao-faruzan-xianyun-zhongli/): 186,091 DPS
+- [Mizuki Stellar Swirl: Yumemizuki Mizuki, Tsaritsa, Cryo Traveler, Faruzan](https://gi-beta73.github.io/teams/yumemizuki-mizuki-tsaritsa-cryo-traveler-faruzan/): 186,082 DPS
+- [Wriothesley Stellar-Conduct: Wriothesley, Odette, Yae Miko, Sucrose](https://gi-beta73.github.io/teams/wriothesley-odette-yae-miko-sucrose/): 185,088 DPS
 - [Zibai Lunar-Crystallize: Zibai, Gorou, Linnea, Columbina](https://gi-beta73.github.io/teams/zibai-gorou-linnea-columbina/): 184,838 DPS
+- [Cyno Stellar-Conduct: Cyno, Odette, Yae Miko, Alyosha](https://gi-beta73.github.io/teams/cyno-odette-yae-miko-alyosha/): 184,576 DPS
+- [Wriothesley Stellar-Conduct: Wriothesley, Odette, Yae Miko, Nicole](https://gi-beta73.github.io/teams/wriothesley-odette-yae-miko-nicole/): 183,677 DPS
+- [Tsaritsa Stellar-Conduct: Tsaritsa, Alyosha, Diona, Sucrose](https://gi-beta73.github.io/teams/tsaritsa-alyosha-diona-sucrose/): 183,673 DPS
 - [Skirk Freeze: Skirk, Pingmo, Shenhe, Escoffier](https://gi-beta73.github.io/teams/skirk-pingmo-shenhe-escoffier/): 182,589 DPS
+- [Sandrone Stellar Swirl: Sandrone, Tsaritsa, Cryo Traveler, Sucrose](https://gi-beta73.github.io/teams/sandrone-tsaritsa-cryo-traveler-sucrose/): 182,248 DPS
 - [Hu Tao Double Hydro: Hu Tao, Xingqiu, Yelan, Zhongli](https://gi-beta73.github.io/teams/hu-tao-xingqiu-yelan-zhongli/): 182,231 DPS
 - [Yanfei Vaporize: Yanfei, Pingmo, Furina, Zhongli](https://gi-beta73.github.io/teams/yanfei-pingmo-furina-zhongli/): 181,962 DPS
 - [Ganyu Freeze: Ganyu, Shenhe, Furina, Escoffier](https://gi-beta73.github.io/teams/ganyu-shenhe-furina-escoffier/): 180,803 DPS
+- [Mizuki Stellar-Conduct: Yumemizuki Mizuki, Odette, Yae Miko, Qiqi](https://gi-beta73.github.io/teams/yumemizuki-mizuki-odette-yae-miko-qiqi/): 180,440 DPS
 - [Xiao Hypercarry: Xiao, Pingmo, Xianyun, Zhongli](https://gi-beta73.github.io/teams/xiao-pingmo-xianyun-zhongli/): 179,663 DPS
+- [Vesna Stellar Swirl: Vesna, Odette, Nicole, Vodyanitsa](https://gi-beta73.github.io/teams/vesna-odette-nicole-vodyanitsa/): 179,269 DPS
 - [Qingping Freeze: Qingping, Pingmo, Yelan, Zhongli](https://gi-beta73.github.io/teams/qingping-pingmo-yelan-zhongli/): 179,156 DPS
+- [Mizuki Stellar Swirl: Yumemizuki Mizuki, Odette, Cryo Traveler, Faruzan](https://gi-beta73.github.io/teams/yumemizuki-mizuki-odette-cryo-traveler-faruzan/): 177,871 DPS
 - [Hu Tao Vaporize: Hu Tao, Furina, Yelan, Xilonen](https://gi-beta73.github.io/teams/hu-tao-furina-yelan-xilonen/): 177,817 DPS
+- [Sandrone Stellar Swirl: Sandrone, Odette, Cryo Traveler, Sucrose](https://gi-beta73.github.io/teams/sandrone-odette-cryo-traveler-sucrose/): 175,907 DPS
 - [Zibai Lunar-Crystallize: Zibai, Illuga, Zhongli, Columbina](https://gi-beta73.github.io/teams/zibai-illuga-zhongli-columbina/): 174,359 DPS
 - [Nefer Lunar-Bloom: Nefer, Columbina, Nahida, Lauma](https://gi-beta73.github.io/teams/nefer-columbina-nahida-lauma/): 174,175 DPS
+- [Vesna Stellar Swirl: Vesna, Odette, Diona, Faruzan](https://gi-beta73.github.io/teams/vesna-odette-diona-faruzan/): 173,154 DPS
+- [Mizuki Stellar Swirl: Yumemizuki Mizuki, Odette, Faruzan, Vodyanitsa](https://gi-beta73.github.io/teams/yumemizuki-mizuki-odette-faruzan-vodyanitsa/): 172,375 DPS
+- [Cryo Traveler Stellar-Conduct: Cryo Traveler, Odette, Alyosha, Sucrose](https://gi-beta73.github.io/teams/cryo-traveler-odette-alyosha-sucrose/): 170,940 DPS
+- [Sandrone Stellar-Conduct: Sandrone, Yae Miko, Columbina, Ineffa](https://gi-beta73.github.io/teams/sandrone-yae-miko-columbina-ineffa/): 170,006 DPS
 - [Keqing Lunar-Charged: Keqing, Pingmo, Columbina, Zhongli](https://gi-beta73.github.io/teams/keqing-pingmo-columbina-zhongli/): 169,845 DPS
 - [Skirk Freeze: Skirk, Escoffier, Furina, Vodyanitsa](https://gi-beta73.github.io/teams/skirk-escoffier-furina-vodyanitsa/): 169,359 DPS
 - [Xiao Hypercarry: Xiao, Faruzan, Furina, Xianyun](https://gi-beta73.github.io/teams/xiao-faruzan-furina-xianyun/): 169,218 DPS
@@ -69,9 +107,13 @@ Each team played hit by hit against one level 100 enemy with 10% RES, with KQM-s
 - [Keqing Electro-Charged: Keqing, Pingmo, Iansan, Zhongli](https://gi-beta73.github.io/teams/keqing-pingmo-iansan-zhongli/): 168,595 DPS
 - [Xiao Hypercarry: Xiao, Faruzan, Bennett, Zhongli](https://gi-beta73.github.io/teams/xiao-faruzan-bennett-zhongli/): 167,915 DPS
 - [Yanfei Vaporize: Yanfei, Pingmo, Xilonen, Zhongli](https://gi-beta73.github.io/teams/yanfei-pingmo-xilonen-zhongli/): 167,230 DPS
+- [Mizuki Stellar Swirl: Yumemizuki Mizuki, Tsaritsa, Cryo Traveler, Diona](https://gi-beta73.github.io/teams/yumemizuki-mizuki-tsaritsa-cryo-traveler-diona/): 166,886 DPS
+- [Sandrone Stellar-Conduct: Sandrone, Yae Miko, Qiqi, Escoffier](https://gi-beta73.github.io/teams/sandrone-yae-miko-qiqi-escoffier/): 166,468 DPS
 - [Ganyu Melt: Ganyu, Bennett, Xiangling, Zhongli](https://gi-beta73.github.io/teams/ganyu-bennett-xiangling-zhongli/): 165,319 DPS
 - [Zhongli Crystallize: Zhongli, Pingmo, Yelan, Xilonen](https://gi-beta73.github.io/teams/zhongli-pingmo-yelan-xilonen/): 163,866 DPS
+- [Cyno Stellar-Conduct: Cyno, Odette, Yae Miko, Diona](https://gi-beta73.github.io/teams/cyno-odette-yae-miko-diona/): 163,116 DPS
 - [Cyno Stellar-Conduct: Cyno, Mitya, Odette, Valeriy](https://gi-beta73.github.io/teams/cyno-mitya-odette-valeriy/): 161,044 DPS
+- [Sandrone Stellar-Conduct: Sandrone, Yae Miko, Qiqi, Nicole](https://gi-beta73.github.io/teams/sandrone-yae-miko-qiqi-nicole/): 159,283 DPS
 - [Danica Stellar-Conduct: Danica, Odette, Escoffier, Mitya](https://gi-beta73.github.io/teams/danica-odette-escoffier-mitya/): 158,927 DPS
 - [Keqing Electro-Charged: Keqing, Pingmo, Xilonen, Zhongli](https://gi-beta73.github.io/teams/keqing-pingmo-xilonen-zhongli/): 158,439 DPS
 - [Flins Lunar-Charged: Flins, Ineffa, Columbina, Jahoda](https://gi-beta73.github.io/teams/flins-ineffa-columbina-jahoda/): 157,805 DPS
@@ -79,20 +121,27 @@ Each team played hit by hit against one level 100 enemy with 10% RES, with KQM-s
 - [Zhongli Lunar-Crystallize: Zhongli, Pingmo, Yelan, Zibai](https://gi-beta73.github.io/teams/zhongli-pingmo-yelan-zibai/): 156,868 DPS
 - [Skirk Freeze: Skirk, Escoffier, Furina, Yelan](https://gi-beta73.github.io/teams/skirk-escoffier-furina-yelan/): 156,482 DPS
 - [Varka Hexerei: Varka, Durin, Nicole, Prune](https://gi-beta73.github.io/teams/varka-durin-nicole-prune/): 155,393 DPS
+- [Qiqi Stellar-Conduct: Qiqi, Odette, Yae Miko, Alyosha](https://gi-beta73.github.io/teams/qiqi-odette-yae-miko-alyosha/): 154,386 DPS
 - [Mavuika Melt: Mavuika, Citlali, Iansan, Xilonen](https://gi-beta73.github.io/teams/mavuika-citlali-iansan-xilonen/): 153,647 DPS
+- [Mitya Stellar-Conduct: Mitya, Diona, Sucrose, Valeriy](https://gi-beta73.github.io/teams/mitya-diona-sucrose-valeriy/): 152,788 DPS
 - [Mualani Vaporize: Mualani, Mona, Sucrose, Mavuika](https://gi-beta73.github.io/teams/mualani-mona-sucrose-mavuika/): 152,552 DPS
 - [Mavuika Melt: Mavuika, Citlali, Xilonen, Bennett](https://gi-beta73.github.io/teams/mavuika-citlali-xilonen-bennett/): 152,424 DPS
+- [Wriothesley Stellar-Conduct: Wriothesley, Odette, Alyosha, Escoffier](https://gi-beta73.github.io/teams/wriothesley-odette-alyosha-escoffier/): 152,009 DPS
+- [Mizuki Stellar Swirl: Yumemizuki Mizuki, Odette, Sucrose, Diona](https://gi-beta73.github.io/teams/yumemizuki-mizuki-odette-sucrose-diona/): 151,844 DPS
 - [Mavuika Melt: Mavuika, Citlali, Bennett, Escoffier](https://gi-beta73.github.io/teams/mavuika-citlali-bennett-escoffier/): 151,364 DPS
 - [Chongyun Freeze: Chongyun, Pingmo, Qingping, Zhongli](https://gi-beta73.github.io/teams/chongyun-pingmo-qingping-zhongli/): 150,698 DPS
 - [Flins Lunar-Charged: Flins, Ineffa, Columbina, Sucrose](https://gi-beta73.github.io/teams/flins-ineffa-columbina-sucrose/): 149,816 DPS
 - [Yanfei Vaporize: Yanfei, Bennett, Furina, Yelan](https://gi-beta73.github.io/teams/yanfei-bennett-furina-yelan/): 149,104 DPS
 - [Linnea Lunar-Crystallize: Linnea, Columbina, Illuga, Gorou](https://gi-beta73.github.io/teams/linnea-columbina-illuga-gorou/): 148,973 DPS
+- [Sandrone Stellar-Conduct: Sandrone, Alyosha, Diona, Sucrose](https://gi-beta73.github.io/teams/sandrone-alyosha-diona-sucrose/): 148,739 DPS
 - [Qingping Freeze: Qingping, Pingmo, Escoffier, Zhongli](https://gi-beta73.github.io/teams/qingping-pingmo-escoffier-zhongli/): 148,713 DPS
 - [Vesna Stellar Swirl: Vesna, Qiqi, Cryo Traveler, Faruzan](https://gi-beta73.github.io/teams/vesna-qiqi-cryo-traveler-faruzan/): 147,903 DPS
+- [Chasca Stellar-Conduct: Chasca, Odette, Yae Miko, Iansan](https://gi-beta73.github.io/teams/chasca-odette-yae-miko-iansan/): 147,486 DPS
 - [Lohen Melt: Lohen, Nicole, Durin, Prune](https://gi-beta73.github.io/teams/lohen-nicole-durin-prune/): 147,071 DPS
 - [Ganyu Melt: Ganyu, Durin, Emilie, Nicole](https://gi-beta73.github.io/teams/ganyu-durin-emilie-nicole/): 147,038 DPS
 - [Ayaka Freeze: Kamisato Ayaka, Pingmo, Shenhe, Escoffier](https://gi-beta73.github.io/teams/kamisato-ayaka-pingmo-shenhe-escoffier/): 146,796 DPS
 - [Hu Tao Vaporize: Hu Tao, Furina, Yelan, Yanfei](https://gi-beta73.github.io/teams/hu-tao-furina-yelan-yanfei/): 146,197 DPS
+- [Sandrone Stellar-Conduct: Sandrone, Alyosha, Beidou, Diona](https://gi-beta73.github.io/teams/sandrone-alyosha-beidou-diona/): 145,024 DPS
 - [Nefer Lunar-Bloom: Nefer, Aino, Nahida, Lauma](https://gi-beta73.github.io/teams/nefer-aino-nahida-lauma/): 144,919 DPS
 - [Kinich Burning: Kinich, Emilie, Nicole, Durin](https://gi-beta73.github.io/teams/kinich-emilie-nicole-durin/): 144,682 DPS
 - [Chongyun Freeze: Chongyun, Pingmo, Yelan, Zhongli](https://gi-beta73.github.io/teams/chongyun-pingmo-yelan-zhongli/): 144,636 DPS
@@ -104,16 +153,20 @@ Each team played hit by hit against one level 100 enemy with 10% RES, with KQM-s
 - [Skirk Freeze: Skirk, Escoffier, Furina, Dahlia](https://gi-beta73.github.io/teams/skirk-escoffier-furina-dahlia/): 138,891 DPS
 - [Wriothesley Freeze: Wriothesley, Pingmo, Shenhe, Escoffier](https://gi-beta73.github.io/teams/wriothesley-pingmo-shenhe-escoffier/): 138,677 DPS
 - [Skirk Freeze: Skirk, Escoffier, Furina, Ganyu](https://gi-beta73.github.io/teams/skirk-escoffier-furina-ganyu/): 137,685 DPS
+- [Mizuki Stellar Swirl: Yumemizuki Mizuki, Cryo Traveler, Sucrose, Qiqi](https://gi-beta73.github.io/teams/yumemizuki-mizuki-cryo-traveler-sucrose-qiqi/): 137,593 DPS
 - [Danica Stellar-Conduct: Danica, Mitya, Escoffier, Tsaritsa](https://gi-beta73.github.io/teams/danica-mitya-escoffier-tsaritsa/): 137,054 DPS
 - [Mavuika Melt: Mavuika, Bennett, Citlali, Rosaria](https://gi-beta73.github.io/teams/mavuika-bennett-citlali-rosaria/): 136,759 DPS
 - [Mavuika Melt: Mavuika, Citlali, Nicole, Xilonen](https://gi-beta73.github.io/teams/mavuika-citlali-nicole-xilonen/): 136,144 DPS
 - [Danica Stellar-Conduct: Danica, Odette, Escoffier, Valeriy](https://gi-beta73.github.io/teams/danica-odette-escoffier-valeriy/): 135,683 DPS
 - [Flins Lunar-Charged: Flins, Ineffa, Columbina, Ifa](https://gi-beta73.github.io/teams/flins-ineffa-columbina-ifa/): 135,483 DPS
+- [Cryo Traveler Stellar-Conduct: Cryo Traveler, Yae Miko, Qiqi, Sucrose](https://gi-beta73.github.io/teams/cryo-traveler-yae-miko-qiqi-sucrose/): 135,419 DPS
 - [Neuvillette Lunar-Charged: Neuvillette, Columbina, Ineffa, Kaedehara Kazuha](https://gi-beta73.github.io/teams/neuvillette-columbina-ineffa-kaedehara-kazuha/): 134,805 DPS
+- [Cryo Traveler Stellar-Conduct: Cryo Traveler, Yae Miko, Alyosha, Diona](https://gi-beta73.github.io/teams/cryo-traveler-yae-miko-alyosha-diona/): 134,360 DPS
 - [Ayaka Freeze: Kamisato Ayaka, Furina, Shenhe, Escoffier](https://gi-beta73.github.io/teams/kamisato-ayaka-furina-shenhe-escoffier/): 133,959 DPS
 - [Mavuika Overloaded: Mavuika, Bennett, Chevreuse, Ororon](https://gi-beta73.github.io/teams/mavuika-bennett-chevreuse-ororon/): 132,801 DPS
 - [Durin Vaporize: Durin, Furina, Nicole, Bennett](https://gi-beta73.github.io/teams/durin-furina-nicole-bennett/): 131,386 DPS
 - [Mavuika Melt: Mavuika, Bennett, Xilonen, Kaeya](https://gi-beta73.github.io/teams/mavuika-bennett-xilonen-kaeya/): 129,734 DPS
+- [Cryo Traveler Stellar-Conduct: Cryo Traveler, Tsaritsa, Fischl, Alyosha](https://gi-beta73.github.io/teams/cryo-traveler-tsaritsa-fischl-alyosha/): 129,043 DPS
 - [Raiden Lunar-Charged: Raiden Shogun, Columbina, Durin, Ineffa](https://gi-beta73.github.io/teams/raiden-shogun-columbina-durin-ineffa/): 128,431 DPS
 - [Neuvillette Lunar-Charged: Neuvillette, Columbina, Ineffa, Lauma](https://gi-beta73.github.io/teams/neuvillette-columbina-ineffa-lauma/): 128,245 DPS
 - [Razor Overloaded: Razor, Chevreuse, Durin, Nicole](https://gi-beta73.github.io/teams/razor-chevreuse-durin-nicole/): 128,138 DPS
@@ -124,10 +177,12 @@ Each team played hit by hit against one level 100 enemy with 10% RES, with KQM-s
 - [Clorinde Lunar-Charged: Clorinde, Columbina, Durin, Ineffa](https://gi-beta73.github.io/teams/clorinde-columbina-durin-ineffa/): 123,591 DPS
 - [Xiao Hexerei: Xiao, Faruzan, Durin, Nicole](https://gi-beta73.github.io/teams/xiao-faruzan-durin-nicole/): 123,285 DPS
 - [Hu Tao Vaporize: Hu Tao, Xingqiu, Yelan, Layla](https://gi-beta73.github.io/teams/hu-tao-xingqiu-yelan-layla/): 122,933 DPS
+- [Cryo Traveler Stellar-Conduct: Cryo Traveler, Danica, Alyosha, Diona](https://gi-beta73.github.io/teams/cryo-traveler-danica-alyosha-diona/): 121,925 DPS
 - [Arlecchino Vaporize: Arlecchino, Yelan, Xilonen, Bennett](https://gi-beta73.github.io/teams/arlecchino-yelan-xilonen-bennett/): 121,873 DPS
 - [Wriothesley Freeze: Wriothesley, Furina, Shenhe, Escoffier](https://gi-beta73.github.io/teams/wriothesley-furina-shenhe-escoffier/): 120,940 DPS
 - [Chasca Lunar-Charged: Chasca, Ineffa, Columbina, Mavuika](https://gi-beta73.github.io/teams/chasca-ineffa-columbina-mavuika/): 120,882 DPS
 - [Clorinde Overloaded: Clorinde, Chevreuse, Mavuika, Ororon](https://gi-beta73.github.io/teams/clorinde-chevreuse-mavuika-ororon/): 120,693 DPS
+- [Varka Stellar Swirl: Varka, Odette, Escoffier, Prune](https://gi-beta73.github.io/teams/varka-odette-escoffier-prune/): 120,644 DPS
 - [Mavuika Melt: Mavuika, Citlali, Bennett, Kachina](https://gi-beta73.github.io/teams/mavuika-citlali-bennett-kachina/): 120,225 DPS
 - [Arlecchino Overloaded: Arlecchino, Chevreuse, Fischl, Bennett](https://gi-beta73.github.io/teams/arlecchino-chevreuse-fischl-bennett/): 119,917 DPS
 - [Klee Hexerei: Klee, Durin, Nicole, Fischl](https://gi-beta73.github.io/teams/klee-durin-nicole-fischl/): 119,356 DPS
@@ -137,6 +192,7 @@ Each team played hit by hit against one level 100 enemy with 10% RES, with KQM-s
 - [Lohen Freeze: Lohen, Escoffier, Furina, Mona](https://gi-beta73.github.io/teams/lohen-escoffier-furina-mona/): 116,506 DPS
 - [Chongyun Freeze: Chongyun, Escoffier, Furina, Shenhe](https://gi-beta73.github.io/teams/chongyun-escoffier-furina-shenhe/): 115,437 DPS
 - [Flins Lunar-Charged: Flins, Ineffa, Aino, Sucrose](https://gi-beta73.github.io/teams/flins-ineffa-aino-sucrose/): 114,894 DPS
+- [Mizuki Stellar Swirl: Yumemizuki Mizuki, Cryo Traveler, Sucrose, Diona](https://gi-beta73.github.io/teams/yumemizuki-mizuki-cryo-traveler-sucrose-diona/): 114,451 DPS
 - [Mualani Vaporize: Mualani, Mona, Sucrose, Dehya](https://gi-beta73.github.io/teams/mualani-mona-sucrose-dehya/): 113,853 DPS
 - [Arlecchino Vaporize: Arlecchino, Yelan, Bennett, Kaedehara Kazuha](https://gi-beta73.github.io/teams/arlecchino-yelan-bennett-kaedehara-kazuha/): 112,810 DPS
 - [Ifa Lunar-Charged: Ifa, Columbina, Ineffa, Ororon](https://gi-beta73.github.io/teams/ifa-columbina-ineffa-ororon/): 111,847 DPS
@@ -211,6 +267,7 @@ Each team played hit by hit against one level 100 enemy with 10% RES, with KQM-s
 - [Keqing Aggravate: Keqing, Fischl, Nahida, Xilonen](https://gi-beta73.github.io/teams/keqing-fischl-nahida-xilonen/): 82,141 DPS
 - [Mono Hydro: Sangonomiya Kokomi, Furina, Yelan, Kaedehara Kazuha](https://gi-beta73.github.io/teams/sangonomiya-kokomi-furina-yelan-kaedehara-kazuha/): 82,137 DPS
 - [Neuvillette Electro-Charged: Neuvillette, Yae Miko, Kaedehara Kazuha, Zhongli](https://gi-beta73.github.io/teams/neuvillette-yae-miko-kaedehara-kazuha-zhongli/): 82,093 DPS
+- [Cryo Traveler Stellar-Conduct: Cryo Traveler, Alyosha, Beidou, Diona](https://gi-beta73.github.io/teams/cryo-traveler-alyosha-beidou-diona/): 81,893 DPS
 - [Sukokomon: Sangonomiya Kokomi, Sucrose, Xiangling, Fischl](https://gi-beta73.github.io/teams/sangonomiya-kokomi-sucrose-xiangling-fischl/): 80,852 DPS
 - [Keqing Aggravate: Keqing, Fischl, Nahida, Kaedehara Kazuha](https://gi-beta73.github.io/teams/keqing-fischl-nahida-kaedehara-kazuha/): 80,848 DPS
 - [Raiden Hypercarry: Raiden Shogun, Furina, Yelan, Jean](https://gi-beta73.github.io/teams/raiden-shogun-furina-yelan-jean/): 80,298 DPS
@@ -246,7 +303,6 @@ Each team played hit by hit against one level 100 enemy with 10% RES, with KQM-s
 - [Yoimiya Vaporize: Yoimiya, Xingqiu, Bennett, Fischl](https://gi-beta73.github.io/teams/yoimiya-xingqiu-bennett-fischl/): 66,533 DPS
 - [Alhaitham Spread: Alhaitham, Fischl, Kuki Shinobu, Nahida](https://gi-beta73.github.io/teams/alhaitham-fischl-kuki-shinobu-nahida/): 66,420 DPS
 - [Beidou Overloaded: Beidou, Bennett, Chevreuse, Fischl](https://gi-beta73.github.io/teams/beidou-bennett-chevreuse-fischl/): 66,174 DPS
-- [Alyosha Stellar-Conduct: Alyosha, Cryo Traveler, Beidou, Diona](https://gi-beta73.github.io/teams/alyosha-cryo-traveler-beidou-diona/): 65,862 DPS
 - [Chiori Mono Geo: Chiori, Gorou, Albedo, Zhongli](https://gi-beta73.github.io/teams/chiori-gorou-albedo-zhongli/): 65,521 DPS
 - [Navia Crystallize: Navia, Bennett, Furina, Ningguang](https://gi-beta73.github.io/teams/navia-bennett-furina-ningguang/): 65,511 DPS
 - [Sucrose National: Xiangling, Xingqiu, Bennett, Sucrose](https://gi-beta73.github.io/teams/xiangling-xingqiu-bennett-sucrose/): 64,869 DPS
@@ -295,11 +351,11 @@ Their best teams, every weapon and artifact set ranked by the team's DPS, and wh
 - [Arlecchino](https://gi-beta73.github.io/arlecchino/): DPS, Crimson Moon's Semblance R1 and 4 Fragment of Harmonic Whimsy (121,873 DPS in Arlecchino, Yelan, Xilonen, Bennett)
 - [Baizhu](https://gi-beta73.github.io/baizhu/): support, Angelos' Heptades R1 and 2 Emblem of Severed Fate + 2 Celestial Gift (87,490 DPS in Neuvillette, Furina, Baizhu, Kaedehara Kazuha)
 - [Barbara](https://gi-beta73.github.io/barbara/): sub-DPS, Blackmarrow Lantern R5 and 4 Instructor (55,089 DPS in Nilou, Nahida, Barbara, Collei)
-- [Beidou](https://gi-beta73.github.io/beidou/): DPS, Gest of the Mighty Wolf R1 and 4 Golden Troupe (66,174 DPS in Beidou, Bennett, Chevreuse, Fischl); support, Makhaira Aquamarine R5 and 4 Scroll of the Hero of Cinder City (67,292 DPS in Beidou, Fischl, Xingqiu, Sucrose)
+- [Beidou](https://gi-beta73.github.io/beidou/): support, Torrents of Spring R1 and 4 Noblesse Oblige (145,024 DPS in Sandrone, Alyosha, Beidou, Diona); DPS, Gest of the Mighty Wolf R1 and 4 Golden Troupe (66,174 DPS in Beidou, Bennett, Chevreuse, Fischl)
 - [Bennett](https://gi-beta73.github.io/bennett/): support, Beyond the Chrysalis R1 and 4 Noblesse Oblige (167,915 DPS in Xiao, Faruzan, Bennett, Zhongli)
 - [Candace](https://gi-beta73.github.io/candace/): support, Favonius Lance R5 and 4 Archaic Petra (100,378 DPS in Mualani, Candace, Mavuika, Xilonen)
 - [Charlotte](https://gi-beta73.github.io/charlotte/): support, Favonius Codex R5 and 4 Noblesse Oblige (83,859 DPS in Wriothesley, Escoffier, Furina, Charlotte)
-- [Chasca](https://gi-beta73.github.io/chasca/): DPS, Astral Vulture's Crimson Plumage R1 and 4 Viridescent Venerer (120,882 DPS in Chasca, Ineffa, Columbina, Mavuika)
+- [Chasca](https://gi-beta73.github.io/chasca/): DPS, Astral Vulture's Crimson Plumage R1 and 4 Viridescent Venerer (147,486 DPS in Chasca, Odette, Yae Miko, Iansan)
 - [Chevreuse](https://gi-beta73.github.io/chevreuse/): support, Favonius Lance R5 and 4 Song of Days Past (132,801 DPS in Mavuika, Bennett, Chevreuse, Ororon)
 - [Chiori](https://gi-beta73.github.io/chiori/): DPS, Uraku Misugiri R1 and 4 Husk of Opulent Dreams (65,521 DPS in Chiori, Gorou, Albedo, Zhongli); sub-DPS, Uraku Misugiri R1 and 4 Husk of Opulent Dreams (67,683 DPS in Navia, Furina, Chiori, Xilonen)
 - [Chongyun](https://gi-beta73.github.io/chongyun/): DPS, Lithic Blade R5 and 4 Archaic Petra (150,698 DPS in Chongyun, Pingmo, Qingping, Zhongli); support, Favonius Greatsword R5 and 4 Scroll of the Hero of Cinder City (63,577 DPS in Xiangling, Xingqiu, Bennett, Chongyun)
@@ -307,14 +363,14 @@ Their best teams, every weapon and artifact set ranked by the team's DPS, and wh
 - [Clorinde](https://gi-beta73.github.io/clorinde/): DPS, Absolution R1 and 4 Fragment of Harmonic Whimsy (123,591 DPS in Clorinde, Columbina, Durin, Ineffa)
 - [Collei](https://gi-beta73.github.io/collei/): support, Elegy for the End R1 and 4 Deepwood Memories (55,089 DPS in Nilou, Nahida, Barbara, Collei)
 - [Columbina](https://gi-beta73.github.io/columbina/): DPS, Favonius Codex R5 and 4 Night of the Sky's Unveiling (140,915 DPS in Columbina, Lauma, Nahida, Aino); sub-DPS, Nocturne's Curtain Call R1 and 4 Aubade of Morningstar and Moon (194,068 DPS in Zibai, Pingmo, Zhongli, Columbina)
-- [Cryo Traveler](https://gi-beta73.github.io/cryo-traveler/): support, Favonius Sword R5 and 4 Noblesse Oblige (147,903 DPS in Vesna, Qiqi, Cryo Traveler, Faruzan); DPS, Beyond the Chrysalis R1 and 4 Epochal Advent (65,862 DPS in Alyosha, Cryo Traveler, Beidou, Diona)
+- [Cryo Traveler](https://gi-beta73.github.io/cryo-traveler/): DPS, Whitelake Frostfeather R1 and 4 Heart of the Furnace (253,425 DPS in Cryo Traveler, Odette, Yae Miko, Danica); support, Whitelake Frostfeather R1 and 4 Epochal Advent (232,806 DPS in Yumemizuki Mizuki, Tsaritsa, Odette, Cryo Traveler)
 - [Cyno](https://gi-beta73.github.io/cyno/): DPS, Staff of the Scarlet Sands R1 and 4 Disenchantment in Deep Shadow (223,405 DPS in Cyno, Odette, Danica, Yae Miko)
 - [Dahlia](https://gi-beta73.github.io/dahlia/): support, Favonius Sword R5 and 4 Noblesse Oblige (138,891 DPS in Skirk, Escoffier, Furina, Dahlia)
 - [Danica](https://gi-beta73.github.io/danica/): support, Torrents of Spring R1 and 4 Tenacity of the Millelith (292,868 DPS in Tsaritsa, Yae Miko, Danica, Odette); DPS, Torrents of Spring R1 and 4 Disenchantment in Deep Shadow (158,927 DPS in Danica, Odette, Escoffier, Mitya)
 - [Dehya](https://gi-beta73.github.io/dehya/): support, Sacrificial Greatsword R5 and 4 Scroll of the Hero of Cinder City (113,853 DPS in Mualani, Mona, Sucrose, Dehya); DPS, Favonius Greatsword R5 and 4 Marechaussee Hunter (62,862 DPS in Dehya, Furina, Bennett, Kaedehara Kazuha)
 - [Dendro Traveler](https://gi-beta73.github.io/dendro-traveler/): support, Xiphos' Moonlight R5 and 4 Deepwood Memories (64,155 DPS in Nilou, Nahida, Sangonomiya Kokomi, Dendro Traveler)
 - [Diluc](https://gi-beta73.github.io/diluc/): DPS, Fruitful Hook R5 and 4 Long Night's Oath (102,537 DPS in Diluc, Bennett, Furina, Xianyun)
-- [Diona](https://gi-beta73.github.io/diona/): support, Favonius Warbow R5 and 2 Emblem of Severed Fate + 2 Celestial Gift (65,862 DPS in Alyosha, Cryo Traveler, Beidou, Diona)
+- [Diona](https://gi-beta73.github.io/diona/): support, Favonius Warbow R5 and 4 Tenacity of the Millelith (183,673 DPS in Tsaritsa, Alyosha, Diona, Sucrose)
 - [Dori](https://gi-beta73.github.io/dori/): DPS, Flame-Forged Insight R5 and 4 Flower of Paradise Lost (94,751 DPS in Dori, Nahida, Furina, Yelan); support, Makhaira Aquamarine R5 and 4 Scroll of the Hero of Cinder City (70,026 DPS in Cyno, Nahida, Furina, Dori)
 - [Durin](https://gi-beta73.github.io/durin/): DPS, Athame Artis R1 and 4 A Day Carved From Rising Winds (144,312 DPS in Durin, Citlali, Escoffier, Nicole); sub-DPS, Athame Artis R1 and 4 A Day Carved From Rising Winds (155,393 DPS in Varka, Durin, Nicole, Prune)
 - [Electro Traveler](https://gi-beta73.github.io/electro-traveler/): DPS, Favonius Sword R5 and 4 Flower of Paradise Lost (90,439 DPS in Nahida, Xingqiu, Yelan, Electro Traveler)
@@ -322,7 +378,7 @@ Their best teams, every weapon and artifact set ranked by the team's DPS, and wh
 - [Escoffier](https://gi-beta73.github.io/escoffier/): support, Symphonist of Scents R1 and 4 Tenacity of the Millelith (228,849 DPS in Ganyu, Pingmo, Shenhe, Escoffier)
 - [Eula](https://gi-beta73.github.io/eula/): DPS, A Teaspoon of Transcendence R1 and 4 Blizzard Strayer (107,198 DPS in Eula, Furina, Shenhe, Escoffier)
 - [Faruzan](https://gi-beta73.github.io/faruzan/): support, Elegy for the End R1 and 4 Tenacity of the Millelith (207,243 DPS in Xiao, Faruzan, Pingmo, Xianyun)
-- [Fischl](https://gi-beta73.github.io/fischl/): sub-DPS, Sacrificial Bow R5 and 4 Golden Troupe (119,917 DPS in Arlecchino, Chevreuse, Fischl, Bennett)
+- [Fischl](https://gi-beta73.github.io/fischl/): sub-DPS, Breezeborne Refrain R5 and 4 Noblesse Oblige (129,043 DPS in Cryo Traveler, Tsaritsa, Fischl, Alyosha)
 - [Flins](https://gi-beta73.github.io/flins/): DPS, Bloodsoaked Ruins R1 and 4 Night of the Sky's Unveiling (157,805 DPS in Flins, Ineffa, Columbina, Jahoda)
 - [Freminet](https://gi-beta73.github.io/freminet/): DPS, A Teaspoon of Transcendence R1 and 4 Blizzard Strayer (101,279 DPS in Freminet, Furina, Shenhe, Escoffier)
 - [Furina](https://gi-beta73.github.io/furina/): support, Key of Khaj-Nisut R1 and 4 Tenacity of the Millelith (215,167 DPS in Hu Tao, Pingmo, Furina, Zhongli); DPS, Splendor of Tranquil Waters R1 and 4 Archaic Petra (98,136 DPS in Furina, Yelan, Xilonen, Kaedehara Kazuha)
@@ -360,24 +416,24 @@ Their best teams, every weapon and artifact set ranked by the team's DPS, and wh
 - [Lyney](https://gi-beta73.github.io/lyney/): DPS, The First Great Magic R1 and 4 Marechaussee Hunter (107,737 DPS in Lyney, Bennett, Chevreuse, Fischl)
 - [Mavuika](https://gi-beta73.github.io/mavuika/): DPS, A Thousand Blazing Suns R1 and 4 Obsidian Codex (153,647 DPS in Mavuika, Citlali, Iansan, Xilonen); sub-DPS, A Thousand Blazing Suns R1 and 4 Scroll of the Hero of Cinder City (152,552 DPS in Mualani, Mona, Sucrose, Mavuika)
 - [Mika](https://gi-beta73.github.io/mika/): support, Symphonist of Scents R1 and 4 Ocean-Hued Clam (64,365 DPS in Eula, Furina, Raiden Shogun, Mika)
-- [Mitya](https://gi-beta73.github.io/mitya/): DPS, Starsealed Edict R1 and 2 Wanderer's Troupe + 2 Gilded Dreams (209,953 DPS in Mitya, Odette, Yae Miko, Valeriy); support, Wandering Evenstar R5 and 4 Tenacity of the Millelith (255,675 DPS in Tsaritsa, Mitya, Danica, Odette)
+- [Mitya](https://gi-beta73.github.io/mitya/): DPS, Starsealed Edict R1 and 4 Disenchantment in Deep Shadow (211,016 DPS in Mitya, Tsaritsa, Odette, Valeriy); support, Wandering Evenstar R5 and 4 Tenacity of the Millelith (255,675 DPS in Tsaritsa, Mitya, Danica, Odette)
 - [Mona](https://gi-beta73.github.io/mona/): support, Favonius Codex R5 and 4 Celestial Gift (152,552 DPS in Mualani, Mona, Sucrose, Mavuika)
 - [Mualani](https://gi-beta73.github.io/mualani/): DPS, Surf's Up R1 and 4 Obsidian Codex (152,552 DPS in Mualani, Mona, Sucrose, Mavuika)
 - [Nahida](https://gi-beta73.github.io/nahida/): support, Nightweaver's Looking Glass R1 and 4 Deepwood Memories (174,175 DPS in Nefer, Columbina, Nahida, Lauma)
 - [Navia](https://gi-beta73.github.io/navia/): DPS, Verdict R1 and 4 Marechaussee Hunter (92,817 DPS in Navia, Xilonen, Bennett, Furina); support, Verdict R1 and 4 Archaic Petra (90,530 DPS in Neuvillette, Furina, Navia, Xilonen)
 - [Nefer](https://gi-beta73.github.io/nefer/): DPS, Reliquary of Truth R1 and 4 Night of the Sky's Unveiling (174,175 DPS in Nefer, Columbina, Nahida, Lauma)
 - [Neuvillette](https://gi-beta73.github.io/neuvillette/): DPS, Tome of the Eternal Flow R1 and 4 Marechaussee Hunter (134,805 DPS in Neuvillette, Columbina, Ineffa, Kaedehara Kazuha)
-- [Nicole](https://gi-beta73.github.io/nicole/): support, Angelos' Heptades R1 and 4 Celestial Gift (155,393 DPS in Varka, Durin, Nicole, Prune)
+- [Nicole](https://gi-beta73.github.io/nicole/): support, A Thousand Floating Dreams R1 and 4 A Day Carved From Rising Winds (225,761 DPS in Tsaritsa, Odette, Yae Miko, Nicole)
 - [Nilou](https://gi-beta73.github.io/nilou/): sub-DPS, Key of Khaj-Nisut R1 and 4 Silken Moon's Serenade (126,803 DPS in Lauma, Nilou, Columbina, Nahida); DPS, Favonius Sword R5 and 2 Tenacity of the Millelith + 2 Vourukasha's Glow (64,155 DPS in Nilou, Nahida, Sangonomiya Kokomi, Dendro Traveler)
 - [Ningguang](https://gi-beta73.github.io/ningguang/): DPS, Starsealed Edict R1 and 4 Marechaussee Hunter (82,796 DPS in Ningguang, Bennett, Furina, Xilonen); support, Angelos' Heptades R1 and 4 Scroll of the Hero of Cinder City (65,511 DPS in Navia, Bennett, Furina, Ningguang)
 - [Noelle](https://gi-beta73.github.io/noelle/): DPS, Redhorn Stonethresher R1 and 4 Marechaussee Hunter (58,416 DPS in Noelle, Furina, Gorou, Xilonen); support, Favonius Greatsword R5 and 4 Husk of Opulent Dreams (55,045 DPS in Arataki Itto, Gorou, Furina, Noelle)
-- [Odette](https://gi-beta73.github.io/odette/): support, Whitelake Frostfeather R1 and 4 Heart of the Furnace (292,868 DPS in Tsaritsa, Yae Miko, Danica, Odette)
+- [Odette](https://gi-beta73.github.io/odette/): sub-DPS, Whitelake Frostfeather R1 and 4 Heart of the Furnace (292,868 DPS in Tsaritsa, Yae Miko, Danica, Odette)
 - [Ororon](https://gi-beta73.github.io/ororon/): support, Polar Star R1 and 4 Scroll of the Hero of Cinder City (132,801 DPS in Mavuika, Bennett, Chevreuse, Ororon)
 - [Pingmo](https://gi-beta73.github.io/pingmo/): support, A Reed to Sing the Seasons R1 and 4 Noblesse Oblige (273,965 DPS in Hu Tao, Pingmo, Yelan, Zhongli)
-- [Prune](https://gi-beta73.github.io/prune/): support, Vivid Notions R1 and 4 Viridescent Venerer (155,393 DPS in Varka, Durin, Nicole, Prune)
+- [Prune](https://gi-beta73.github.io/prune/): support, Favonius Codex R5 and 4 Viridescent Venerer (234,131 DPS in Tsaritsa, Odette, Prune, Vodyanitsa)
 - [Pyro Traveler](https://gi-beta73.github.io/pyro-traveler/): sub-DPS, Exaiphanes Blade R1 and 4 Scroll of the Hero of Cinder City (123,980 DPS in Mualani, Pyro Traveler, Mona, Sucrose)
 - [Qingping](https://gi-beta73.github.io/qingping/): DPS, Starsealed Edict R1 and 4 Blizzard Strayer (187,276 DPS in Qingping, Pingmo, Shenhe, Zhongli); sub-DPS, Kagura's Verity R1 and 4 Empyrean Sojourn (221,232 DPS in Ganyu, Pingmo, Qingping, Escoffier)
-- [Qiqi](https://gi-beta73.github.io/qiqi/): support, Key of Khaj-Nisut R1 and 4 Tenacity of the Millelith (147,903 DPS in Vesna, Qiqi, Cryo Traveler, Faruzan)
+- [Qiqi](https://gi-beta73.github.io/qiqi/): support, Key of Khaj-Nisut R1 and 4 Tenacity of the Millelith (207,365 DPS in Sandrone, Odette, Yae Miko, Qiqi)
 - [Raiden Shogun](https://gi-beta73.github.io/raiden-shogun/): DPS, Dragon's Bane R5 and 4 Flower of Paradise Lost (97,754 DPS in Raiden Shogun, Nahida, Xingqiu, Yelan); support, Engulfing Lightning R1 and 4 Silken Moon's Serenade (128,431 DPS in Raiden Shogun, Columbina, Durin, Ineffa)
 - [Razor](https://gi-beta73.github.io/razor/): DPS, Gest of the Mighty Wolf R1 and 4 A Day Carved From Rising Winds (128,138 DPS in Razor, Chevreuse, Durin, Nicole)
 - [Rosaria](https://gi-beta73.github.io/rosaria/): support, Favonius Lance R5 and 4 Noblesse Oblige (136,759 DPS in Mavuika, Bennett, Citlali, Rosaria); DPS, A Reed to Sing the Seasons R1 and 4 Empyrean Sojourn (46,202 DPS in Amber, Bennett, Rosaria, Zhongli)
@@ -389,19 +445,19 @@ Their best teams, every weapon and artifact set ranked by the team's DPS, and wh
 - [Shikanoin Heizou](https://gi-beta73.github.io/shikanoin-heizou/): driver, Sacrificial Fragments R5 and 4 Viridescent Venerer (57,062 DPS in Shikanoin Heizou, Fischl, Yae Miko, Yelan)
 - [Sigewinne](https://gi-beta73.github.io/sigewinne/): support, Silvershower Heartstrings R1 and 4 Archaic Petra (96,594 DPS in Neuvillette, Furina, Sigewinne, Xilonen)
 - [Skirk](https://gi-beta73.github.io/skirk/): DPS, Azurelight R1 and 4 Finale of the Deep Galleries (182,589 DPS in Skirk, Pingmo, Shenhe, Escoffier)
-- [Sucrose](https://gi-beta73.github.io/sucrose/): support, A Thousand Floating Dreams R1 and 4 Viridescent Venerer (196,406 DPS in Mitya, Odette, Valeriy, Sucrose)
+- [Sucrose](https://gi-beta73.github.io/sucrose/): support, Favonius Codex R5 and 4 Viridescent Venerer (211,905 DPS in Sandrone, Odette, Yae Miko, Sucrose)
 - [Tartaglia](https://gi-beta73.github.io/tartaglia/): DPS, The First Great Magic R1 and 4 Marechaussee Hunter (63,912 DPS in Tartaglia, Xiangling, Furina, Bennett)
 - [Thoma](https://gi-beta73.github.io/thoma/): sub-DPS, Favonius Lance R5 and 4 Scroll of the Hero of Cinder City (62,118 DPS in Wriothesley, Thoma, Bennett, Kaedehara Kazuha)
 - [Tighnari](https://gi-beta73.github.io/tighnari/): DPS, Hunter's Path R1 and 4 Gilded Dreams (85,978 DPS in Tighnari, Furina, Kuki Shinobu, Nahida)
 - [Tsaritsa (Anastasya)](https://gi-beta73.github.io/tsaritsa/): DPS, Silverdawn R1 and 4 Disenchantment in Deep Shadow (292,868 DPS in Tsaritsa, Yae Miko, Danica, Odette); support, Breezeborne Refrain R5 and 4 Tenacity of the Millelith (257,726 DPS in Sandrone, Yae Miko, Odette, Tsaritsa)
-- [Valeriy](https://gi-beta73.github.io/valeriy/): support, Athame Artis R1 and 4 Noblesse Oblige (209,953 DPS in Mitya, Odette, Yae Miko, Valeriy)
+- [Valeriy](https://gi-beta73.github.io/valeriy/): support, Key of Khaj-Nisut R1 and 4 Instructor (211,016 DPS in Mitya, Tsaritsa, Odette, Valeriy)
 - [Varesa](https://gi-beta73.github.io/varesa/): DPS, Crane's Echoing Call R1 and 4 Scroll of the Hero of Cinder City (117,806 DPS in Varesa, Chevreuse, Durin, Nicole)
 - [Varka](https://gi-beta73.github.io/varka/): DPS, Gest of the Mighty Wolf R1 and 4 A Day Carved From Rising Winds (155,393 DPS in Varka, Durin, Nicole, Prune)
 - [Venti](https://gi-beta73.github.io/venti/): DPS, The Daybreak Chronicles R1 and 4 A Day Carved From Rising Winds (110,165 DPS in Venti, Faruzan, Bennett, Durin); support, The Daybreak Chronicles R1 and 4 Viridescent Venerer (66,964 DPS in Kamisato Ayaka, Sangonomiya Kokomi, Shenhe, Venti)
 - [Vesna](https://gi-beta73.github.io/vesna/): DPS, Beyond the Chrysalis R1 and 4 Scarlet Proof (249,176 DPS in Vesna, Tsaritsa, Odette, Vodyanitsa)
 - [Vodyanitsa](https://gi-beta73.github.io/vodyanitsa/): support, Hymn of the Maelstrom R1 and 4 Tenacity of the Millelith (249,176 DPS in Vesna, Tsaritsa, Odette, Vodyanitsa)
 - [Wanderer](https://gi-beta73.github.io/wanderer/): DPS, Starsealed Edict R1 and 4 Desert Pavilion Chronicle (107,826 DPS in Wanderer, Faruzan, Durin, Nicole)
-- [Wriothesley](https://gi-beta73.github.io/wriothesley/): DPS, Cashflow Supervision R1 and 4 Marechaussee Hunter (138,677 DPS in Wriothesley, Pingmo, Shenhe, Escoffier)
+- [Wriothesley](https://gi-beta73.github.io/wriothesley/): DPS, Starsealed Edict R1 and 4 Disenchantment in Deep Shadow (196,132 DPS in Wriothesley, Odette, Yae Miko, Escoffier)
 - [Xiangling](https://gi-beta73.github.io/xiangling/): sub-DPS, Favonius Lance R5 and 4 Empyrean Sojourn (165,319 DPS in Ganyu, Bennett, Xiangling, Zhongli); DPS, Favonius Lance R5 and 4 Gilded Dreams (69,196 DPS in Xiangling, Xingqiu, Bennett, Kaedehara Kazuha)
 - [Xianyun](https://gi-beta73.github.io/xianyun/): support, Crane's Echoing Call R1 and 4 Noblesse Oblige (207,243 DPS in Xiao, Faruzan, Pingmo, Xianyun)
 - [Xiao](https://gi-beta73.github.io/xiao/): DPS, A Reed to Sing the Seasons R1 and 4 Long Night's Oath (207,243 DPS in Xiao, Faruzan, Pingmo, Xianyun)
@@ -413,7 +469,7 @@ Their best teams, every weapon and artifact set ranked by the team's DPS, and wh
 - [Yaoyao](https://gi-beta73.github.io/yaoyao/): support, Frostbreath R1 and 4 Scroll of the Hero of Cinder City (84,926 DPS in Alhaitham, Raiden Shogun, Xingqiu, Yaoyao)
 - [Yelan](https://gi-beta73.github.io/yelan/): support, Elegy for the End R1 and 4 Empyrean Sojourn (273,965 DPS in Hu Tao, Pingmo, Yelan, Zhongli); DPS, Aqua Simulacra R1 and 4 Empyrean Sojourn (98,136 DPS in Furina, Yelan, Xilonen, Kaedehara Kazuha)
 - [Yoimiya](https://gi-beta73.github.io/yoimiya/): DPS, Thundering Pulse R1 and 4 Gilded Dreams (101,338 DPS in Yoimiya, Yelan, Fischl, Zhongli)
-- [Yumemizuki Mizuki](https://gi-beta73.github.io/yumemizuki-mizuki/): DPS, Sunny Morning Sleep-In R1 and 2 Emblem of Severed Fate + 2 Wanderer's Troupe (78,619 DPS in Yumemizuki Mizuki, Furina, Fischl, Xilonen)
+- [Yumemizuki Mizuki](https://gi-beta73.github.io/yumemizuki-mizuki/): DPS, Sunny Morning Sleep-In R1 and 4 Blizzard Strayer (243,735 DPS in Yumemizuki Mizuki, Tsaritsa, Odette, Vodyanitsa)
 - [Yun Jin](https://gi-beta73.github.io/yun-jin/): support, Favonius Lance R5 and 4 Scroll of the Hero of Cinder City (93,333 DPS in Arlecchino, Yelan, Bennett, Yun Jin)
 - [Zhongli](https://gi-beta73.github.io/zhongli/): support, Goldbound Pact R1 and 4 Tenacity of the Millelith (273,965 DPS in Hu Tao, Pingmo, Yelan, Zhongli); DPS, Goldbound Pact R1 and 4 Golden Troupe (163,866 DPS in Zhongli, Pingmo, Yelan, Xilonen)
 - [Zibai](https://gi-beta73.github.io/zibai/): DPS, Lightbearing Moonshard R1 and 4 Night of the Sky's Unveiling (194,068 DPS in Zibai, Pingmo, Zhongli, Columbina); support, Peak Patrol Song R1 and 4 Archaic Petra (156,868 DPS in Zhongli, Pingmo, Yelan, Zibai)
@@ -423,7 +479,7 @@ Their best teams, every weapon and artifact set ranked by the team's DPS, and wh
 - [FAQ](https://gi-beta73.github.io/faq/): what the optimizer does, data privacy, importing artifacts
 - [Privacy](https://gi-beta73.github.io/privacy/): what is stored where, Google Drive sync, links to a team, what the site counts, what the connector gets
 - [Terms](https://gi-beta73.github.io/terms/): free, as it is. When you quote the numbers, name the site with a link
-- [Builds for every character](https://gi-beta73.github.io/optimizers/): best weapon, artifacts, main stats and Energy Recharge side by side. Each character's page has their best teams and what constellations add
+- [Guides for every character](https://gi-beta73.github.io/guides/): best weapon, artifacts, main stats and Energy Recharge side by side. Each character's page has their best teams and what constellations add
 - [Team DPS](https://gi-beta73.github.io/teams/): the teams above, compared
 - [DPS ranking by character](https://gi-beta73.github.io/genshin-dps-ranking/): at C0, C2 and C6 and with their weapon, and which constellations add most
 - [Energy Recharge calculator](https://gi-beta73.github.io/genshin-energy-recharge/): how much each member of a team needs, and every character's usual need
