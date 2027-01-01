@@ -36,9 +36,9 @@ Each team played hit by hit against one level 100 enemy with 10% RES, with KQM-s
 - [Zibai Lunar-Crystallize: Zibai, Illuga, Linnea, Columbina](https://gi-beta73.github.io/teams/zibai-illuga-linnea-columbina/): 192,634 DPS
 - [Vesna Stellar Swirl: Vesna, Odette, Faruzan, Vodyanitsa](https://gi-beta73.github.io/teams/vesna-odette-faruzan-vodyanitsa/): 191,982 DPS
 - [Zibai Lunar-Crystallize: Zibai, Gorou, Linnea, Columbina](https://gi-beta73.github.io/teams/zibai-gorou-linnea-columbina/): 184,838 DPS
+- [Nefer Lunar-Bloom: Nefer, Columbina, Nahida, Lauma](https://gi-beta73.github.io/teams/nefer-columbina-nahida-lauma/): 174,175 DPS
 - [Skirk Freeze: Skirk, Escoffier, Furina, Vodyanitsa](https://gi-beta73.github.io/teams/skirk-escoffier-furina-vodyanitsa/): 169,359 DPS
 - [Zibai Lunar-Crystallize: Zibai, Illuga, Zhongli, Columbina](https://gi-beta73.github.io/teams/zibai-illuga-zhongli-columbina/): 164,510 DPS
-- [Nefer Lunar-Bloom: Nefer, Columbina, Nahida, Lauma](https://gi-beta73.github.io/teams/nefer-columbina-nahida-lauma/): 162,228 DPS
 - [Cyno Stellar-Conduct: Cyno, Mitya, Odette, Valeriy](https://gi-beta73.github.io/teams/cyno-mitya-odette-valeriy/): 161,044 DPS
 - [Flins Lunar-Charged: Flins, Ineffa, Columbina, Jahoda](https://gi-beta73.github.io/teams/flins-ineffa-columbina-jahoda/): 157,805 DPS
 - [Skirk Freeze: Skirk, Escoffier, Furina, Yelan](https://gi-beta73.github.io/teams/skirk-escoffier-furina-yelan/): 156,482 DPS
@@ -50,21 +50,21 @@ Each team played hit by hit against one level 100 enemy with 10% RES, with KQM-s
 - [Flins Lunar-Charged: Flins, Ineffa, Columbina, Sucrose](https://gi-beta73.github.io/teams/flins-ineffa-columbina-sucrose/): 149,816 DPS
 - [Vesna Stellar Swirl: Vesna, Qiqi, Cryo Traveler, Faruzan](https://gi-beta73.github.io/teams/vesna-qiqi-cryo-traveler-faruzan/): 147,903 DPS
 - [Lohen Melt: Lohen, Nicole, Durin, Prune](https://gi-beta73.github.io/teams/lohen-nicole-durin-prune/): 147,071 DPS
+- [Nefer Lunar-Bloom: Nefer, Aino, Nahida, Lauma](https://gi-beta73.github.io/teams/nefer-aino-nahida-lauma/): 144,919 DPS
 - [Kinich Burning: Kinich, Emilie, Nicole, Durin](https://gi-beta73.github.io/teams/kinich-emilie-nicole-durin/): 144,682 DPS
 - [Skirk Freeze: Skirk, Furina, Citlali, Escoffier](https://gi-beta73.github.io/teams/skirk-furina-citlali-escoffier/): 142,221 DPS
 - [Skirk Freeze: Skirk, Furina, Shenhe, Escoffier](https://gi-beta73.github.io/teams/skirk-furina-shenhe-escoffier/): 141,389 DPS
 - [Skirk Freeze: Skirk, Escoffier, Furina, Dahlia](https://gi-beta73.github.io/teams/skirk-escoffier-furina-dahlia/): 138,891 DPS
 - [Mavuika Melt: Mavuika, Bennett, Citlali, Rosaria](https://gi-beta73.github.io/teams/mavuika-bennett-citlali-rosaria/): 136,759 DPS
 - [Mavuika Melt: Mavuika, Citlali, Nicole, Xilonen](https://gi-beta73.github.io/teams/mavuika-citlali-nicole-xilonen/): 136,144 DPS
+- [Neuvillette Lunar-Charged: Neuvillette, Columbina, Ineffa, Kaedehara Kazuha](https://gi-beta73.github.io/teams/neuvillette-columbina-ineffa-kaedehara-kazuha/): 134,805 DPS
 - [Mavuika Overloaded: Mavuika, Bennett, Chevreuse, Ororon](https://gi-beta73.github.io/teams/mavuika-bennett-chevreuse-ororon/): 132,801 DPS
-- [Nefer Lunar-Bloom: Nefer, Aino, Nahida, Lauma](https://gi-beta73.github.io/teams/nefer-aino-nahida-lauma/): 132,321 DPS
-- [Neuvillette Lunar-Charged: Neuvillette, Columbina, Ineffa, Lauma](https://gi-beta73.github.io/teams/neuvillette-columbina-ineffa-lauma/): 132,280 DPS
 - [Hu Tao Lunar-Charged: Hu Tao, Yelan, Columbina, Ineffa](https://gi-beta73.github.io/teams/hu-tao-yelan-columbina-ineffa/): 131,063 DPS
-- [Neuvillette Lunar-Charged: Neuvillette, Columbina, Ineffa, Kaedehara Kazuha](https://gi-beta73.github.io/teams/neuvillette-columbina-ineffa-kaedehara-kazuha/): 130,138 DPS
 - [Mavuika Melt: Mavuika, Bennett, Xilonen, Kaeya](https://gi-beta73.github.io/teams/mavuika-bennett-xilonen-kaeya/): 129,734 DPS
-- [Lauma Lunar-Bloom: Lauma, Nilou, Columbina, Nahida](https://gi-beta73.github.io/teams/lauma-nilou-columbina-nahida/): 129,343 DPS
 - [Raiden Lunar-Charged: Raiden Shogun, Columbina, Durin, Ineffa](https://gi-beta73.github.io/teams/raiden-shogun-columbina-durin-ineffa/): 128,431 DPS
+- [Neuvillette Lunar-Charged: Neuvillette, Columbina, Ineffa, Lauma](https://gi-beta73.github.io/teams/neuvillette-columbina-ineffa-lauma/): 128,245 DPS
 - [Razor Overloaded: Razor, Chevreuse, Durin, Nicole](https://gi-beta73.github.io/teams/razor-chevreuse-durin-nicole/): 128,138 DPS
+- [Lauma Lunar-Bloom: Lauma, Nilou, Columbina, Nahida](https://gi-beta73.github.io/teams/lauma-nilou-columbina-nahida/): 126,803 DPS
 - [Mualani Vaporize: Mualani, Pyro Traveler, Mona, Sucrose](https://gi-beta73.github.io/teams/mualani-pyro-traveler-mona-sucrose/): 123,980 DPS
 - [Clorinde Lunar-Charged: Clorinde, Columbina, Durin, Ineffa](https://gi-beta73.github.io/teams/clorinde-columbina-durin-ineffa/): 123,591 DPS
 - [Flins Lunar-Charged: Flins, Fischl, Columbina, Sucrose](https://gi-beta73.github.io/teams/flins-fischl-columbina-sucrose/): 122,288 DPS

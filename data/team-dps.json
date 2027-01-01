@@ -3,8 +3,8 @@
  "about": "The DPS of Genshin Impact teams, each played hit by hit with its rotation against one level 100 enemy with 10% RES, with KQM-standard artifacts and no weapons from limited banners.",
  "source": "Stellar Optimizer, https://gi-beta73.github.io/",
  "gameVersion": "7.3",
- "calculatedOn": "2026-12-31",
- "calculatedWith": "Stellar Optimizer 2.6.2",
+ "calculatedOn": "2027-01-01",
+ "calculatedWith": "Stellar Optimizer 2.13.7",
  "teams": [
   {
    "rank": 1,
@@ -1151,6 +1151,88 @@
   },
   {
    "rank": 15,
+   "name": "Nefer Lunar-Bloom",
+   "dps": 174175,
+   "rotationSeconds": 16.7,
+   "damagePerRotation": 2908720,
+   "members": [
+    {
+     "character": "Nefer",
+     "constellation": 0,
+     "weapon": "The Widsith R5",
+     "artifacts": "4 Night of the Sky's Unveiling",
+     "mainStats": {
+      "sands": "eleMas",
+      "goblet": "eleMas",
+      "circlet": "critRate_"
+     },
+     "dps": 125749,
+     "sharePercent": 72.2,
+     "energyRecharge": {
+      "has": 111,
+      "needs": 100,
+      "burstEveryNthRotation": 2
+     }
+    },
+    {
+     "character": "Columbina",
+     "constellation": 0,
+     "weapon": "Prototype Amber R5",
+     "artifacts": "4 Silken Moon's Serenade",
+     "mainStats": {
+      "sands": "enerRech_",
+      "goblet": "hp_",
+      "circlet": "critDMG_"
+     },
+     "dps": 33950,
+     "sharePercent": 19.5,
+     "energyRecharge": {
+      "has": 188.3,
+      "needs": 184.1
+     }
+    },
+    {
+     "character": "Nahida",
+     "constellation": 0,
+     "weapon": "Favonius Codex R5",
+     "artifacts": "4 Deepwood Memories",
+     "mainStats": {
+      "sands": "eleMas",
+      "goblet": "eleMas",
+      "circlet": "eleMas"
+     },
+     "dps": 3071,
+     "sharePercent": 1.8,
+     "energyRecharge": {
+      "has": 168,
+      "needs": 167.9
+     }
+    },
+    {
+     "character": "Lauma",
+     "constellation": 0,
+     "weapon": "Etherlight Spindlelute R5",
+     "artifacts": "4 Instructor",
+     "mainStats": {
+      "sands": "eleMas",
+      "goblet": "eleMas",
+      "circlet": "eleMas"
+     },
+     "dps": 11405,
+     "sharePercent": 6.5,
+     "energyRecharge": {
+      "has": 183,
+      "needs": 180.6
+     }
+    }
+   ],
+   "rotation": "Nahida E N1 -> Nefer E 2[C D] C E 3[C D] N1 Q? -> Nahida Q -> Columbina N1 Q E? -> Lauma Q hE -> Nahida",
+   "rotationFrom": "Stellar Optimizer search",
+   "page": "https://gi-beta73.github.io/teams/nefer-columbina-nahida-lauma/",
+   "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Nefer,Columbina,Nahida,Lauma"
+  },
+  {
+   "rank": 16,
    "name": "Skirk Freeze",
    "dps": 169359,
    "rotationSeconds": 21.4,
@@ -1231,7 +1313,7 @@
    "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Skirk,Escoffier,Furina,Vodyanitsa"
   },
   {
-   "rank": 16,
+   "rank": 17,
    "name": "Zibai Lunar-Crystallize",
    "dps": 164510,
    "rotationSeconds": 19.1,
@@ -1311,88 +1393,6 @@
    "rotationFrom": "Stellar Optimizer search",
    "page": "https://gi-beta73.github.io/teams/zibai-illuga-zhongli-columbina/",
    "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Zibai,Illuga,Zhongli,Columbina"
-  },
-  {
-   "rank": 17,
-   "name": "Nefer Lunar-Bloom",
-   "dps": 162228,
-   "rotationSeconds": 17.3,
-   "damagePerRotation": 2806546,
-   "members": [
-    {
-     "character": "Nefer",
-     "constellation": 0,
-     "weapon": "Clash of Kings R1",
-     "artifacts": "4 Night of the Sky's Unveiling",
-     "mainStats": {
-      "sands": "eleMas",
-      "goblet": "eleMas",
-      "circlet": "critDMG_"
-     },
-     "dps": 114311,
-     "sharePercent": 70.5,
-     "energyRecharge": {
-      "has": 111,
-      "needs": 100
-     }
-    },
-    {
-     "character": "Columbina",
-     "constellation": 0,
-     "weapon": "Sacrificial Jade R1",
-     "artifacts": "4 Silken Moon's Serenade",
-     "mainStats": {
-      "sands": "enerRech_",
-      "goblet": "hp_",
-      "circlet": "critDMG_"
-     },
-     "dps": 32964,
-     "sharePercent": 20.3,
-     "energyRecharge": {
-      "has": 226.9,
-      "needs": 226.1
-     }
-    },
-    {
-     "character": "Nahida",
-     "constellation": 0,
-     "weapon": "Favonius Codex R5",
-     "artifacts": "4 Deepwood Memories",
-     "mainStats": {
-      "sands": "eleMas",
-      "goblet": "eleMas",
-      "circlet": "eleMas"
-     },
-     "dps": 3811,
-     "sharePercent": 2.3,
-     "energyRecharge": {
-      "has": 157,
-      "needs": 135.3
-     }
-    },
-    {
-     "character": "Lauma",
-     "constellation": 0,
-     "weapon": "Etherlight Spindlelute R5",
-     "artifacts": "4 Instructor",
-     "mainStats": {
-      "sands": "eleMas",
-      "goblet": "eleMas",
-      "circlet": "eleMas"
-     },
-     "dps": 11143,
-     "sharePercent": 6.9,
-     "energyRecharge": {
-      "has": 169.1,
-      "needs": 168.6
-     }
-    }
-   ],
-   "rotation": "Nefer E 3[C D] E 3[C D] -> Nahida Q E -> Columbina Q E -> Lauma Q hE -> Nefer",
-   "firstRotation": "Columbina E",
-   "rotationFrom": "Stellar Optimizer search",
-   "page": "https://gi-beta73.github.io/teams/nefer-columbina-nahida-lauma/",
-   "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Nefer,Columbina,Nahida,Lauma"
   },
   {
    "rank": 18,
@@ -2295,6 +2295,87 @@
   },
   {
    "rank": 29,
+   "name": "Nefer Lunar-Bloom",
+   "dps": 144919,
+   "rotationSeconds": 15.7,
+   "damagePerRotation": 2275224,
+   "members": [
+    {
+     "character": "Nefer",
+     "constellation": 0,
+     "weapon": "Clash of Kings R1",
+     "artifacts": "4 Night of the Sky's Unveiling",
+     "mainStats": {
+      "sands": "eleMas",
+      "goblet": "eleMas",
+      "circlet": "critDMG_"
+     },
+     "dps": 134703,
+     "sharePercent": 93,
+     "energyRecharge": {
+      "has": 111,
+      "needs": 100
+     }
+    },
+    {
+     "character": "Aino",
+     "constellation": 6,
+     "weapon": "Forest Regalia R5",
+     "artifacts": "4 Instructor",
+     "mainStats": {
+      "sands": "enerRech_",
+      "goblet": "hydro_dmg_",
+      "circlet": "atk_"
+     },
+     "dps": 1452,
+     "sharePercent": 1,
+     "energyRecharge": {
+      "has": 215.6,
+      "needs": 211
+     }
+    },
+    {
+     "character": "Nahida",
+     "constellation": 0,
+     "weapon": "Etherlight Spindlelute R5",
+     "artifacts": "4 Silken Moon's Serenade",
+     "mainStats": {
+      "sands": "eleMas",
+      "goblet": "eleMas",
+      "circlet": "eleMas"
+     },
+     "dps": 4382,
+     "sharePercent": 3,
+     "energyRecharge": {
+      "has": 177,
+      "needs": 170.2
+     }
+    },
+    {
+     "character": "Lauma",
+     "constellation": 0,
+     "weapon": "Etherlight Spindlelute R5",
+     "artifacts": "4 Deepwood Memories",
+     "mainStats": {
+      "sands": "eleMas",
+      "goblet": "eleMas",
+      "circlet": "eleMas"
+     },
+     "dps": 4381,
+     "sharePercent": 3,
+     "energyRecharge": {
+      "has": 190,
+      "needs": 187.6
+     }
+    }
+   ],
+   "rotation": "Nefer N1 E 3[C D] E C 2[C D] N1 -> Nahida Q E -> Lauma Q E -> Aino E Q N1 -> Nefer",
+   "rotationFrom": "Stellar Optimizer search",
+   "page": "https://gi-beta73.github.io/teams/nefer-aino-nahida-lauma/",
+   "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Nefer,Aino,Nahida,Lauma"
+  },
+  {
+   "rank": 30,
    "name": "Kinich Burning",
    "dps": 144682,
    "rotationSeconds": 18.4,
@@ -2376,7 +2457,7 @@
    "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Kinich,Emilie,Nicole,Durin"
   },
   {
-   "rank": 30,
+   "rank": 31,
    "name": "Skirk Freeze",
    "dps": 142221,
    "rotationSeconds": 22.6,
@@ -2457,7 +2538,7 @@
    "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Skirk,Furina,Citlali,Escoffier"
   },
   {
-   "rank": 31,
+   "rank": 32,
    "name": "Skirk Freeze",
    "dps": 141389,
    "rotationSeconds": 20.2,
@@ -2539,7 +2620,7 @@
    "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Skirk,Furina,Shenhe,Escoffier"
   },
   {
-   "rank": 32,
+   "rank": 33,
    "name": "Skirk Freeze",
    "dps": 138891,
    "rotationSeconds": 22.5,
@@ -2620,7 +2701,7 @@
    "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Skirk,Escoffier,Furina,Dahlia"
   },
   {
-   "rank": 33,
+   "rank": 34,
    "name": "Mavuika Melt",
    "dps": 136759,
    "rotationSeconds": 18.1,
@@ -2702,7 +2783,7 @@
    "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Mavuika,Bennett,Citlali,Rosaria"
   },
   {
-   "rank": 34,
+   "rank": 35,
    "name": "Mavuika Melt",
    "dps": 136144,
    "rotationSeconds": 18,
@@ -2783,7 +2864,92 @@
    "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Mavuika,Citlali,Nicole,Xilonen"
   },
   {
-   "rank": 35,
+   "rank": 36,
+   "name": "Neuvillette Lunar-Charged",
+   "dps": 134805,
+   "rotationSeconds": 15.9,
+   "damagePerRotation": 2143392,
+   "members": [
+    {
+     "character": "Neuvillette",
+     "constellation": 0,
+     "weapon": "Sacrificial Jade R1",
+     "artifacts": "4 Marechaussee Hunter",
+     "mainStats": {
+      "sands": "hp_",
+      "goblet": "hydro_dmg_",
+      "circlet": "critDMG_"
+     },
+     "dps": 38573,
+     "sharePercent": 28.6,
+     "energyRecharge": {
+      "has": 111,
+      "needs": 100,
+      "burstEveryNthRotation": 2
+     }
+    },
+    {
+     "character": "Columbina",
+     "constellation": 0,
+     "weapon": "Sacrificial Jade R1",
+     "artifacts": "4 Aubade of Morningstar and Moon",
+     "mainStats": {
+      "sands": "hp_",
+      "goblet": "hp_",
+      "circlet": "critDMG_"
+     },
+     "dps": 47911,
+     "sharePercent": 35.5,
+     "energyRecharge": {
+      "has": 111,
+      "needs": 100,
+      "burstEveryNthRotation": 2
+     }
+    },
+    {
+     "character": "Ineffa",
+     "constellation": 0,
+     "weapon": "Prospector's Shovel R5",
+     "artifacts": "4 Silken Moon's Serenade",
+     "mainStats": {
+      "sands": "atk_",
+      "goblet": "atk_",
+      "circlet": "critDMG_"
+     },
+     "dps": 41413,
+     "sharePercent": 30.7,
+     "energyRecharge": {
+      "has": 147.6,
+      "needs": 147.4,
+      "burstEveryNthRotation": 2
+     }
+    },
+    {
+     "character": "Kaedehara Kazuha",
+     "constellation": 0,
+     "weapon": "Silver Light R5",
+     "artifacts": "4 Viridescent Venerer",
+     "mainStats": {
+      "sands": "eleMas",
+      "goblet": "eleMas",
+      "circlet": "eleMas"
+     },
+     "dps": 6908,
+     "sharePercent": 5.1,
+     "energyRecharge": {
+      "has": 144.1,
+      "needs": 138.6,
+      "burstEveryNthRotation": 2
+     }
+    }
+   ],
+   "rotation": "Kaedehara Kazuha Q? E P -> Columbina E Q? -> Neuvillette E?/Q CA D -> Kaedehara Kazuha E P -> Neuvillette E CA D -> Ineffa E? Q? -> Kaedehara Kazuha",
+   "rotationFrom": "Stellar Optimizer search",
+   "page": "https://gi-beta73.github.io/teams/neuvillette-columbina-ineffa-kaedehara-kazuha/",
+   "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Neuvillette,Columbina,Ineffa,Kaedehara+Kazuha"
+  },
+  {
+   "rank": 37,
    "name": "Mavuika Overloaded",
    "dps": 132801,
    "rotationSeconds": 16.9,
@@ -2865,172 +3031,6 @@
    "rotationFrom": "Stellar Optimizer search",
    "page": "https://gi-beta73.github.io/teams/mavuika-bennett-chevreuse-ororon/",
    "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Mavuika,Bennett,Chevreuse,Ororon"
-  },
-  {
-   "rank": 36,
-   "name": "Nefer Lunar-Bloom",
-   "dps": 132321,
-   "rotationSeconds": 17.5,
-   "damagePerRotation": 2315624,
-   "members": [
-    {
-     "character": "Nefer",
-     "constellation": 0,
-     "weapon": "Clash of Kings R1",
-     "artifacts": "4 Night of the Sky's Unveiling",
-     "mainStats": {
-      "sands": "eleMas",
-      "goblet": "eleMas",
-      "circlet": "critDMG_"
-     },
-     "dps": 120120,
-     "sharePercent": 90.8,
-     "energyRecharge": {
-      "has": 111,
-      "needs": 100,
-      "burstEveryNthRotation": 2
-     }
-    },
-    {
-     "character": "Aino",
-     "constellation": 6,
-     "weapon": "Forest Regalia R5",
-     "artifacts": "4 Instructor",
-     "mainStats": {
-      "sands": "enerRech_",
-      "goblet": "hydro_dmg_",
-      "circlet": "atk_"
-     },
-     "dps": 1305,
-     "sharePercent": 1,
-     "energyRecharge": {
-      "has": 197.1,
-      "needs": 195.7
-     }
-    },
-    {
-     "character": "Nahida",
-     "constellation": 0,
-     "weapon": "The Widsith R5",
-     "artifacts": "4 Deepwood Memories",
-     "mainStats": {
-      "sands": "eleMas",
-      "goblet": "eleMas",
-      "circlet": "eleMas"
-     },
-     "dps": 5711,
-     "sharePercent": 4.3,
-     "energyRecharge": {
-      "has": 111,
-      "needs": 100,
-      "burstEveryNthRotation": 2
-     }
-    },
-    {
-     "character": "Lauma",
-     "constellation": 0,
-     "weapon": "Etherlight Spindlelute R5",
-     "artifacts": "4 Silken Moon's Serenade",
-     "mainStats": {
-      "sands": "eleMas",
-      "goblet": "eleMas",
-      "circlet": "eleMas"
-     },
-     "dps": 5184,
-     "sharePercent": 3.9,
-     "energyRecharge": {
-      "has": 182.5,
-      "needs": 181.1
-     }
-    }
-   ],
-   "rotation": "Nefer E 3[C D] E N1 D 3[C D] Q? -> Lauma hE Q -> Aino E Q -> Nahida E Q? -> Nefer",
-   "rotationFrom": "Stellar Optimizer search",
-   "page": "https://gi-beta73.github.io/teams/nefer-aino-nahida-lauma/",
-   "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Nefer,Aino,Nahida,Lauma"
-  },
-  {
-   "rank": 37,
-   "name": "Neuvillette Lunar-Charged",
-   "dps": 132280,
-   "rotationSeconds": 18.9,
-   "damagePerRotation": 2500088,
-   "members": [
-    {
-     "character": "Neuvillette",
-     "constellation": 0,
-     "weapon": "Sacrificial Jade R1",
-     "artifacts": "4 Marechaussee Hunter",
-     "mainStats": {
-      "sands": "enerRech_",
-      "goblet": "hydro_dmg_",
-      "circlet": "critDMG_"
-     },
-     "dps": 28282,
-     "sharePercent": 21.4,
-     "energyRecharge": {
-      "has": 173.8,
-      "needs": 170
-     }
-    },
-    {
-     "character": "Columbina",
-     "constellation": 0,
-     "weapon": "Sacrificial Jade R1",
-     "artifacts": "4 Silken Moon's Serenade",
-     "mainStats": {
-      "sands": "hp_",
-      "goblet": "hydro_dmg_",
-      "circlet": "critDMG_"
-     },
-     "dps": 35851,
-     "sharePercent": 27.1,
-     "energyRecharge": {
-      "has": 131,
-      "needs": 113.2,
-      "burstEveryNthRotation": 2
-     }
-    },
-    {
-     "character": "Ineffa",
-     "constellation": 0,
-     "weapon": "Ballad of the Fjords R1",
-     "artifacts": "4 Flower of Paradise Lost",
-     "mainStats": {
-      "sands": "eleMas",
-      "goblet": "eleMas",
-      "circlet": "eleMas"
-     },
-     "dps": 58043,
-     "sharePercent": 43.9,
-     "energyRecharge": {
-      "has": 111,
-      "needs": 100
-     }
-    },
-    {
-     "character": "Lauma",
-     "constellation": 0,
-     "weapon": "Etherlight Spindlelute R5",
-     "artifacts": "4 Deepwood Memories",
-     "mainStats": {
-      "sands": "eleMas",
-      "goblet": "eleMas",
-      "circlet": "eleMas"
-     },
-     "dps": 10104,
-     "sharePercent": 7.6,
-     "energyRecharge": {
-      "has": 168,
-      "needs": 164.4,
-      "burstEveryNthRotation": 2
-     }
-    }
-   ],
-   "rotation": "Columbina CA Q? E -> Ineffa N1 E N1 -> Lauma N1 hE N1 -> Neuvillette CA D E CA Q CA -> Lauma Q? -> Columbina",
-   "rotationFrom": "Stellar Optimizer search",
-   "page": "https://gi-beta73.github.io/teams/neuvillette-columbina-ineffa-lauma/",
-   "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Neuvillette,Columbina,Ineffa,Lauma"
   },
   {
    "rank": 38,
@@ -3119,90 +3119,6 @@
   },
   {
    "rank": 39,
-   "name": "Neuvillette Lunar-Charged",
-   "dps": 130138,
-   "rotationSeconds": 17.1,
-   "damagePerRotation": 2225352,
-   "members": [
-    {
-     "character": "Neuvillette",
-     "constellation": 0,
-     "weapon": "Sacrificial Jade R1",
-     "artifacts": "4 Night of the Sky's Unveiling",
-     "mainStats": {
-      "sands": "hp_",
-      "goblet": "hydro_dmg_",
-      "circlet": "critDMG_"
-     },
-     "dps": 40472,
-     "sharePercent": 31.1,
-     "energyRecharge": {
-      "has": 111,
-      "needs": 100,
-      "burstEveryNthRotation": 2
-     }
-    },
-    {
-     "character": "Columbina",
-     "constellation": 0,
-     "weapon": "Sacrificial Jade R1",
-     "artifacts": "4 Silken Moon's Serenade",
-     "mainStats": {
-      "sands": "enerRech_",
-      "goblet": "hp_",
-      "circlet": "critDMG_"
-     },
-     "dps": 38064,
-     "sharePercent": 29.2,
-     "energyRecharge": {
-      "has": 182.8,
-      "needs": 178.7
-     }
-    },
-    {
-     "character": "Ineffa",
-     "constellation": 0,
-     "weapon": "Ballad of the Fjords R1",
-     "artifacts": "4 Aubade of Morningstar and Moon",
-     "mainStats": {
-      "sands": "atk_",
-      "goblet": "atk_",
-      "circlet": "critDMG_"
-     },
-     "dps": 44566,
-     "sharePercent": 34.2,
-     "energyRecharge": {
-      "has": 111,
-      "needs": 109,
-      "burstEveryNthRotation": 2
-     }
-    },
-    {
-     "character": "Kaedehara Kazuha",
-     "constellation": 0,
-     "weapon": "Favonius Sword R5",
-     "artifacts": "4 Viridescent Venerer",
-     "mainStats": {
-      "sands": "eleMas",
-      "goblet": "eleMas",
-      "circlet": "eleMas"
-     },
-     "dps": 7036,
-     "sharePercent": 5.4,
-     "energyRecharge": {
-      "has": 172.3,
-      "needs": 100,
-      "burstEveryNthRotation": 2
-     }
-    }
-   ],
-   "rotation": "Ineffa E Q? -> Columbina Q E -> Neuvillette E?/Q -> Kaedehara Kazuha E P -> Neuvillette CA E CA D -> Kaedehara Kazuha E P Q? -> Ineffa",
-   "rotationFrom": "Stellar Optimizer search",
-   "page": "https://gi-beta73.github.io/teams/neuvillette-columbina-ineffa-kaedehara-kazuha/",
-   "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Neuvillette,Columbina,Ineffa,Kaedehara+Kazuha"
-  },
-  {
-   "rank": 40,
    "name": "Mavuika Melt",
    "dps": 129734,
    "rotationSeconds": 18.5,
@@ -3284,89 +3200,7 @@
    "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Mavuika,Bennett,Xilonen,Kaeya"
   },
   {
-   "rank": 41,
-   "name": "Lauma Lunar-Bloom",
-   "dps": 129343,
-   "rotationSeconds": 18.4,
-   "damagePerRotation": 2379907,
-   "members": [
-    {
-     "character": "Lauma",
-     "constellation": 0,
-     "weapon": "Etherlight Spindlelute R5",
-     "artifacts": "4 Night of the Sky's Unveiling",
-     "mainStats": {
-      "sands": "eleMas",
-      "goblet": "eleMas",
-      "circlet": "eleMas"
-     },
-     "dps": 24394,
-     "sharePercent": 18.9,
-     "energyRecharge": {
-      "has": 162.5,
-      "needs": 162.2
-     }
-    },
-    {
-     "character": "Nilou",
-     "constellation": 1,
-     "weapon": "Sapwood Blade R5",
-     "artifacts": "4 Silken Moon's Serenade",
-     "mainStats": {
-      "sands": "hp_",
-      "goblet": "hp_",
-      "circlet": "hp_"
-     },
-     "dps": 19974,
-     "sharePercent": 15.4,
-     "energyRecharge": {
-      "has": 172.7,
-      "needs": 167.3
-     }
-    },
-    {
-     "character": "Columbina",
-     "constellation": 0,
-     "weapon": "Sacrificial Jade R1",
-     "artifacts": "4 Aubade of Morningstar and Moon",
-     "mainStats": {
-      "sands": "hp_",
-      "goblet": "hp_",
-      "circlet": "critDMG_"
-     },
-     "dps": 76588,
-     "sharePercent": 59.2,
-     "energyRecharge": {
-      "has": 111,
-      "needs": 100,
-      "burstEveryNthRotation": 2
-     }
-    },
-    {
-     "character": "Nahida",
-     "constellation": 0,
-     "weapon": "Favonius Codex R5",
-     "artifacts": "4 Deepwood Memories",
-     "mainStats": {
-      "sands": "eleMas",
-      "goblet": "eleMas",
-      "circlet": "critRate_"
-     },
-     "dps": 8387,
-     "sharePercent": 6.5,
-     "energyRecharge": {
-      "has": 157,
-      "needs": 150.1
-     }
-    }
-   ],
-   "rotation": "Lauma N1 hE -> Nahida E Q -> Nilou E E E E D N1 D -> Nahida N1 E -> Nilou N1 Q N1 CA D -> Lauma Q N1 -> Columbina CA E Q? CA -> Lauma",
-   "rotationFrom": "Stellar Optimizer search",
-   "page": "https://gi-beta73.github.io/teams/lauma-nilou-columbina-nahida/",
-   "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Lauma,Nilou,Columbina,Nahida"
-  },
-  {
-   "rank": 42,
+   "rank": 40,
    "name": "Raiden Lunar-Charged",
    "dps": 128431,
    "rotationSeconds": 19,
@@ -3447,7 +3281,90 @@
    "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Raiden+Shogun,Columbina,Durin,Ineffa"
   },
   {
-   "rank": 43,
+   "rank": 41,
+   "name": "Neuvillette Lunar-Charged",
+   "dps": 128245,
+   "rotationSeconds": 19.1,
+   "damagePerRotation": 2449478,
+   "members": [
+    {
+     "character": "Neuvillette",
+     "constellation": 0,
+     "weapon": "Sacrificial Jade R1",
+     "artifacts": "4 Marechaussee Hunter",
+     "mainStats": {
+      "sands": "enerRech_",
+      "goblet": "hydro_dmg_",
+      "circlet": "critDMG_"
+     },
+     "dps": 27986,
+     "sharePercent": 21.8,
+     "energyRecharge": {
+      "has": 173.8,
+      "needs": 169.9
+     }
+    },
+    {
+     "character": "Columbina",
+     "constellation": 0,
+     "weapon": "Sacrificial Jade R1",
+     "artifacts": "4 Silken Moon's Serenade",
+     "mainStats": {
+      "sands": "hp_",
+      "goblet": "hydro_dmg_",
+      "circlet": "critDMG_"
+     },
+     "dps": 32523,
+     "sharePercent": 25.4,
+     "energyRecharge": {
+      "has": 131,
+      "needs": 113.2,
+      "burstEveryNthRotation": 2
+     }
+    },
+    {
+     "character": "Ineffa",
+     "constellation": 0,
+     "weapon": "Ballad of the Fjords R1",
+     "artifacts": "4 Flower of Paradise Lost",
+     "mainStats": {
+      "sands": "eleMas",
+      "goblet": "eleMas",
+      "circlet": "eleMas"
+     },
+     "dps": 57739,
+     "sharePercent": 45,
+     "energyRecharge": {
+      "has": 111,
+      "needs": 100
+     }
+    },
+    {
+     "character": "Lauma",
+     "constellation": 0,
+     "weapon": "Etherlight Spindlelute R5",
+     "artifacts": "4 Deepwood Memories",
+     "mainStats": {
+      "sands": "eleMas",
+      "goblet": "eleMas",
+      "circlet": "eleMas"
+     },
+     "dps": 9998,
+     "sharePercent": 7.8,
+     "energyRecharge": {
+      "has": 168,
+      "needs": 164.2,
+      "burstEveryNthRotation": 2
+     }
+    }
+   ],
+   "rotation": "Columbina CA Q? E -> Ineffa N1 E N1 -> Lauma N1 hE N1 -> Neuvillette CA D E CA Q CA -> Lauma Q? -> Columbina",
+   "rotationFrom": "Stellar Optimizer search",
+   "page": "https://gi-beta73.github.io/teams/neuvillette-columbina-ineffa-lauma/",
+   "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Neuvillette,Columbina,Ineffa,Lauma"
+  },
+  {
+   "rank": 42,
    "name": "Razor Overloaded",
    "dps": 128138,
    "rotationSeconds": 21.4,
@@ -3526,6 +3443,88 @@
    "rotationFrom": "Stellar Optimizer search",
    "page": "https://gi-beta73.github.io/teams/razor-chevreuse-durin-nicole/",
    "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Razor,Chevreuse,Durin,Nicole"
+  },
+  {
+   "rank": 43,
+   "name": "Lauma Lunar-Bloom",
+   "dps": 126803,
+   "rotationSeconds": 18.6,
+   "damagePerRotation": 2358543,
+   "members": [
+    {
+     "character": "Lauma",
+     "constellation": 0,
+     "weapon": "Etherlight Spindlelute R5",
+     "artifacts": "4 Night of the Sky's Unveiling",
+     "mainStats": {
+      "sands": "eleMas",
+      "goblet": "eleMas",
+      "circlet": "eleMas"
+     },
+     "dps": 20475,
+     "sharePercent": 16.1,
+     "energyRecharge": {
+      "has": 168,
+      "needs": 166.1
+     }
+    },
+    {
+     "character": "Nilou",
+     "constellation": 1,
+     "weapon": "Serenity's Call R5",
+     "artifacts": "4 Silken Moon's Serenade",
+     "mainStats": {
+      "sands": "hp_",
+      "goblet": "hp_",
+      "circlet": "hp_"
+     },
+     "dps": 25275,
+     "sharePercent": 19.9,
+     "energyRecharge": {
+      "has": 192.3,
+      "needs": 169.9
+     }
+    },
+    {
+     "character": "Columbina",
+     "constellation": 0,
+     "weapon": "Sacrificial Jade R1",
+     "artifacts": "4 Aubade of Morningstar and Moon",
+     "mainStats": {
+      "sands": "hp_",
+      "goblet": "hp_",
+      "circlet": "critDMG_"
+     },
+     "dps": 75686,
+     "sharePercent": 59.7,
+     "energyRecharge": {
+      "has": 111,
+      "needs": 100,
+      "burstEveryNthRotation": 2
+     }
+    },
+    {
+     "character": "Nahida",
+     "constellation": 0,
+     "weapon": "Favonius Codex R5",
+     "artifacts": "4 Deepwood Memories",
+     "mainStats": {
+      "sands": "eleMas",
+      "goblet": "dendro_dmg_",
+      "circlet": "critRate_"
+     },
+     "dps": 5368,
+     "sharePercent": 4.2,
+     "energyRecharge": {
+      "has": 157,
+      "needs": 155.2
+     }
+    }
+   ],
+   "rotation": "Lauma N1 hE -> Nahida E Q -> Nilou E E E E D N1 D -> Nahida N1 E -> Nilou N1 Q N1 CA D -> Lauma Q N1 -> Columbina CA E Q? CA -> Lauma",
+   "rotationFrom": "Stellar Optimizer search",
+   "page": "https://gi-beta73.github.io/teams/lauma-nilou-columbina-nahida/",
+   "calculator": "https://gi-beta73.github.io/genshin-dps-calculator/?team=Lauma,Nilou,Columbina,Nahida"
   },
   {
    "rank": 44,
@@ -15673,28 +15672,29 @@
     "Lauma"
    ],
    "dpsByConstellation": [
-    112599,
-    118129,
-    123239,
-    123336,
-    125461,
-    125526,
-    132321
+    126842,
+    133365,
+    133377,
+    133459,
+    136990,
+    137056,
+    144919
    ],
-   "limitedWeapon": "Makhaira Aquamarine R5",
+   "limitedWeapon": "Blazing Lionfang R5",
    "isSignature": false,
    "dpsWithLimitedWeapon": [
-    106002,
-    111445,
-    112642,
-    112744,
-    117612,
-    117666,
-    123699
+    124686,
+    131204,
+    132353,
+    132440,
+    132440,
+    132511,
+    139669
    ],
    "otherRotations": [
     {
-     "rotation": "Nahida Q E -> Lauma E Q -> Aino E Q -> Nefer E 3[C D] E C D C Q?/N2 C D -> Nahida",
+     "rotation": "Aino E Q N1 -> Nahida Q E -> Nefer E 3[C D] N1 -> Lauma E Q -> Nefer E 2[C D] C J N1 -> Aino",
+     "firstRotation": "Lauma E",
      "atConstellations": [
       0,
       1
@@ -17565,24 +17565,24 @@
     "Kaedehara Kazuha"
    ],
    "dpsByConstellation": [
-    130138,
-    130138,
-    132016,
-    132079,
-    132079,
-    132164,
-    133266
+    134805,
+    134805,
+    136175,
+    136254,
+    136254,
+    136374,
+    138095
    ],
    "limitedWeapon": "Freedom-Sworn R1",
    "isSignature": true,
    "dpsWithLimitedWeapon": [
-    128689,
-    128689,
-    130584,
-    130660,
-    130660,
-    130775,
-    132376
+    137330,
+    137330,
+    138697,
+    138776,
+    138776,
+    138902,
+    140616
    ]
   },
   {
@@ -17954,28 +17954,28 @@
     "Nahida"
    ],
    "dpsByConstellation": [
-    129343,
-    129343,
-    174347,
-    182096,
-    183752,
-    193537,
-    339744
+    126803,
+    126803,
+    167994,
+    175130,
+    176794,
+    186293,
+    342477
    ],
    "limitedWeapon": "Nightweaver's Looking Glass R1",
    "isSignature": true,
    "dpsWithLimitedWeapon": [
-    140780,
-    140780,
-    190562,
-    199092,
-    201379,
-    212074,
+    138379,
+    138379,
+    183819,
+    191680,
+    193942,
+    204331,
     371629
    ],
    "otherRotations": [
     {
-     "rotation": "Nahida E Q N1 -> Nilou E E E E -> Columbina E -> Lauma N1 E N2 Q hE 7[N2 hE?] -> Nahida",
+     "rotation": "Columbina E Q? -> Nahida E N1 Q -> Nilou E E E E -> Lauma N1 hE Q 8[N2 hE?] -> Columbina",
      "atConstellations": [
       6
      ],
@@ -18420,24 +18420,24 @@
     "Lauma"
    ],
    "dpsByConstellation": [
-    162228,
-    162735,
-    181798,
-    182577,
-    183473,
-    183587,
-    183587
+    174175,
+    175136,
+    195714,
+    196432,
+    197405,
+    197519,
+    199209
    ],
    "limitedWeapon": "A Thousand Floating Dreams R1",
    "isSignature": true,
    "dpsWithLimitedWeapon": [
-    165980,
-    166501,
-    187127,
-    187964,
-    188789,
-    188906,
-    188906
+    177786,
+    179573,
+    200414,
+    201185,
+    202038,
+    202145,
+    203352
    ]
   },
   {
@@ -18478,28 +18478,39 @@
     "Lauma"
    ],
    "dpsByConstellation": [
-    162228,
-    188131,
-    215534,
-    236087,
-    253521,
-    253521,
-    377219
+    174175,
+    202593,
+    232316,
+    253705,
+    274949,
+    277106,
+    358370
    ],
    "limitedWeapon": "Reliquary of Truth R1",
    "isSignature": true,
    "dpsWithLimitedWeapon": [
-    188173,
-    221820,
-    255584,
-    281377,
-    302388,
-    302388,
-    456548
+    203781,
+    239550,
+    276483,
+    302477,
+    328158,
+    331283,
+    430472
    ],
    "otherRotations": [
     {
-     "rotation": "Nefer E 3[C D] E 3[C D] -> Nahida Q E -> Lauma hE Q -> Columbina E! E! Q? E! -> Nefer",
+     "rotation": "Lauma hE -> Nefer E 2[C D] C E 3[C D] N1 Q?/N1 -> Nahida Q E N1 -> Lauma Q -> Columbina N1 Q E? -> Lauma",
+     "atConstellations": [
+      4,
+      5
+     ],
+     "atConstellationsWithLimitedWeapon": [
+      4,
+      5
+     ]
+    },
+    {
+     "rotation": "Nefer E 3[C] E 3[C] -> Nahida Q E -> Lauma hE Q -> Columbina E! N1 Q? E! -> Nefer",
      "atConstellations": [
       6
      ],
@@ -18515,38 +18526,44 @@
     "Neuvillette",
     "Columbina",
     "Ineffa",
-    "Lauma"
+    "Kaedehara Kazuha"
    ],
    "dpsByConstellation": [
-    132280,
-    138859,
-    143056,
-    150335,
-    150335,
-    150965,
-    170218
+    134805,
+    143591,
+    148875,
+    158500,
+    160259,
+    160797,
+    175029
    ],
    "limitedWeapon": "Tome of the Eternal Flow R1",
    "isSignature": true,
    "dpsWithLimitedWeapon": [
-    140668,
-    149439,
-    154784,
-    164496,
-    164496,
-    165235,
-    184136
+    139382,
+    149496,
+    155191,
+    166207,
+    160359,
+    160853,
+    174545
    ],
    "otherRotations": [
     {
-     "rotation": "Ineffa E N1 -> Neuvillette N1 CA E CA Q -> Columbina E Q? -> Lauma hE -> Ineffa",
-     "firstRotation": "Lauma hE",
+     "rotation": "Neuvillette E?/Q CA D -> Ineffa N1 E -> Columbina N1 E -> Kaedehara Kazuha E P -> Columbina Q? -> Neuvillette CA E CA D -> Kaedehara Kazuha E P -> Neuvillette",
+     "atConstellations": [
+      4,
+      5
+     ],
+     "atConstellationsWithLimitedWeapon": []
+    },
+    {
+     "rotation": "Ineffa E -> Neuvillette E CA E?/Q -> Kaedehara Kazuha E P -> Neuvillette CA D -> Columbina Q? E -> Kaedehara Kazuha E P -> Ineffa",
+     "firstRotation": "Columbina E -> Kaedehara Kazuha E P",
      "atConstellations": [
       6
      ],
-     "atConstellationsWithLimitedWeapon": [
-      6
-     ]
+     "atConstellationsWithLimitedWeapon": []
     }
    ]
   },
@@ -18588,24 +18605,24 @@
     "Nahida"
    ],
    "dpsByConstellation": [
-    126286,
-    129343,
-    147984,
-    148246,
-    149396,
-    149497,
-    150893
+    123363,
+    126803,
+    145095,
+    145402,
+    146429,
+    146528,
+    148126
    ],
    "limitedWeapon": "Key of Khaj-Nisut R1",
    "isSignature": true,
    "dpsWithLimitedWeapon": [
-    139785,
-    143403,
-    164062,
-    164387,
-    166487,
-    166612,
-    168331
+    136783,
+    141095,
+    161428,
+    161743,
+    164053,
+    164177,
+    165877
    ]
   },
   {
