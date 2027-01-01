@@ -1,0 +1,1 @@
+import{ii as e}from"./app-core-B-NQQMEQ.js";function t(t,n,r){return t.map(({characterKey:t})=>({characterKey:t,name:n.t(`charNames_gen:${e(t,r)}`)}))}export{t};
