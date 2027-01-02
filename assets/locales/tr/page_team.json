@@ -850,7 +850,10 @@
       "noAttacks": "Saldırı yok",
       "parts_one": "{{count}} parça",
       "parts_other": "{{count}} parça",
-      "showAttacks": "Saldırıları göster: {{name}}"
+      "showAttacks": "Saldırıları göster: {{name}}",
+      "triggeredBy": "Tetikleyen: {{names}}",
+      "hitTwice": "%{{percent}} iki kez vurur",
+      "hitTwiceHint": "{{name}} Patlaması sırasında bu vuruşların her biri %33 ihtimalle bir kez daha vurur. Hasar bunu ortalama olarak içerir; vuruş sayısı ise zaman çizelgesindeki gibi içermez."
     },
     "run": {
       "allKept": "Her üyenin dizilimi korunuyor: optimize edilecek bir şey yok.",
@@ -3472,7 +3475,8 @@
       "title": "Yadigarları alınabilecek karakterler"
     },
     "staminaWaits": "Grubun 240 Dayanıklılığı var ve son kullanımdan 1.5 sn sonra başlayarak saniyede 25 yenilenir. Kalandan fazlasını isteyen bir Yüklü Saldırı veya depar onu bekler, bu da DPS’i düşürür. Daha az kullan, depar yerine sıçramayla (J) iptal et veya araya hiç kullanmayan birini koy.",
-    "noSig": "İmzasız"
+    "noSig": "İmzasız",
+    "sharedCredit": "Birkaç üyenin paylaştığı bir tepkime (Ay Kristalleşmesi, Ay Yüklü, Yıldız Girdabı), kim tetiklerse tetiklesin, her üyeye kendi istatistiklerinin kattığı kadar sayılır."
   },
   "buffState": {
     "autoAverage": "Rotasyondan: bu karakterin vuruşlarının {{share}} kadarında var. Sayı vuruştan vuruşa değişir: bu, yaklaşık ortalamasıdır.",
