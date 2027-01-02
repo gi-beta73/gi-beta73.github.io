@@ -729,7 +729,7 @@
   },
   {
    "rank": 9,
-   "name": "Hu Tao undefined",
+   "name": "Hu Tao Vaporize",
    "dps": 241197,
    "dpsByFight": {
     "abyss-pro": 241197,
@@ -1177,7 +1177,7 @@
   },
   {
    "rank": 14,
-   "name": "Ganyu undefined",
+   "name": "Ganyu Freeze",
    "dps": 227615,
    "dpsByFight": {
     "abyss-pro": 227615,
@@ -1627,7 +1627,7 @@
   },
   {
    "rank": 19,
-   "name": "Hu Tao undefined",
+   "name": "Hu Tao Vaporize",
    "dps": 213496,
    "dpsByFight": {
     "abyss-pro": 213496,
@@ -2796,7 +2796,7 @@
   },
   {
    "rank": 32,
-   "name": "Ganyu undefined",
+   "name": "Ganyu Freeze",
    "dps": 199542,
    "dpsByFight": {
     "abyss-pro": 199542,
@@ -3065,7 +3065,7 @@
   },
   {
    "rank": 35,
-   "name": "Yanfei undefined",
+   "name": "Yanfei Vaporize",
    "dps": 198240,
    "dpsByFight": {
     "abyss-pro": 198240,
@@ -3156,7 +3156,7 @@
   },
   {
    "rank": 36,
-   "name": "Xiao undefined",
+   "name": "Xiao Hypercarry",
    "dps": 196498,
    "dpsByFight": {
     "abyss-pro": 196498,
@@ -4056,7 +4056,7 @@
   },
   {
    "rank": 46,
-   "name": "Xiao undefined",
+   "name": "Xiao Hypercarry",
    "dps": 190301,
    "dpsByFight": {
     "abyss-pro": 190301,
@@ -4595,7 +4595,7 @@
   },
   {
    "rank": 52,
-   "name": "Zibai undefined",
+   "name": "Zibai Lunar-Crystallize",
    "dps": 185168,
    "dpsByFight": {
     "abyss-pro": 185168,
@@ -4773,7 +4773,7 @@
   },
   {
    "rank": 54,
-   "name": "Xiao undefined",
+   "name": "Xiao Hypercarry",
    "dps": 183686,
    "dpsByFight": {
     "abyss-pro": 183686,
@@ -6935,7 +6935,7 @@
   },
   {
    "rank": 78,
-   "name": "Xiao undefined",
+   "name": "Xiao Hypercarry",
    "dps": 169520,
    "dpsByFight": {
     "abyss-pro": 169520,
@@ -7116,7 +7116,7 @@
   },
   {
    "rank": 80,
-   "name": "Keqing undefined",
+   "name": "Keqing Lunar-Charged",
    "dps": 167336,
    "dpsByFight": {
     "abyss-pro": 167336,
@@ -8733,7 +8733,7 @@
   },
   {
    "rank": 98,
-   "name": "Zhongli undefined",
+   "name": "Zhongli Crystallize",
    "dps": 157942,
    "dpsByFight": {
     "abyss-pro": 157942,
@@ -8822,7 +8822,7 @@
   },
   {
    "rank": 99,
-   "name": "Keqing undefined",
+   "name": "Keqing Electro-Charged",
    "dps": 156471,
    "dpsByFight": {
     "abyss-pro": 156471,
@@ -8912,7 +8912,7 @@
   },
   {
    "rank": 100,
-   "name": "Yanfei undefined",
+   "name": "Yanfei Vaporize",
    "dps": 156048,
    "dpsByFight": {
     "abyss-pro": 156048,
@@ -9360,7 +9360,7 @@
   },
   {
    "rank": 105,
-   "name": "Skirk undefined",
+   "name": "Skirk Freeze",
    "dps": 154287,
    "dpsByFight": {
     "abyss-pro": 154287,
@@ -9541,7 +9541,7 @@
   },
   {
    "rank": 107,
-   "name": "Keqing undefined",
+   "name": "Keqing Electro-Charged",
    "dps": 153975,
    "dpsByFight": {
     "abyss-pro": 153975,
@@ -10167,7 +10167,7 @@
   },
   {
    "rank": 114,
-   "name": "Zhongli undefined",
+   "name": "Zhongli Lunar-Crystallize",
    "dps": 150475,
    "dpsByFight": {
     "abyss-pro": 150475,
@@ -11067,7 +11067,7 @@
   },
   {
    "rank": 124,
-   "name": "Yanfei undefined",
+   "name": "Yanfei Vaporize",
    "dps": 144284,
    "dpsByFight": {
     "abyss-pro": 144284,
@@ -11157,7 +11157,7 @@
   },
   {
    "rank": 125,
-   "name": "Chongyun undefined",
+   "name": "Chongyun Freeze",
    "dps": 144120,
    "dpsByFight": {
     "abyss-pro": 144120,
@@ -13036,7 +13036,7 @@
   },
   {
    "rank": 146,
-   "name": "Keqing undefined",
+   "name": "Keqing Electro-Charged",
    "dps": 139384,
    "dpsByFight": {
     "abyss-pro": 139384,
@@ -16545,7 +16545,7 @@
   },
   {
    "rank": 185,
-   "name": "Chongyun undefined",
+   "name": "Chongyun Freeze",
    "dps": 125242,
    "dpsByFight": {
     "abyss-pro": 125242,
@@ -17081,7 +17081,7 @@
   },
   {
    "rank": 191,
-   "name": "Ayaka undefined",
+   "name": "Ayaka Freeze",
    "dps": 124522,
    "dpsByFight": {
     "abyss-pro": 124522,
@@ -21032,7 +21032,7 @@
   },
   {
    "rank": 235,
-   "name": "Arlecchino undefined",
+   "name": "Arlecchino Vaporize",
    "dps": 114789,
    "dpsByFight": {
     "abyss-pro": 114789,
@@ -30205,7 +30205,7 @@
   },
   {
    "rank": 337,
-   "name": "Raiden undefined",
+   "name": "Raiden Hyperbloom",
    "dps": 93773,
    "dpsByFight": {
     "abyss-pro": 93773,
@@ -30474,7 +30474,7 @@
   },
   {
    "rank": 340,
-   "name": "Furina undefined",
+   "name": "Furina Hypercarry",
    "dps": 93111,
    "dpsByFight": {
     "abyss-pro": 93111,
